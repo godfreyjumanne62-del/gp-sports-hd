@@ -1,0 +1,49 @@
+
+media:
+  input: uploads
+  output: /gp-sports-hd/uploads
+
+content:
+  - name: posts
+    label: Articles
+    type: collection
+    path: content/posts
+    filename: "{primary}.md"
+    create:
+      label: New Article
+    view:
+      fields: [title, date, category]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Article Title
+        type: string
+        required: true
+
+      - name: date
+        label: Publish Date
+        type: date
+
+      - name: category
+        label: Category
+        type: string
+        required: true
+
+      - name: cover
+        label: Cover Image
+        type: image
+
+      - name: description
+        label: Short Summary
+        type: text
+
+      - name: author
+        label: Author
+        type: string
+        default: GP SPORTS HD
+
+      - name: body
+        label: Full Article
+        type: rich-text
