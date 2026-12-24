@@ -2,7 +2,7 @@
 title: YOUNG AFRICANS SC LATEST NEWS
 date: 2026-12-24
 category: TANZANIA FOOTBALL
-cover: /gp-sports-hd/uploads/YANGA.jpg
+cover: /gp-sports-hd/uploads/DROGBA.jpg
 description: >-
   The latest news, results, fixtures and developments surrounding Young Africans
   SC.
