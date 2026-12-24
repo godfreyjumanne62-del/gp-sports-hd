@@ -3,111 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="GP SPORTS HD — Football news, Tanzania football, competitions, eFootball and fantasy football.">
+  <meta name="description" content="GP SPORTS HD brings you football news, Tanzanian football, competitions, eFootball and fantasy football.">
   <title>GP SPORTS HD | Bringing Smiles to the World</title>
-  <link rel="stylesheet" href="style.css">
   <style>
-    :root{--navy:#071a33;--blue:#102b50;--red:#e32636;--green:#159b62;--white:#fff;--muted:#687589;--light:#f3f6fa}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6f9;color:#142238}
-    a{text-decoration:none;color:inherit}.site-header{background:var(--navy);padding:18px 5%;text-align:center}
-    .brand{font-size:30px;font-weight:900;letter-spacing:1px;color:#fff}.brand span{color:#f04452}
-    .tagline{color:#dce6f2;margin:7px 0 0;font-size:13px;letter-spacing:1.5px}
-    .nav{background:#102b50;display:flex;justify-content:center;gap:26px;flex-wrap:wrap;padding:14px 10px}
-    .nav a{color:#fff;font-size:13px;font-weight:700}.nav a:hover{color:#ff5966}
-    .breaking{background:var(--red);color:#fff;display:flex;gap:14px;align-items:center;padding:11px 5%;font-size:13px;font-weight:bold}
-    .breaking strong{background:#fff;color:var(--red);padding:5px 9px;border-radius:3px}
-    .hero{background:linear-gradient(115deg,rgba(4,17,36,.96),rgba(8,34,65,.72)),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:75px 7%;min-height:340px;display:flex;align-items:center}
-    .hero-content{max-width:720px}.eyebrow{color:#ff5966;font-size:12px;font-weight:800;letter-spacing:2px}
-    .hero h1{font-size:clamp(34px,5vw,58px);line-height:1.04;margin:12px 0}.hero p{font-size:17px;line-height:1.6;color:#e2eaf4;max-width:620px}
-    .hero-btn{display:inline-block;background:var(--red);color:#fff;padding:13px 22px;border-radius:4px;font-weight:bold;margin-top:10px}
-    main{max-width:1180px;margin:auto;padding:0 22px}.section{padding:48px 0}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px;border-bottom:2px solid #e2e7ee;padding-bottom:13px}
-    .section-tag{color:var(--red);font-size:11px;font-weight:900;letter-spacing:1.8px}.section-heading h2{margin:6px 0 0;font-size:27px;color:var(--navy)}
-    .view-all{font-size:13px;color:var(--red);font-weight:bold}.news-grid,.team-grid,.competition-grid,.fantasy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .news-card,.team-card,.competition-card,.fantasy-card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 5px 18px rgba(13,35,63,.07)}
-    .news-image{height:145px;background:linear-gradient(135deg,#102b50,#1c4777);display:grid;place-items:center;font-size:54px;color:#fff}
-    .news-content{padding:18px}.news-category{font-size:11px;color:var(--red);font-weight:900;text-transform:uppercase}
-    .news-content h3{font-size:18px;line-height:1.35;margin:9px 0}.news-content p,.team-card p,.competition-card p,.fantasy-card p{font-size:13px;line-height:1.6;color:var(--muted)}
-    .news-date{font-size:11px;color:#8994a3;font-weight:bold}
-    .team-card,.competition-card,.fantasy-card{padding:22px;text-align:center}.team-icon,.competition-icon{font-size:35px;margin-bottom:10px}
-    .team-card h3,.competition-card h3,.fantasy-card h3{margin:5px 0;color:var(--navy)}
-    .special-card{background:linear-gradient(110deg,#071a33,#153d68);color:#fff;border-radius:10px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-    .special-card h2{font-size:32px;margin:8px 0}.special-card p{color:#dce6f2;line-height:1.6}.special-icon{font-size:70px}
-    .primary-btn{display:inline-block;background:var(--red);color:#fff;padding:12px 18px;border-radius:4px;font-size:13px;font-weight:bold;margin-top:8px}
-    .site-footer{background:#06152a;color:#fff;padding:38px 6%;text-align:center}.footer-brand .brand{font-size:25px}
-    .footer-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin:22px 0}.footer-links a{font-size:13px;color:#d7e0eb}
-    .copyright{border-top:1px solid #263950;padding-top:18px;color:#9baabd;font-size:12px}
-    @media(max-width:760px){.news-grid,.team-grid,.competition-grid,.fantasy-grid{grid-template-columns:1fr 1fr}.hero{padding:55px 7%}.section-heading h2{font-size:23px}}
-    @media(max-width:480px){.news-grid,.team-grid,.competition-grid,.fantasy-grid{grid-template-columns:1fr}.nav{gap:14px}.breaking{font-size:11px}.special-card{padding:24px}.special-icon{font-size:48px}}
+    :root{--navy:#071b33;--navy2:#102b4c;--red:#e32636;--green:#16834a;--light:#f3f6fa;--ink:#172337;--muted:#687589;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--light);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .topline{height:5px;background:linear-gradient(90deg,var(--red) 0 35%,var(--white) 35% 68%,var(--green) 68%)}
+    .header{background:var(--navy);color:#fff;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .brand{font-size:27px;font-weight:900;letter-spacing:1px}.brand span{color:#ff3547}
+    .tagline{color:#d5dfeb;font-size:13px;margin-top:2px}
+    nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:700}
+    nav a:hover{color:#ff6673}
+    .breaking{background:var(--red);color:white;display:flex;gap:14px;align-items:center;padding:10px 5%;font-size:13px;font-weight:700}
+    .breaking strong{background:#fff;color:var(--red);padding:4px 8px;border-radius:3px}
+    .wrap{width:min(1160px,92%);margin:auto}
+    .hero{margin:28px auto;background:linear-gradient(115deg,rgba(4,20,39,.95),rgba(10,47,76,.76)),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=85') center/cover;border-radius:14px;min-height:300px;color:#fff;display:flex;align-items:center;padding:42px}
+    .hero-copy{max-width:650px}.eyebrow{color:#ff6572;font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+    .hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:10px 0}.hero p{color:#e1e9f2;max-width:570px}
+    .btn{display:inline-block;background:var(--red);color:white;padding:11px 18px;border-radius:5px;font-weight:800;margin-top:10px}
+    .section{padding:22px 0 12px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:17px;border-bottom:2px solid #dce3ec;padding-bottom:10px}
+    .section-head h2{margin:3px 0 0;font-size:25px;color:var(--navy)}.kicker{color:var(--red);font-size:11px;letter-spacing:2px;font-weight:900}
+    .view{font-size:13px;color:var(--red);font-weight:800}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 5px 18px rgba(12,35,60,.07);border:1px solid #e7ecf2}
+    .news-art{height:145px;display:grid;place-items:center;background:linear-gradient(135deg,#0b2746,#1a5682);font-size:54px;color:white}
+    .card-body{padding:17px}.category{font-size:11px;color:var(--red);font-weight:900;text-transform:uppercase;letter-spacing:1px}
+    .card h3{margin:5px 0 7px;font-size:18px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}
+    .four{grid-template-columns:repeat(4,1fr)}.tile{background:#fff;padding:22px 16px;border-radius:10px;text-align:center;border:1px solid #e7ecf2;box-shadow:0 5px 18px rgba(12,35,60,.05)}
+    .tile .emoji{font-size:35px}.tile h3{margin:7px 0 4px;color:var(--navy)}.tile p{margin:0;color:var(--muted);font-size:13px}
+    .feature{background:linear-gradient(110deg,var(--navy),var(--navy2));border-radius:12px;padding:28px;color:white;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .feature h2{font-size:27px;margin:3px 0}.feature p{color:#d4dfeb;margin:0}.feature-icon{font-size:65px}
+    .fantasy .tile{border-top:4px solid var(--green)}
+    .footer{margin-top:40px;background:#061629;color:#fff;padding:30px 5%;text-align:center}
+    .footer .brand{font-size:23px}.footer p{color:#c4cfdb;margin:5px 0 16px}.footer-links{display:flex;justify-content:center;gap:17px;flex-wrap:wrap;font-size:13px;color:#d9e1ea}
+    .copyright{border-top:1px solid #26384d;margin-top:20px;padding-top:15px;color:#9eacbc;font-size:12px}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.four{grid-template-columns:repeat(2,1fr)}.hero{padding:28px;min-height:270px}}
+    @media(max-width:520px){.header{padding:18px 4%}.brand{font-size:23px}nav{gap:11px;font-size:12px}.grid,.four{grid-template-columns:1fr}.hero{padding:24px;min-height:260px}.section-head h2{font-size:21px}.feature-icon{font-size:45px}}
   </style>
 </head>
 <body>
-  <header class="site-header" id="home">
-    <div class="brand">GP <span>SPORTS</span> HD</div>
-    <p class="tagline">BRINGING SMILES TO THE WORLD</p>
+  <div class="topline"></div>
+  <header class="header">
+    <div><a href="/gp-sports-hd/" class="brand">GP <span>SPORTS</span> HD</a><div class="tagline">Bringing Smiles to the World 🌍</div></div>
+    <nav>
+      <a href="#news">News</a><a href="#tanzania">Tanzania</a><a href="#competitions">Competitions</a><a href="#efootball">eFootball</a><a href="#fantasy">Fantasy</a>
+    </nav>
   </header>
+  <div class="breaking"><strong>BREAKING NEWS</strong><span>GP SPORTS HD — Bringing you the latest football and sports updates</span></div>
 
-  <nav class="nav" aria-label="Main navigation">
-    <a href="#home">HOME</a><a href="#football">FOOTBALL NEWS</a><a href="#tanzania">TANZANIA</a>
-    <a href="#competitions">COMPETITIONS</a><a href="#efootball">eFOOTBALL</a><a href="#fantasy">FANTASY</a>
-  </nav>
-
-  <div class="breaking"><strong>BREAKING NEWS</strong><span>Welcome to GP SPORTS HD — your home for football and sports updates.</span></div>
-
-  <section class="hero">
-    <div class="hero-content">
-      <span class="eyebrow">SPORTS • ENTERTAINMENT • MEDIA</span>
-      <h1>Bringing You Closer to the Game</h1>
-      <p>Get the latest football news, Tanzania football updates, major competitions, eFootball tips and fantasy football coverage — all in one place.</p>
-      <a class="hero-btn" href="#football">EXPLORE LATEST NEWS</a>
-    </div>
-  </section>
-
-  <main>
-    <section class="section" id="football">
-      <div class="section-heading"><div><span class="section-tag">LATEST UPDATES</span><h2>Latest Football News</h2></div><a class="view-all" href="#competitions">Explore Topics →</a></div>
-      <div class="news-grid">
-        <article class="news-card"><div class="news-image">⚽</div><div class="news-content"><span class="news-category">WORLD FOOTBALL</span><h3>Latest Football News</h3><p>Follow the biggest football stories, match updates and headlines from around the world.</p><span class="news-date">GP SPORTS HD</span></div></article>
-        <article class="news-card"><div class="news-image">🏆</div><div class="news-content"><span class="news-category">COMPETITIONS</span><h3>Football Results & Fixtures</h3><p>Stay informed about fixtures, results and important moments from major competitions.</p><span class="news-date">GP SPORTS HD</span></div></article>
-        <article class="news-card"><div class="news-image">🔄</div><div class="news-content"><span class="news-category">TRANSFER NEWS</span><h3>Transfers & Rumours</h3><p>Keep up with transfer developments, player moves and club announcements.</p><span class="news-date">GP SPORTS HD</span></div></article>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Sports • Entertainment • Media</div>
+        <h1>YOUR HOME FOR<br>FOOTBALL UPDATES</h1>
+        <p>Stay connected with the latest football stories, Tanzanian football, major competitions, eFootball and fantasy football.</p>
+        <a class="btn" href="#news">Explore Latest News →</a>
       </div>
     </section>
 
-    <section class="section" id="tanzania">
-      <div class="section-heading"><div><span class="section-tag">HOME OF TANZANIAN FOOTBALL</span><h2>Tanzania Football</h2></div></div>
-      <div class="team-grid">
-        <article class="team-card"><div class="team-icon">🔴</div><h3>Simba SC</h3><p>News, results, fixtures and updates.</p></article>
-        <article class="team-card"><div class="team-icon">🟢</div><h3>Yanga SC</h3><p>News, results, fixtures and updates.</p></article>
-        <article class="team-card"><div class="team-icon">🔵</div><h3>Azam FC</h3><p>Club news and match updates.</p></article>
-        <article class="team-card"><div class="team-icon">🇹🇿</div><h3>Taifa Stars</h3><p>Tanzania national team news and updates.</p></article>
+    <section id="news" class="section">
+      <div class="section-head"><div><div class="kicker">THE LATEST</div><h2>Latest Football News</h2></div><a class="view" href="#competitions">Explore Topics →</a></div>
+      <div class="grid">
+        <article class="card"><div class="news-art">⚽</div><div class="card-body"><div class="category">Football</div><h3>Latest Football News and Updates</h3><p>Get the latest stories and developments from the world of football.</p></div></article>
+        <article class="card"><div class="news-art">🏆</div><div class="card-body"><div class="category">Champions League</div><h3>Champions League Updates</h3><p>Follow Europe's biggest club competition, from fixtures to results.</p></div></article>
+        <article class="card"><div class="news-art">🔄</div><div class="card-body"><div class="category">Transfers</div><h3>Transfer News and Rumours</h3><p>Stay updated with transfer stories, rumours and announcements.</p></div></article>
       </div>
     </section>
 
-    <section class="section" id="competitions">
-      <div class="section-heading"><div><span class="section-tag">FOLLOW THE ACTION</span><h2>Football Competitions</h2></div></div>
-      <div class="competition-grid">
-        <article class="competition-card"><div class="competition-icon">🏴</div><h3>Premier League</h3><p>EPL news, fixtures, results and standings.</p></article>
-        <article class="competition-card"><div class="competition-icon">🏆</div><h3>UEFA Champions League</h3><p>European football news, fixtures and results.</p></article>
-        <article class="competition-card"><div class="competition-icon">🌍</div><h3>International Football</h3><p>National teams and international competitions.</p></article>
+    <section id="tanzania" class="section">
+      <div class="section-head"><div><div class="kicker">BONGO FOOTBALL</div><h2>Tanzania Football</h2></div></div>
+      <div class="grid four">
+        <div class="tile"><div class="emoji">🔴</div><h3>Simba SC</h3><p>News, results and fixtures.</p></div>
+        <div class="tile"><div class="emoji">🟢</div><h3>Yanga SC</h3><p>News, results and fixtures.</p></div>
+        <div class="tile"><div class="emoji">🔵</div><h3>Azam FC</h3><p>Club news and updates.</p></div>
+        <div class="tile"><div class="emoji">🇹🇿</div><h3>Taifa Stars</h3><p>National team updates.</p></div>
       </div>
     </section>
 
-    <section class="section" id="efootball">
-      <div class="special-card"><div><span class="section-tag">GAMING ZONE</span><h2>eFootball</h2><p>Get eFootball news, updates, events, player reviews, pack information and gameplay tips.</p><a class="primary-btn" href="#fantasy">EXPLORE MORE</a></div><div class="special-icon">🎮⚽</div></div>
+    <section id="competitions" class="section">
+      <div class="section-head"><div><div class="kicker">AROUND THE WORLD</div><h2>Football Competitions</h2></div></div>
+      <div class="grid">
+        <div class="tile"><div class="emoji">🏴</div><h3>Premier League</h3><p>EPL news, fixtures, results and tables.</p></div>
+        <div class="tile"><div class="emoji">🏆</div><h3>Champions League</h3><p>UCL news, fixtures and results.</p></div>
+        <div class="tile"><div class="emoji">🌍</div><h3>International Football</h3><p>International football stories and updates.</p></div>
+      </div>
     </section>
 
-    <section class="section" id="fantasy">
-      <div class="section-heading"><div><span class="section-tag">BUILD YOUR DREAM TEAM</span><h2>Fantasy Football</h2></div></div>
-      <div class="fantasy-grid">
-        <article class="fantasy-card"><h3>FPL</h3><p>Fantasy Premier League tips, player picks and team ideas.</p></article>
-        <article class="fantasy-card"><h3>UCL Fantasy</h3><p>Champions League Fantasy tips and updates.</p></article>
-        <article class="fantasy-card"><h3>RSL Fantasy</h3><p>Saudi Pro League Fantasy tips and updates.</p></article>
+    <section id="efootball" class="section">
+      <div class="feature"><div><div class="kicker">GAMING ZONE</div><h2>eFootball</h2><p>News, updates, events, players, packs and tips.</p><a class="btn" href="#fantasy">Explore More →</a></div><div class="feature-icon">🎮⚽</div></div>
+    </section>
+
+    <section id="fantasy" class="section fantasy">
+      <div class="section-head"><div><div class="kicker">PICK YOUR TEAM</div><h2>Fantasy Football</h2></div></div>
+      <div class="grid">
+        <div class="tile"><div class="emoji">⚽</div><h3>FPL</h3><p>Fantasy Premier League tips, team ideas and updates.</p></div>
+        <div class="tile"><div class="emoji">🏆</div><h3>UCL Fantasy</h3><p>Champions League Fantasy tips and updates.</p></div>
+        <div class="tile"><div class="emoji">🌟</div><h3>RSL Fantasy</h3><p>Saudi Pro League Fantasy updates and tips.</p></div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-brand"><div class="brand">GP <span>SPORTS</span> HD</div><p>Bringing Smiles to the World 🌍</p></div>
-    <div class="footer-links"><a href="#football">Football News</a><a href="#tanzania">Tanzania</a><a href="#competitions">Competitions</a><a href="#efootball">eFootball</a><a href="#fantasy">Fantasy</a></div>
+  <footer class="footer">
+    <div class="brand">GP <span>SPORTS</span> HD</div>
+    <p>Bringing Smiles to the World 🌍</p>
+    <div class="footer-links"><a href="#news">Football News</a><a href="#tanzania">Tanzania</a><a href="#competitions">Competitions</a><a href="#efootball">eFootball</a><a href="#fantasy">Fantasy</a></div>
     <div class="copyright">© 2026 GP SPORTS HD. All rights reserved.</div>
   </footer>
 </body>
