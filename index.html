@@ -1,116 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="GP SPORTS HD brings you football news, Tanzanian football, competitions, eFootball and fantasy football.">
-  <title>GP SPORTS HD | Bringing Smiles to the World</title>
-  <style>
-    :root{--navy:#071b33;--navy2:#102b4c;--red:#e32636;--green:#16834a;--light:#f3f6fa;--ink:#172337;--muted:#687589;--white:#fff}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:var(--light);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-    a{text-decoration:none;color:inherit}
-    .topline{height:5px;background:linear-gradient(90deg,var(--red) 0 35%,var(--white) 35% 68%,var(--green) 68%)}
-    .header{background:var(--navy);color:#fff;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .brand{font-size:27px;font-weight:900;letter-spacing:1px}.brand span{color:#ff3547}
-    .tagline{color:#d5dfeb;font-size:13px;margin-top:2px}
-    nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:700}
-    nav a:hover{color:#ff6673}
-    .breaking{background:var(--red);color:white;display:flex;gap:14px;align-items:center;padding:10px 5%;font-size:13px;font-weight:700}
-    .breaking strong{background:#fff;color:var(--red);padding:4px 8px;border-radius:3px}
-    .wrap{width:min(1160px,92%);margin:auto}
-    .hero{margin:28px auto;background:linear-gradient(115deg,rgba(4,20,39,.95),rgba(10,47,76,.76)),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=85') center/cover;border-radius:14px;min-height:300px;color:#fff;display:flex;align-items:center;padding:42px}
-    .hero-copy{max-width:650px}.eyebrow{color:#ff6572;font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}
-    .hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:10px 0}.hero p{color:#e1e9f2;max-width:570px}
-    .btn{display:inline-block;background:var(--red);color:white;padding:11px 18px;border-radius:5px;font-weight:800;margin-top:10px}
-    .section{padding:22px 0 12px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:17px;border-bottom:2px solid #dce3ec;padding-bottom:10px}
-    .section-head h2{margin:3px 0 0;font-size:25px;color:var(--navy)}.kicker{color:var(--red);font-size:11px;letter-spacing:2px;font-weight:900}
-    .view{font-size:13px;color:var(--red);font-weight:800}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-    .card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 5px 18px rgba(12,35,60,.07);border:1px solid #e7ecf2}
-    .news-art{height:145px;display:grid;place-items:center;background:linear-gradient(135deg,#0b2746,#1a5682);font-size:54px;color:white}
-    .card-body{padding:17px}.category{font-size:11px;color:var(--red);font-weight:900;text-transform:uppercase;letter-spacing:1px}
-    .card h3{margin:5px 0 7px;font-size:18px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}
-    .four{grid-template-columns:repeat(4,1fr)}.tile{background:#fff;padding:22px 16px;border-radius:10px;text-align:center;border:1px solid #e7ecf2;box-shadow:0 5px 18px rgba(12,35,60,.05)}
-    .tile .emoji{font-size:35px}.tile h3{margin:7px 0 4px;color:var(--navy)}.tile p{margin:0;color:var(--muted);font-size:13px}
-    .feature{background:linear-gradient(110deg,var(--navy),var(--navy2));border-radius:12px;padding:28px;color:white;display:flex;justify-content:space-between;align-items:center;gap:20px}
-    .feature h2{font-size:27px;margin:3px 0}.feature p{color:#d4dfeb;margin:0}.feature-icon{font-size:65px}
-    .fantasy .tile{border-top:4px solid var(--green)}
-    .footer{margin-top:40px;background:#061629;color:#fff;padding:30px 5%;text-align:center}
-    .footer .brand{font-size:23px}.footer p{color:#c4cfdb;margin:5px 0 16px}.footer-links{display:flex;justify-content:center;gap:17px;flex-wrap:wrap;font-size:13px;color:#d9e1ea}
-    .copyright{border-top:1px solid #26384d;margin-top:20px;padding-top:15px;color:#9eacbc;font-size:12px}
-    @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.four{grid-template-columns:repeat(2,1fr)}.hero{padding:28px;min-height:270px}}
-    @media(max-width:520px){.header{padding:18px 4%}.brand{font-size:23px}nav{gap:11px;font-size:12px}.grid,.four{grid-template-columns:1fr}.hero{padding:24px;min-height:260px}.section-head h2{font-size:21px}.feature-icon{font-size:45px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GP SPORTS HD | Football News & Updates</title>
+<meta name="description" content="GP SPORTS HD brings you football news from Tanzania and around the world, eFootball updates and fantasy football coverage.">
+<style>
+:root{--navy:#071a2f;--navy2:#102d4d;--red:#e32636;--green:#16834a;--bg:#f2f5f9;--ink:#182536;--muted:#657386;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topline{height:5px;background:linear-gradient(90deg,var(--red) 0 36%,#fff 36% 68%,var(--green) 68%)}
+header{background:var(--navy);color:#fff;padding:18px max(4%,calc((100% - 1180px)/2));display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-size:27px;font-weight:900;letter-spacing:1px}.logo span{color:#ff4555}.tagline{font-size:12px;letter-spacing:2px;color:#d5deea}
+nav{display:flex;gap:17px;flex-wrap:wrap;font-size:13px;font-weight:bold}nav a:hover{color:#ff6875}
+.breaking{background:var(--red);color:#fff;padding:9px max(4%,calc((100% - 1180px)/2));display:flex;gap:12px;align-items:center;font-size:13px}
+.breaking b{background:#fff;color:var(--red);padding:3px 8px;border-radius:3px;white-space:nowrap}
+.container{width:min(1180px,92%);margin:auto}.hero{margin:25px auto 20px;min-height:320px;border-radius:13px;overflow:hidden;background:linear-gradient(90deg,rgba(4,19,36,.96),rgba(4,19,36,.45)),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=85') center/cover;display:flex;align-items:center;padding:38px;color:#fff}
+.hero-copy{max-width:650px}.eyebrow,.kicker{font-size:11px;font-weight:900;letter-spacing:2px;color:#ff6673;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:9px 0}.hero p{color:#e1e8f0;max-width:560px}.btn{display:inline-block;background:var(--red);color:white;padding:10px 17px;border-radius:4px;font-size:13px;font-weight:900;margin-top:8px}
+.section{padding:17px 0 13px}.section-title{display:flex;justify-content:space-between;align-items:end;border-bottom:2px solid #dce3ec;margin-bottom:17px;padding-bottom:9px;gap:15px}.section-title h2{margin:2px 0 0;color:var(--navy);font-size:26px}.small-link{font-size:12px;color:var(--red);font-weight:bold}
+.featured{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px #102d4d12}.featured img{width:100%;height:100%;min-height:300px;object-fit:cover}.feature-copy{padding:24px}.category{color:var(--red);font-size:11px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase}.feature-copy h3{font-size:25px;line-height:1.22;color:var(--navy);margin:8px 0}.meta{font-size:11px;color:var(--muted);margin:7px 0}.feature-copy p{color:#536174;font-size:14px}.read{font-size:13px;color:var(--red);font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 5px 18px #102d4d0d;border:1px solid #e5eaf0}.card img{width:100%;height:165px;object-fit:cover;display:block}.card-body{padding:16px}.card h3{font-size:18px;line-height:1.3;color:var(--navy);margin:6px 0}.card p{font-size:13px;color:var(--muted);margin:0 0 12px}
+.article{background:#fff;border-radius:10px;padding:22px;margin:18px 0;box-shadow:0 5px 18px #102d4d0b}.article h3{margin:4px 0;color:var(--navy);font-size:23px}.article p{font-size:14px;color:#465568}.article ul{padding-left:20px;color:#465568;font-size:14px}.source{font-size:12px;color:var(--muted);border-top:1px solid #e8edf3;padding-top:10px;margin-top:13px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile{background:#fff;padding:20px 15px;border-radius:9px;text-align:center;border:1px solid #e5eaf0}.tile .emoji{font-size:34px}.tile h3{margin:5px 0;color:var(--navy);font-size:17px}.tile p{font-size:12px;color:var(--muted);margin:0}
+.feature-band{background:linear-gradient(110deg,var(--navy),var(--navy2));border-radius:12px;padding:26px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px}.feature-band h2{margin:3px 0;font-size:27px}.feature-band p{margin:0;color:#d5dfeb;font-size:14px}.feature-band .emoji{font-size:60px}
+footer{margin-top:38px;background:#061426;color:#fff;text-align:center;padding:28px 5%}.footlinks{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:12px;color:#d6deea}.copyright{border-top:1px solid #26384b;margin:18px auto 0;padding-top:14px;color:#9eacbd;font-size:11px}
+@media(max-width:800px){.featured{grid-template-columns:1fr}.featured img{height:230px;min-height:0}.grid{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){header{padding:15px 4%}.logo{font-size:23px}nav{gap:10px;font-size:11px}.hero{padding:24px;min-height:280px}.section-title h2{font-size:22px}.grid,.tiles{grid-template-columns:1fr}.feature-copy{padding:18px}.feature-band .emoji{font-size:42px}}
+</style>
 </head>
 <body>
-  <div class="topline"></div>
-  <header class="header">
-    <div><a href="/gp-sports-hd/" class="brand">GP <span>SPORTS</span> HD</a><div class="tagline">Bringing Smiles to the World 🌍</div></div>
-    <nav>
-      <a href="#news">News</a><a href="#tanzania">Tanzania</a><a href="#competitions">Competitions</a><a href="#efootball">eFootball</a><a href="#fantasy">Fantasy</a>
-    </nav>
-  </header>
-  <div class="breaking"><strong>BREAKING NEWS</strong><span>GP SPORTS HD — Bringing you the latest football and sports updates</span></div>
+<div class="topline"></div>
+<header id="home">
+  <div><a class="logo" href="#home">GP <span>SPORTS</span> HD</a><div class="tagline">BRINGING SMILES TO THE WORLD</div></div>
+  <nav><a href="#home">HOME</a><a href="#football">FOOTBALL NEWS</a><a href="#tanzania">TANZANIA</a><a href="#competitions">COMPETITIONS</a><a href="#efootball">eFOOTBALL</a><a href="#fantasy">FANTASY</a></nav>
+</header>
+<div class="breaking"><b>BREAKING NEWS</b><span>Yanga move to the top of the NBC Premier League after a 5–0 win over Dodoma Jiji.</span></div>
+<main class="container">
+<section class="hero"><div class="hero-copy"><div class="eyebrow">SPORTS • ENTERTAINMENT • MEDIA</div><h1>BRINGING YOU<br>CLOSER TO THE GAME</h1><p>Your home for football news, Tanzanian football, major competitions, eFootball updates and fantasy football coverage.</p><a class="btn" href="#football">EXPLORE LATEST NEWS →</a></div></section>
 
-  <main class="wrap">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow">Sports • Entertainment • Media</div>
-        <h1>YOUR HOME FOR<br>FOOTBALL UPDATES</h1>
-        <p>Stay connected with the latest football stories, Tanzanian football, major competitions, eFootball and fantasy football.</p>
-        <a class="btn" href="#news">Explore Latest News →</a>
-      </div>
-    </section>
+<section class="section" id="football">
+<div class="section-title"><div><div class="kicker">LATEST UPDATES</div><h2>Latest Football News</h2></div><span class="small-link">GP SPORTS HD</span></div>
+<div class="featured">
+<img src="https://www.thecitizen.co.tz/resource/image/11260610/landscape_ratio2x1/320/160/9560b0477018abeb72fea37eec2af384/A26D797790E6B3F3746F0D14465138C5/yanga-mzize-1.jpg" alt="Yanga players celebrating during their match">
+<div class="feature-copy"><div class="category">TANZANIA • NBC PREMIER LEAGUE</div><h3>Yanga Leapfrog Simba After Mzize Hat-Trick Inspires 5–0 Victory</h3><div class="meta">December 24, 2026 · 4 min read · By GP SPORTS HD</div>
+<p>Young Africans made a powerful statement in the NBC Premier League title race with a 5–0 away victory over Dodoma Jiji at Jamhuri Stadium. Clement Mzize was the headline performer, scoring three goals and providing an assist.</p>
+<p>The result lifted Yanga to 34 points, level with Simba SC but ahead on goal difference. Simba, however, still have a game in hand, keeping the title race wide open.</p>
+<a class="read" href="https://www.thecitizen.co.tz/tanzania/sports/football/yanga-leapfrog-simba-to-summit-as-mzize-makes-mainland-league-hat-trick-history-11260604" target="_blank" rel="noopener">READ FULL REPORT AT THE CITIZEN →</a></div>
+</div>
+<div class="grid" style="margin-top:17px">
+<article class="card"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=80" alt="Football stadium"><div class="card-body"><div class="category">CAF CLUB COMPETITIONS</div><h3>Tanzanian Clubs Face a Crucial January in Africa</h3><p>Yanga, Simba, Azam and Singida enter an important period as they chase progress in CAF competitions. Singida were the best-placed Tanzanian side in the group standings reported on December 21.</p><a class="read" href="https://www.thecitizen.co.tz/tanzania/sports/football/yanga-face-early-exit-as-simba-and-azam-fight-on-singida-rise-11256332" target="_blank" rel="noopener">READ FULL REPORT →</a></div></article>
+<article class="card"><img src="https://editorial.uefa.com/resources/02aa-21d5111983bf-00997570991a-1000/format/wide1/16x9_ucl_calendar_2026-new-02.jpeg?imwidth=158" alt="UEFA Champions League fixtures graphic"><div class="card-body"><div class="category">UEFA CHAMPIONS LEAGUE</div><h3>Champions League League Phase: Key Results and What Comes Next</h3><p>Matchday 6 delivered major talking points, including Barcelona's 2–1 win over Manchester City and Real Madrid's 4–2 victory away to Arsenal. The league phase continues in January.</p><a class="read" href="https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/" target="_blank" rel="noopener">VIEW UEFA FIXTURES & RESULTS →</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=80" alt="Football on a pitch"><div class="card-body"><div class="category">TRANSFER CENTRE</div><h3>Transfer Watch: Follow the January Window</h3><p>January is approaching. GP SPORTS HD will track confirmed signings, official club announcements and developing transfer stories. Rumours will be clearly labelled until confirmed.</p><a class="read" href="https://www.fifa.com/" target="_blank" rel="noopener">VISIT FIFA →</a></div></article>
+</div>
+</section>
 
-    <section id="news" class="section">
-      <div class="section-head"><div><div class="kicker">THE LATEST</div><h2>Latest Football News</h2></div><a class="view" href="#competitions">Explore Topics →</a></div>
-      <div class="grid">
-        <article class="card"><div class="news-art">⚽</div><div class="card-body"><div class="category">Football</div><h3>Latest Football News and Updates</h3><p>Get the latest stories and developments from the world of football.</p></div></article>
-        <article class="card"><div class="news-art">🏆</div><div class="card-body"><div class="category">Champions League</div><h3>Champions League Updates</h3><p>Follow Europe's biggest club competition, from fixtures to results.</p></div></article>
-        <article class="card"><div class="news-art">🔄</div><div class="card-body"><div class="category">Transfers</div><h3>Transfer News and Rumours</h3><p>Stay updated with transfer stories, rumours and announcements.</p></div></article>
-      </div>
-    </section>
+<section class="section" id="tanzania">
+<div class="section-title"><div><div class="kicker">HOME OF TANZANIAN FOOTBALL</div><h2>Tanzania Football</h2></div></div>
+<div class="tiles">
+<div class="tile"><div class="emoji">🔴</div><h3>Simba SC</h3><p>Match reports, fixtures, results and club news.</p></div>
+<div class="tile"><div class="emoji">🟢</div><h3>Young Africans (Yanga)</h3><p>Latest updates, match analysis and title-race coverage.</p></div>
+<div class="tile"><div class="emoji">🔵</div><h3>Azam FC</h3><p>Club news, league action and continental updates.</p></div>
+<div class="tile"><div class="emoji">🇹🇿</div><h3>Taifa Stars</h3><p>National team news, squad announcements and fixtures.</p></div>
+</div>
+<div class="article"><div class="category">TANZANIA • CAF COMPETITIONS</div><h3>Four Tanzanian Clubs Have Important Continental Work Ahead</h3>
+<p>Yanga, Simba, Azam FC and Singida Black Stars are all navigating demanding CAF group campaigns. A report published by The Citizen on December 21 described Singida as Tanzania's best-placed representative at that point, with four points and second place in Group C of the Confederation Cup. Azam had three points, Simba had two in the Champions League, while Yanga were seeking a turnaround after a difficult start.</p>
+<p>The January fixtures will be important for all four clubs. Supporters should follow official CAF and club channels for confirmed match dates and ticket information.</p>
+<div class="source">Source: <a class="read" href="https://www.thecitizen.co.tz/tanzania/sports/football/yanga-face-early-exit-as-simba-and-azam-fight-on-singida-rise-11256332" target="_blank" rel="noopener">The Citizen — full report</a></div></div>
+</section>
 
-    <section id="tanzania" class="section">
-      <div class="section-head"><div><div class="kicker">BONGO FOOTBALL</div><h2>Tanzania Football</h2></div></div>
-      <div class="grid four">
-        <div class="tile"><div class="emoji">🔴</div><h3>Simba SC</h3><p>News, results and fixtures.</p></div>
-        <div class="tile"><div class="emoji">🟢</div><h3>Yanga SC</h3><p>News, results and fixtures.</p></div>
-        <div class="tile"><div class="emoji">🔵</div><h3>Azam FC</h3><p>Club news and updates.</p></div>
-        <div class="tile"><div class="emoji">🇹🇿</div><h3>Taifa Stars</h3><p>National team updates.</p></div>
-      </div>
-    </section>
+<section class="section" id="competitions">
+<div class="section-title"><div><div class="kicker">FOLLOW THE ACTION</div><h2>Football Competitions</h2></div></div>
+<div class="tiles">
+<div class="tile"><div class="emoji">🏴</div><h3>Premier League</h3><p>English football news, match reports and standings.</p></div>
+<div class="tile"><div class="emoji">🏆</div><h3>UEFA Champions League</h3><p>European fixtures, results and analysis.</p></div>
+<div class="tile"><div class="emoji">🌍</div><h3>International Football</h3><p>National teams and major international tournaments.</p></div>
+<div class="tile"><div class="emoji">🌍</div><h3>African Football</h3><p>CAF competitions and African football stories.</p></div>
+</div>
+<div class="article"><div class="category">EUROPE • 2026/27 SEASON</div><h3>Champions League League Phase Returns in January</h3>
+<p>UEFA's 2026/27 league phase began on September 8, 2026 and is scheduled to conclude on January 27, 2027. Matchday 6 included notable results such as Barcelona 2–1 Manchester City, Arsenal 2–4 Real Madrid and Liverpool 1–2 Porto. The final league-phase matchday is scheduled for January 27.</p>
+<div class="source">Official source: <a class="read" href="https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/" target="_blank" rel="noopener">UEFA fixtures and results →</a></div></div>
+</section>
 
-    <section id="competitions" class="section">
-      <div class="section-head"><div><div class="kicker">AROUND THE WORLD</div><h2>Football Competitions</h2></div></div>
-      <div class="grid">
-        <div class="tile"><div class="emoji">🏴</div><h3>Premier League</h3><p>EPL news, fixtures, results and tables.</p></div>
-        <div class="tile"><div class="emoji">🏆</div><h3>Champions League</h3><p>UCL news, fixtures and results.</p></div>
-        <div class="tile"><div class="emoji">🌍</div><h3>International Football</h3><p>International football stories and updates.</p></div>
-      </div>
-    </section>
+<section class="section" id="efootball">
+<div class="feature-band"><div><div class="kicker">GAMING ZONE</div><h2>eFootball: Festive Season Campaign Is Live</h2><p>KONAMI's campaign runs from December 17, 2026 to January 14, 2027, with login rewards, objectives, special events and up to 27 Chance Deals for the Epic: Festive Season player list.</p><a class="btn" href="https://www.konami.com/efootball/en-us/topic/promotion/campaign/967/" target="_blank" rel="noopener">VIEW OFFICIAL KONAMI DETAILS →</a></div><div class="emoji">🎮⚽</div></div>
+<div class="article"><div class="category">eFOOTBALL • OFFICIAL UPDATE</div><h3>Xavi Headlines the Epic: Festive Season Player List</h3>
+<p>KONAMI's official campaign page highlights Xavi with the new “Surgical Assist” skill. Players can earn Chance Deals through campaign rewards and login bonuses. Completing the required objectives can also unlock a Selection Contract for a featured Epic player.</p>
+<ul><li>Campaign period: December 17, 2026 – January 14, 2027.</li><li>Flexible: Partner Club Rivalries event: December 24, 2026 – January 14, 2027.</li><li>Legend: Elite Nations event begins December 31, 2026.</li><li>Golden Goal event is scheduled for January 7, 2027.</li></ul>
+<div class="source">Source: <a class="read" href="https://www.konami.com/efootball/en-us/topic/promotion/campaign/967/" target="_blank" rel="noopener">KONAMI official campaign page →</a></div></div>
+</section>
 
-    <section id="efootball" class="section">
-      <div class="feature"><div><div class="kicker">GAMING ZONE</div><h2>eFootball</h2><p>News, updates, events, players, packs and tips.</p><a class="btn" href="#fantasy">Explore More →</a></div><div class="feature-icon">🎮⚽</div></div>
-    </section>
-
-    <section id="fantasy" class="section fantasy">
-      <div class="section-head"><div><div class="kicker">PICK YOUR TEAM</div><h2>Fantasy Football</h2></div></div>
-      <div class="grid">
-        <div class="tile"><div class="emoji">⚽</div><h3>FPL</h3><p>Fantasy Premier League tips, team ideas and updates.</p></div>
-        <div class="tile"><div class="emoji">🏆</div><h3>UCL Fantasy</h3><p>Champions League Fantasy tips and updates.</p></div>
-        <div class="tile"><div class="emoji">🌟</div><h3>RSL Fantasy</h3><p>Saudi Pro League Fantasy updates and tips.</p></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="brand">GP <span>SPORTS</span> HD</div>
-    <p>Bringing Smiles to the World 🌍</p>
-    <div class="footer-links"><a href="#news">Football News</a><a href="#tanzania">Tanzania</a><a href="#competitions">Competitions</a><a href="#efootball">eFootball</a><a href="#fantasy">Fantasy</a></div>
-    <div class="copyright">© 2026 GP SPORTS HD. All rights reserved.</div>
-  </footer>
+<section class="section" id="fantasy">
+<div class="section-title"><div><div class="kicker">BUILD YOUR DREAM TEAM</div><h2>Fantasy Football</h2></div></div>
+<div class="tiles">
+<div class="tile"><div class="emoji">⚽</div><h3>FPL</h3><p>Captain picks, player form, transfers and weekly team ideas.</p></div>
+<div class="tile"><div class="emoji">🏆</div><h3>UCL Fantasy</h3><p>European matchday planning, player picks and captaincy tips.</p></div>
+<div class="tile"><div class="emoji">🌟</div><h3>RSL Fantasy</h3><p>Saudi Pro League player picks, fixtures and fantasy tips.</p></div>
+<div class="tile"><div class="emoji">📊</div><h3>Fantasy Guides</h3><p>Strategy, budget management and gameweek analysis.</p></div>
+</div>
+</section>
+</main>
+<footer><div class="logo">GP <span>SPORTS</span> HD</div><p style="color:#cbd5e1;margin:3px 0 14px">BRINGING SMILES TO THE WORLD 🌍</p><div class="footlinks"><a href="#football">Football News</a><a href="#tanzania">Tanzania</a><a href="#competitions">Competitions</a><a href="#efootball">eFootball</a><a href="#fantasy">Fantasy</a></div><div class="copyright">© 2026 GP SPORTS HD. All rights reserved. · News summaries are credited to their original publishers.</div></footer>
 </body>
 </html>
