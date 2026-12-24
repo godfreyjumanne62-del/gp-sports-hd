@@ -97,7 +97,25 @@ footer{margin-top:38px;background:#061426;color:#fff;text-align:center;padding:2
 <div class="tile"><div class="emoji">📊</div><h3>Fantasy Guides</h3><p>Strategy, budget management and gameweek analysis.</p></div>
 </div>
 </section>
+
+<section class="section" id="automatic-news">
+  <div class="section-title"><div><div class="kicker">LIVE FROM TRUSTED PUBLISHERS</div><h2>Automatic Sports News</h2></div><span class="small-link">UPDATED EVERY 30 MINUTES</span></div>
+  <div id="gp-auto-news"><p class="gp-news-empty">Loading the latest sports headlines...</p></div>
+</section>
+<style>
+.gp-news-updated{font-size:11px;color:#657386;margin:0 0 12px}
+.gp-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gp-news-card{background:#fff;border:1px solid #e5eaf0;border-radius:10px;padding:17px;box-shadow:0 5px 18px #102d4d0d}
+.gp-news-card h3{font-size:17px;line-height:1.3;color:#071a2f;margin:7px 0}
+.gp-news-card p{font-size:13px;color:#657386;margin:0 0 12px}
+.gp-news-meta{font-size:11px;color:#657386;margin-bottom:10px}
+.gp-news-empty{background:#fff;padding:18px;border-radius:9px;color:#657386}
+@media(max-width:800px){.gp-news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.gp-news-grid{grid-template-columns:1fr}}
+</style>
+
 </main>
 <footer><div class="logo">GP <span>SPORTS</span> HD</div><p style="color:#cbd5e1;margin:3px 0 14px">BRINGING SMILES TO THE WORLD 🌍</p><div class="footlinks"><a href="#football">Football News</a><a href="#tanzania">Tanzania</a><a href="#competitions">Competitions</a><a href="#efootball">eFootball</a><a href="#fantasy">Fantasy</a></div><div class="copyright">© 2026 GP SPORTS HD. All rights reserved. · News summaries are credited to their original publishers.</div></footer>
+<script src="./auto-news.js"></script>
 </body>
 </html>
