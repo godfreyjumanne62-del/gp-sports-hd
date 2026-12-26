@@ -1292,3 +1292,66 @@ footer {
   padding: 30px 5%;
   text-align: center;
 }
+
+/* GP SPORTS HD - Expandable content */
+details {
+  cursor: pointer;
+}
+
+details summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details summary strong {
+  display: inline-block;
+  margin-top: 12px;
+  color: #e63946;
+  font-size: 12px;
+}
+
+details[open] {
+  border-color: #e63946;
+}
+
+.article-more {
+  padding: 18px;
+  border-top: 1px solid #ddd;
+  line-height: 1.8;
+  animation: articleOpen .25s ease;
+}
+
+.article-more p {
+  margin-bottom: 12px;
+}
+
+.article-more a {
+  display: inline-block;
+  color: #e63946;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.article-more a:hover {
+  text-decoration: underline;
+}
+
+details summary:hover {
+  opacity: .88;
+}
+
+@keyframes articleOpen {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
