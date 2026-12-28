@@ -8,18 +8,18 @@ from html import unescape
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
-QUERIES = [
-    ("Tanzania Football", "Yanga OR Simba OR Azam FC OR Taifa Stars Tanzania football"),
-    ("English Premier League", "English Premier League football"),
-    ("UEFA Champions League", "UEFA Champions League football"),
-    ("European Leagues", "La Liga OR Bundesliga OR Serie A OR Ligue 1 football"),
-    ("CAF Champions League", "CAF Champions League African football"),
-    ("International Football", "international football national teams"),
-    ("Transfer News", "football transfer news confirmed signings"),
-    ("eFootball", "Konami eFootball game news"),
-    ("Fantasy Football - FPL", "Fantasy Premier League FPL news"),
-    ("Fantasy Football - UCL", "UEFA Champions League Fantasy news"),
-    ("Fantasy Football - RSL", "Saudi Pro League fantasy football news"),
+# Headlines and short excerpts only. Readers follow the source link for the full story.
+FEEDS = [
+    ("Tanzania Football", "site:tff.or.tz/news Tanzania football Simba Yanga Azam Taifa Stars"),
+    ("Tanzania Football", "site:thecitizen.co.tz/tanzania/sports/football Tanzania football Simba Yanga Azam"),
+    ("Tanzania Football", "site:mwanaspoti.co.tz Simba Yanga Azam Tanzania football"),
+    ("eFootball", "site:konami.com/efootball eFootball news update campaign"),
+    ("Football Competitions", "site:premierleague.com/news OR site:uefa.com/news football latest"),
+    ("Football Competitions", "site:laliga.com/news OR site:bundesliga.com/news OR site:legaseriea.it football"),
+    ("Football Competitions", "CAF football competitions latest news"),
+    ("Fantasy Football", "site:premierleague.com/news/fantasy OR site:fantasy.premierleague.com FPL"),
+    ("Fantasy Football", "UEFA Champions League Fantasy official news tips"),
+    ("Fantasy Football", "Saudi Pro League fantasy football news RSL"),
 ]
 
 def clean(value):
@@ -32,10 +32,10 @@ def fetch_feed(category, query):
     with urlopen(req, timeout=25) as response:
         root = ET.fromstring(response.read())
     items = []
-    for node in root.findall(".//item")[:8]:
+    for node in root.findall(".//item")[:10]:
         title = clean(node.findtext("title"))
         link = (node.findtext("link") or "").strip()
-        description = clean(node.findtext("description"))
+        description = clean(node.findtext("description"))[:300]
         pub = node.findtext("pubDate")
         source_node = node.find("source")
         source = clean(source_node.text if source_node is not None else "Google News")
@@ -47,7 +47,7 @@ def fetch_feed(category, query):
             published = ""
         items.append({
             "title": title,
-            "description": description[:360],
+            "description": description,
             "link": link,
             "source": source or "Google News",
             "category": category,
@@ -58,7 +58,7 @@ def fetch_feed(category, query):
 def main():
     found = []
     seen = set()
-    for category, query in QUERIES:
+    for category, query in FEEDS:
         try:
             for item in fetch_feed(category, query):
                 key = item["link"]
@@ -67,18 +67,24 @@ def main():
                     found.append(item)
         except Exception as exc:
             print(f"Feed warning [{category}]: {exc}")
-        time.sleep(0.4)
+        time.sleep(0.35)
 
     found.sort(key=lambda x: x["published"], reverse=True)
+    # Keep the feed balanced so one category cannot crowd out the others.
+    balanced = []
+    for category in ("Tanzania Football", "eFootball", "Football Competitions", "Fantasy Football"):
+        balanced.extend([x for x in found if x["category"] == category][:15])
+    balanced.sort(key=lambda x: x["published"], reverse=True)
+
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "count": len(found[:80]),
-        "articles": found[:80]
+        "count": len(balanced),
+        "articles": balanced
     }
     with open("news.json", "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
         file.write("\n")
-    print(f"Saved {payload['count']} news items to news.json")
+    print(f"Saved {payload['count']} categorized headlines to news.json")
 
 if __name__ == "__main__":
     main()
