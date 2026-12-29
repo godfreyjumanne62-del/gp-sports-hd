@@ -21,11 +21,26 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
 .latest{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.story{background:#fff;padding:18px;border-radius:10px;border:1px solid #e4eaf0}.story h3{color:var(--navy);font-size:18px;line-height:1.3}.story p{font-size:13px;color:var(--muted)}footer{margin-top:35px;background:#061426;color:white;text-align:center;padding:28px 5%}.footlinks{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:12px;color:#d6deea}
 @media(max-width:850px){.category-grid{grid-template-columns:repeat(2,1fr)}.latest{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:540px){header{padding:16px 4%}nav{gap:10px}.hero{padding:25px;min-height:260px}.category-grid,.latest{grid-template-columns:1fr}.category-card img{height:190px}}
+
+/* FAN CLUB */
+#fan-club{background:#fff;border:1px solid #dce9df;border-radius:14px;padding:24px;margin:28px 0;box-shadow:0 5px 18px rgba(6,59,42,.06)}
+#fan-club h2{color:#063b2a;margin:0 0 8px}
+.fan-auth-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+#fan-club input[type=email],#fan-club input[type=password]{width:100%;padding:12px;border:1px solid #ccd8d0;border-radius:7px;font-size:15px}
+.fan-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.fan-actions button{border:0;padding:11px 16px;border-radius:7px;background:#087f3e;color:#fff;font-weight:bold}
+.fan-actions .google-btn{background:#263746}
+#fan-status{padding:10px 12px;background:#f0f7f2;border-radius:7px;color:#17452d;margin:12px 0}
+#fan-user-panel{display:none;margin-top:18px;border-top:1px solid #e1e9e3;padding-top:18px}
+.fan-team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:14px 0}
+.fan-team{display:flex;gap:7px;align-items:center;padding:9px;background:#f5f8f6;border-radius:7px;font-size:14px}
+.fan-team input{accent-color:#087f3e}
+@media(max-width:650px){.fan-auth-grid{grid-template-columns:1fr}.fan-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head>
 <body>
 <header id="home">
  <div><a class="logo" href="index.html">GP <span>SPORTS</span> HD</a><div class="tagline">BRINGING SMILES TO THE WORLD</div></div>
- <nav><a href="#home">HOME</a><a href="#categories">CATEGORIES</a><a href="#latest">LATEST NEWS</a></nav>
+ <nav><a href="#home">HOME</a><a href="#categories">CATEGORIES</a><a href="#fan-club">FAN CLUB</a><a href="#latest">LATEST NEWS</a></nav>
 </header>
 <div class="breaking"><b>BREAKING NEWS</b> Football news, results, transfers and updates from Tanzania and around the world.</div>
 <main>
@@ -41,7 +56,46 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
  </div>
 </section>
 
-<section class="section" id="latest">
+
+<section class="section" id="fan-club">
+ <div class="section-title"><div class="kicker">JOIN THE COMMUNITY</div><h2>GP SPORTS HD FAN CLUB</h2><p>Create a free account, follow your favourite teams and keep your team choices saved to your profile.</p></div>
+ <div id="fan-status" role="status">Sign up or log in to join the FAN CLUB.</div>
+ <div id="fan-auth-panel">
+  <div class="fan-auth-grid">
+   <input id="fan-email" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address">
+   <input id="fan-password" type="password" autocomplete="new-password" placeholder="Password (at least 6 characters)" aria-label="Password">
+  </div>
+  <div class="fan-actions">
+   <button type="button" id="fan-signup">Sign Up</button>
+   <button type="button" id="fan-login">Log In</button>
+   <button type="button" class="google-btn" id="fan-google">Continue with Google</button>
+  </div>
+ </div>
+ <div id="fan-user-panel">
+  <h3 id="fan-welcome">Welcome to FAN CLUB!</h3>
+  <p>Chagua timu unazozipenda. Unaweza kuchagua zaidi ya moja.</p>
+  <div class="fan-team-grid" id="fan-team-list">
+   <label class="fan-team"><input type="checkbox" value="Simba SC"> Simba SC</label>
+   <label class="fan-team"><input type="checkbox" value="Yanga SC"> Yanga SC</label>
+   <label class="fan-team"><input type="checkbox" value="Azam FC"> Azam FC</label>
+   <label class="fan-team"><input type="checkbox" value="Coastal Union"> Coastal Union</label>
+   <label class="fan-team"><input type="checkbox" value="Arsenal"> Arsenal</label>
+   <label class="fan-team"><input type="checkbox" value="Manchester United"> Manchester United</label>
+   <label class="fan-team"><input type="checkbox" value="Manchester City"> Manchester City</label>
+   <label class="fan-team"><input type="checkbox" value="Liverpool"> Liverpool</label>
+   <label class="fan-team"><input type="checkbox" value="Chelsea"> Chelsea</label>
+   <label class="fan-team"><input type="checkbox" value="Real Madrid"> Real Madrid</label>
+   <label class="fan-team"><input type="checkbox" value="Barcelona"> Barcelona</label>
+   <label class="fan-team"><input type="checkbox" value="Bayern Munich"> Bayern Munich</label>
+   <label class="fan-team"><input type="checkbox" value="Paris Saint-Germain"> PSG</label>
+  </div>
+  <div class="fan-actions">
+   <button type="button" id="fan-save-teams">Save My Teams</button>
+   <button type="button" class="google-btn" id="fan-logout">Log Out</button>
+  </div>
+ </div>
+</section>
+\n<section class="section" id="latest">
  <div class="section-title"><div class="kicker">LATEST UPDATES</div><h2>Latest Football News</h2><p>Each story opens on its own page for a better reading experience.</p></div>
  <div class="latest">
   <article class="story"><div class="category">TANZANIA FOOTBALL</div><h3>Tanzanian Football: Latest News and Developments</h3><p>Domestic league action, match reports and CAF competition updates.</p><a class="open-link" href="articles/tanzania-football-update.html">READ FULL ARTICLE →</a></article>
@@ -72,4 +126,78 @@ if ("serviceWorker" in navigator) {
   });
 </script>
 
-</body></html>
+
+<!-- Firebase FAN CLUB: Authentication + Firestore -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+(function(){
+  const firebaseConfig = {
+    apiKey: "AIzaSyAc53inL8WFHHg71QFBxfjAv8Nxx6Ax8X0",
+    authDomain: "gp-sports-hd.firebaseapp.com",
+    projectId: "gp-sports-hd",
+    storageBucket: "gp-sports-hd.firebasestorage.app",
+    messagingSenderId: "598136865652",
+    appId: "1:598136865652:web:86c577f2767ba106af2221",
+    measurementId: "G-T7BGLCWSE2"
+  };
+  const statusBox=document.getElementById("fan-status");
+  if(!statusBox) return;
+  try {
+    if(!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+  } catch(e) {
+    statusBox.textContent="Firebase haijaanza: "+e.message;
+    return;
+  }
+  const auth=firebase.auth();
+  const db=firebase.firestore();
+  const $=id=>document.getElementById(id);
+  const say=message=>{statusBox.textContent=message;};
+  const profileRef=user=>db.collection("users").doc(user.uid);
+  async function ensureProfile(user){
+    const ref=profileRef(user);
+    const snap=await ref.get();
+    if(!snap.exists) await ref.set({
+      email:user.email||"",
+      displayName:user.displayName||"",
+      favoriteTeams:[],
+      createdAt:firebase.firestore.FieldValue.serverTimestamp()
+    },{merge:true});
+    $("fan-welcome").textContent="Karibu "+(user.displayName||user.email||"FAN")+"!";
+    const latest=await ref.get();
+    const selected=(latest.exists&&latest.data().favoriteTeams)||[];
+    document.querySelectorAll("#fan-team-list input").forEach(input=>input.checked=selected.includes(input.value));
+  }
+  $("fan-signup").addEventListener("click",async()=>{
+    const email=$("fan-email").value.trim(), password=$("fan-password").value;
+    if(!email||password.length<6){say("Weka email sahihi na password yenye angalau herufi 6.");return;}
+    try{const result=await auth.createUserWithEmailAndPassword(email,password);await ensureProfile(result.user);say("Akaunti imetengenezwa! Karibu FAN CLUB.");}
+    catch(e){say("Imeshindikana kusajili: "+e.message);}
+  });
+  $("fan-login").addEventListener("click",async()=>{
+    const email=$("fan-email").value.trim(), password=$("fan-password").value;
+    if(!email||!password){say("Weka email na password kwanza.");return;}
+    try{await auth.signInWithEmailAndPassword(email,password);say("Umeingia kwenye akaunti yako.");}
+    catch(e){say("Imeshindikana kuingia: "+e.message);}
+  });
+  $("fan-google").addEventListener("click",async()=>{
+    try{const provider=new firebase.auth.GoogleAuthProvider();await auth.signInWithPopup(provider);say("Umeingia kwa Google.");}
+    catch(e){say("Google login haijafanikiwa: "+e.message);}
+  });
+  $("fan-save-teams").addEventListener("click",async()=>{
+    const user=auth.currentUser;if(!user){say("Ingia kwanza.");return;}
+    const teams=[...document.querySelectorAll("#fan-team-list input:checked")].map(input=>input.value);
+    try{await profileRef(user).set({email:user.email||"",displayName:user.displayName||"",favoriteTeams:teams,updatedAt:firebase.firestore.FieldValue.serverTimestamp()},{merge:true});say("Timu zako zimehifadhiwa kikamilifu!");}
+    catch(e){say("Imeshindikana kuhifadhi timu: "+e.message);}
+  });
+  $("fan-logout").addEventListener("click",async()=>{try{await auth.signOut();say("Umetoka kwenye akaunti.");}catch(e){say("Hitilafu: "+e.message);}});
+  auth.onAuthStateChanged(async user=>{
+    $("fan-auth-panel").style.display=user?"none":"block";
+    $("fan-user-panel").style.display=user?"block":"none";
+    if(user){try{await ensureProfile(user);say("Umeingia kama "+(user.email||user.displayName||"mwanachama")+". Chagua timu zako.");}catch(e){say("Akaunti imeingia lakini profile haikupatikana: "+e.message);}}
+    else say("Sign up au Log In kujiunga na FAN CLUB.");
+  });
+})();
+</script>
+\n</body></html>
