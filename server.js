@@ -88,8 +88,8 @@ const server = http.createServer(async (req, res) => {
                 id: match.id || match.apiId || match.fixtureId || "",
                 league: { name: match.league?.name || match.leagueName || "Football" },
                 teams: {
-                    home: { name: match.homeTeam?.name || "Home team", logo: match.homeTeam?.logo || match.homeTeam?.image || match.homeTeam?.crest || "", id: match.homeTeam?.id || match.homeTeam?.apiId || "" },
-                    away: { name: match.awayTeam?.name || "Away team", logo: match.awayTeam?.logo || match.awayTeam?.image || match.awayTeam?.crest || "", id: match.awayTeam?.id || match.awayTeam?.apiId || "" }
+                    home: { name: match.homeTeam?.name || "Home team", logo: match.homeTeam?.logo || match.homeTeam?.image || match.homeTeam?.crest || match.homeTeam?.logoUrl || match.homeTeam?.badge || "", id: match.homeTeam?.id || match.homeTeam?.apiId || "" },
+                    away: { name: match.awayTeam?.name || "Away team", logo: match.awayTeam?.logo || match.awayTeam?.image || match.awayTeam?.crest || match.awayTeam?.logoUrl || match.awayTeam?.badge || "", id: match.awayTeam?.id || match.awayTeam?.apiId || "" }
                 },
                 goals: {
                     home: match.homeScore ?? 0,
