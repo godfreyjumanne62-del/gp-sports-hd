@@ -3,6 +3,52 @@ const http = require("http");
 const PORT = process.env.PORT || 3000;
 const API_KEY = process.env.GOAL_API_KEY;
 
+// Small in-memory cache to reduce repeated upstream GOAL API requests.
+const responseCache = new Map();
+const inFlight = new Map();
+const CACHE_MAX_ENTRIES = 500;
+
+function cacheTtl(path) {
+    if (path === "/fixtures/live") return 20000;
+    if (path === "/news" || path.startsWith("/news/match/")) return 300000;
+    if (path === "/teams" || path === "/leagues") return 21600000;
+    if (path === "/players/search" || path === "/players") return 600000;
+    if (path.startsWith("/fixtures/")) return 60000;
+    if (path.startsWith("/players/") || path.startsWith("/teams/")) return 300000;
+    return 60000;
+}
+
+async function cachedGoalRequest(url, path) {
+    const key = url.toString();
+    const now = Date.now();
+    const cached = responseCache.get(key);
+    if (cached && cached.expiresAt > now) return cached;
+    if (inFlight.has(key)) return inFlight.get(key);
+
+    const pending = (async () => {
+        const upstream = await fetch(url, {
+            headers: { Authorization: `Bearer ${API_KEY}`, Accept: "application/json" }
+        });
+        const body = await upstream.json();
+        const result = { status: upstream.status, body };
+        if (upstream.ok) {
+            if (responseCache.size >= CACHE_MAX_ENTRIES) {
+                const oldestKey = responseCache.keys().next().value;
+                if (oldestKey) responseCache.delete(oldestKey);
+            }
+            responseCache.set(key, { ...result, expiresAt: Date.now() + cacheTtl(path) });
+        }
+        return result;
+    })();
+
+    inFlight.set(key, pending);
+    try {
+        return await pending;
+    } finally {
+        inFlight.delete(key);
+    }
+}
+
 const server = http.createServer(async (req, res) => {
     res.setHeader("Access-Control-Allow-Origin", "*");
     res.setHeader("Content-Type", "application/json; charset=utf-8");
@@ -33,12 +79,9 @@ const server = http.createServer(async (req, res) => {
         try {
             const upstreamUrl = new URL("https://api.goal-api.com/v1" + apiPath);
             upstreamUrl.search = new URL(req.url, `http://${req.headers.host}`).search;
-            const upstream = await fetch(upstreamUrl, {
-                headers: { Authorization: `Bearer ${API_KEY}`, Accept: "application/json" }
-            });
-            const body = await upstream.json();
-            res.writeHead(upstream.status);
-            res.end(JSON.stringify(body));
+            const result = await cachedGoalRequest(upstreamUrl, apiPath);
+            res.writeHead(result.status);
+            res.end(JSON.stringify(result.body));
         } catch (error) {
             res.writeHead(502);
             res.end(JSON.stringify({ error: "GOAL API request failed", details: error.message }));
@@ -56,20 +99,12 @@ const server = http.createServer(async (req, res) => {
         }
 
         try {
-            const response = await fetch(
-                "https://api.goal-api.com/v1/fixtures/live",
-                {
-                    headers: {
-                        Authorization: `Bearer ${API_KEY}`,
-                        Accept: "application/json"
-                    }
-                }
-            );
+            const liveUrl = new URL("https://api.goal-api.com/v1/fixtures/live");
+            const liveResult = await cachedGoalRequest(liveUrl, "/fixtures/live");
+            const payload = liveResult.body;
 
-            const payload = await response.json();
-
-            if (!response.ok || payload.success === false) {
-                res.writeHead(response.status || 502);
+            if (liveResult.status < 200 || liveResult.status >= 300 || payload.success === false) {
+                res.writeHead(liveResult.status || 502);
                 res.end(JSON.stringify({
                     error: "GOAL API request failed",
                     details: payload.error || payload.message || "Unknown API error"
