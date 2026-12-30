@@ -7,7 +7,9 @@ const server = http.createServer(async (req, res) => {
     res.setHeader("Access-Control-Allow-Origin", "*");
     res.setHeader("Content-Type", "application/json; charset=utf-8");
 
-    if (req.url === "/") {
+    const pathname = new URL(req.url, `http://${req.headers.host}`).pathname.replace(/\/+$/, "") || "/";
+
+    if (pathname === "/") {
         res.writeHead(200);
         res.end(JSON.stringify({
             status: "online",
@@ -16,7 +18,7 @@ const server = http.createServer(async (req, res) => {
         return;
     }
 
-    if (req.url === "/api/live") {
+    if (pathname === "/api/live") {
         if (!API_KEY) {
             res.writeHead(500);
             res.end(JSON.stringify({
