@@ -25,7 +25,7 @@ const server = http.createServer(async (req, res) => {
             return;
         }
         const apiPath = pathname.slice("/api/goal".length);
-        if (!( /^\/fixtures\/[a-zA-Z0-9_-]+(\/(events|lineups|statistics|cards|substitutions|commentary|odds|live-odds|predictions))?$/.test(apiPath) || /^\/news\/match\/[a-zA-Z0-9_-]+$/.test(apiPath) || apiPath === "/news" || apiPath === "/teams" || apiPath === "/leagues" )) {
+        if (!( /^\/fixtures\/[a-zA-Z0-9_-]+(\/(events|lineups|statistics|cards|substitutions|commentary|odds|live-odds|predictions))?$/.test(apiPath) || /^\/news\/match\/[a-zA-Z0-9_-]+$/.test(apiPath) || apiPath === "/news" || apiPath === "/teams" || apiPath === "/leagues" || apiPath === "/players" || apiPath === "/players/search" || /^\/players\/[a-zA-Z0-9_-]+(\/statistics)?$/.test(apiPath) )) {
             res.writeHead(400);
             res.end(JSON.stringify({ error: "Unsupported data request" }));
             return;
@@ -88,8 +88,8 @@ const server = http.createServer(async (req, res) => {
                 id: match.id || match.apiId || match.fixtureId || "",
                 league: { name: match.league?.name || match.leagueName || "Football" },
                 teams: {
-                    home: { name: match.homeTeam?.name || "Home team" },
-                    away: { name: match.awayTeam?.name || "Away team" }
+                    home: { name: match.homeTeam?.name || "Home team", logo: match.homeTeam?.logo || match.homeTeam?.image || match.homeTeam?.crest || "", id: match.homeTeam?.id || match.homeTeam?.apiId || "" },
+                    away: { name: match.awayTeam?.name || "Away team", logo: match.awayTeam?.logo || match.awayTeam?.image || match.awayTeam?.crest || "", id: match.awayTeam?.id || match.awayTeam?.apiId || "" }
                 },
                 goals: {
                     home: match.homeScore ?? 0,
