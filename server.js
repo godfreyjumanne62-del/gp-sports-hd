@@ -57,6 +57,7 @@ const server = http.createServer(async (req, res) => {
 
             // Keep the response shape expected by the existing website script.
             const matches = fixtures.map(match => ({
+                league: { name: match.league?.name || match.leagueName || "Football" },
                 teams: {
                     home: { name: match.homeTeam?.name || "Home team" },
                     away: { name: match.awayTeam?.name || "Away team" }
