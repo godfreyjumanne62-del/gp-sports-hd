@@ -18,6 +18,32 @@ const server = http.createServer(async (req, res) => {
         return;
     }
 
+    if (pathname.startsWith("/api/goal/")) {
+        if (!API_KEY) {
+            res.writeHead(500);
+            res.end(JSON.stringify({ error: "GOAL_API_KEY is missing on the hosting server" }));
+            return;
+        }
+        const apiPath = pathname.slice("/api/goal".length);
+        if (!/^\/(fixtures|news)\/[a-zA-Z0-9_-]+(\/(events|lineups|statistics|cards|substitutions|commentary|odds|live-odds|predictions))?$/.test(apiPath)) {
+            res.writeHead(400);
+            res.end(JSON.stringify({ error: "Unsupported data request" }));
+            return;
+        }
+        try {
+            const upstream = await fetch("https://api.goal-api.com/v1" + apiPath, {
+                headers: { Authorization: `Bearer ${API_KEY}`, Accept: "application/json" }
+            });
+            const body = await upstream.json();
+            res.writeHead(upstream.status);
+            res.end(JSON.stringify(body));
+        } catch (error) {
+            res.writeHead(502);
+            res.end(JSON.stringify({ error: "GOAL API request failed", details: error.message }));
+        }
+        return;
+    }
+
     if (pathname === "/api/live") {
         if (!API_KEY) {
             res.writeHead(500);
@@ -57,6 +83,7 @@ const server = http.createServer(async (req, res) => {
 
             // Keep the response shape expected by the existing website script.
             const matches = fixtures.map(match => ({
+                id: match.id || match.apiId || match.fixtureId || "",
                 league: { name: match.league?.name || match.leagueName || "Football" },
                 teams: {
                     home: { name: match.homeTeam?.name || "Home team" },
