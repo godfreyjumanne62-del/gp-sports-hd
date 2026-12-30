@@ -238,7 +238,7 @@ if ("serviceWorker" in navigator) {
  async function addBadge(holder){
   if(holder.querySelector("img"))return;
   const name=holder.textContent.replace(/^GP\s*/,"").trim();if(!name||seen.has(name))return;seen.add(name);
-  try{const r=await fetch("https://gp-sports-hd.onrender.com/api/goal/teams?search="+encodeURIComponent(name));if(!r.ok)return;const j=await r.json();const rows=Array.isArray(j.data)?j.data:(j.data?[j.data]:[]);const hit=rows.find(t=>(t.name||"").toLowerCase()===name.toLowerCase())||rows[0];const logo=hit&&(hit.logo||hit.image||hit.crest||hit.logoUrl||hit.badge);if(logo){const img=document.createElement("img");img.src=logo;img.alt=name;img.onerror=()=>img.remove();holder.prepend(img);const gp=holder.querySelector(".gp-brand-mark");if(gp)gp.remove();}}catch(e){}
+  try{const r=await fetch("https://gp-sports-hd.onrender.com/api/goal/teams?search="+encodeURIComponent(name));if(!r.ok)return;const j=await r.json();const rows=Array.isArray(j.data)?j.data:(j.data?[j.data]:[]);const hit=rows.find(t=>(t.name||"").toLowerCase()===name.toLowerCase());const logo=hit&&(hit.logo||hit.image||hit.crest||hit.logoUrl||hit.badge);if(logo){const img=document.createElement("img");img.src=logo;img.alt=name;img.onerror=()=>img.remove();holder.prepend(img);const gp=holder.querySelector(".gp-brand-mark");if(gp)gp.remove();}}catch(e){}
  }
  const scan=()=>list.querySelectorAll(".gp-live-side").forEach(addBadge);
  new MutationObserver(scan).observe(list,{childList:true,subtree:true});scan();
