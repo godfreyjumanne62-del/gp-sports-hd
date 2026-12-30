@@ -1,11 +1,11 @@
 const http = require("http");
 
 const PORT = process.env.PORT || 3000;
-const API_KEY = process.env.API_FOOTBALL_KEY;
+const API_KEY = process.env.GOAL_API_KEY;
 
 const server = http.createServer(async (req, res) => {
     res.setHeader("Access-Control-Allow-Origin", "*");
-    res.setHeader("Content-Type", "application/json");
+    res.setHeader("Content-Type", "application/json; charset=utf-8");
 
     if (req.url === "/") {
         res.writeHead(200);
@@ -17,45 +17,74 @@ const server = http.createServer(async (req, res) => {
     }
 
     if (req.url === "/api/live") {
-
         if (!API_KEY) {
             res.writeHead(500);
             res.end(JSON.stringify({
-                error: "API_FOOTBALL_KEY is missing"
+                error: "GOAL_API_KEY is missing on the hosting server"
             }));
             return;
         }
 
         try {
             const response = await fetch(
-                "https://v3.football.api-sports.io/fixtures?live=all",
+                "https://api.goal-api.com/v1/fixtures/live",
                 {
                     headers: {
-                        "x-apisports-key": API_KEY
+                        Authorization: `Bearer ${API_KEY}`,
+                        Accept: "application/json"
                     }
                 }
             );
 
-            const data = await response.json();
+            const payload = await response.json();
 
-            res.writeHead(response.status);
-            res.end(JSON.stringify(data));
+            if (!response.ok || payload.success === false) {
+                res.writeHead(response.status || 502);
+                res.end(JSON.stringify({
+                    error: "GOAL API request failed",
+                    details: payload.error || payload.message || "Unknown API error"
+                }));
+                return;
+            }
 
+            const fixtures = Array.isArray(payload.data)
+                ? payload.data
+                : payload.data
+                    ? [payload.data]
+                    : [];
+
+            // Keep the response shape expected by the existing website script.
+            const matches = fixtures.map(match => ({
+                teams: {
+                    home: { name: match.homeTeam?.name || "Home team" },
+                    away: { name: match.awayTeam?.name || "Away team" }
+                },
+                goals: {
+                    home: match.homeScore ?? 0,
+                    away: match.awayScore ?? 0
+                },
+                fixture: {
+                    status: {
+                        elapsed: match.matchElapsed ?? match.matchMinute ?? null,
+                        short: match.matchStatus || ""
+                    }
+                }
+            }));
+
+            res.writeHead(200);
+            res.end(JSON.stringify({ response: matches }));
         } catch (error) {
-            res.writeHead(500);
+            res.writeHead(502);
             res.end(JSON.stringify({
-                error: "Failed to fetch live scores",
+                error: "Failed to fetch live scores from GOAL API",
                 details: error.message
             }));
         }
-
         return;
     }
 
     res.writeHead(404);
-    res.end(JSON.stringify({
-        error: "Not found"
-    }));
+    res.end(JSON.stringify({ error: "Not found" }));
 });
 
 server.listen(PORT, "0.0.0.0", () => {
