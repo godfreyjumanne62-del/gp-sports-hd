@@ -107,9 +107,10 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
     list.innerHTML=matches.map(match=>{
      const home=match.teams?.home?.name||"Home team";
      const away=match.teams?.away?.name||"Away team";
+     const league=match.league?.name||"Football";
      const hs=match.goals?.home??0, as=match.goals?.away??0;
      const minute=match.fixture?.status?.elapsed;
-     return '<div class="gp-live-match"><div class="gp-live-teams">'+home+'<small>'+away+'</small></div><div class="gp-live-score">'+hs+' - '+as+'</div><div class="gp-live-minute">'+(minute!==null&&minute!==undefined?minute+"'":"LIVE")+'</div></div>';
+     return '<div class="gp-live-match"><div class="gp-live-teams"><small>'+league+'</small>'+home+'<small>'+away+'</small></div><div class="gp-live-score">'+hs+' - '+as+'</div><div class="gp-live-minute">'+(minute!==null&&minute!==undefined?minute+"'":"LIVE")+'</div></div>';
     }).join("");
    }
    status.textContent="LIVE • AUTO-REFRESH 60s";
