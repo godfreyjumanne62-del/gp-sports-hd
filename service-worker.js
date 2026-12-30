@@ -1,4 +1,4 @@
-const CACHE_NAME = "gp-sports-hd-v3";
+const CACHE_NAME = "gp-sports-hd-v4";
 const APP_ROOT = "/gp-sports-hd/";
 const CORE_ASSETS = [
   APP_ROOT,
