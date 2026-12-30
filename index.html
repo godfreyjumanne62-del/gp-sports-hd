@@ -12,7 +12,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,sans-serif}a{text-decoration:none;color:inherit}
 header{background:var(--navy);color:#fff;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
 .logo{font-size:27px;font-weight:900;letter-spacing:1px}.logo span{color:#ff4555}.tagline{font-size:11px;letter-spacing:2px;color:#d5deea}
-nav{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;font-weight:bold}nav a:hover{color:#ff6875}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;font-weight:bold}.header-tools{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.site-search{display:flex;gap:5px}.site-search input{width:180px;max-width:48vw;padding:9px;border:1px solid #526477;border-radius:6px}.language-select{padding:9px;border-radius:6px;border:1px solid #526477}nav a:hover{color:#ff6875}
 .breaking{background:var(--red);color:white;padding:9px 5%;font-size:13px}.breaking b{background:white;color:var(--red);padding:3px 8px;margin-right:10px}
 main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gradient(90deg,#041324ed,#04132455),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=85') center/cover;border-radius:14px;padding:45px;color:#fff;min-height:300px;display:flex;align-items:center}
 .hero div{max-width:650px}.eyebrow,.kicker,.category{font-size:11px;font-weight:900;letter-spacing:1.5px;color:#e32636;text-transform:uppercase}.hero .eyebrow{color:#ff7480}.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.08;margin:8px 0}.hero p{color:#e4eaf0}.btn{display:inline-block;background:var(--red);color:#fff;padding:10px 16px;border-radius:4px;font-weight:bold;font-size:12px}
@@ -42,7 +42,7 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
 .live-scores-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:2px solid #e32636;padding-bottom:10px;margin-bottom:12px}
 .live-scores-heading h2{margin:0;color:#071a2f;font-size:24px}
 .live-scores-heading span{font-size:12px;color:#16834a;font-weight:bold}
-.gp-live-match{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:12px 8px;border-bottom:1px solid #edf0f4}
+.gp-live-match{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:12px 8px;border-bottom:1px solid #edf0f4;cursor:pointer}.gp-live-match:hover{background:#f4f7fa}.gp-live-more{display:block;text-align:center;margin:14px auto 2px;padding:10px;background:#071a2f;color:#fff;border-radius:7px;font-weight:bold;font-size:13px}.gp-brand-mark{display:inline-flex;align-items:center;justify-content:center;background:#e32636;color:#fff;font-weight:900;border-radius:5px;padding:4px 7px;font-size:12px;margin-right:8px}
 .gp-live-match:last-child{border-bottom:0}
 .gp-live-teams{font-weight:bold;color:#182536}
 .gp-live-teams small{display:block;font-weight:normal;color:#657386}
@@ -54,7 +54,7 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
 <body>
 <header id="home">
  <div><a class="logo" href="index.html">GP <span>SPORTS</span> HD</a><div class="tagline">BRINGING SMILES TO THE WORLD</div></div>
- <nav><a href="index.html">HOME</a><a href="categories.html">CATEGORIES</a><a href="fan-club.html">FAN CLUB</a><a href="latest-news.html">LATEST NEWS</a></nav>
+ <div class="header-tools"><form class="site-search" id="gp-site-search"><input id="gp-search-input" type="search" placeholder="Search teams, leagues, news..." aria-label="Search"><button class="btn" type="submit">SEARCH</button></form><select class="language-select" id="gp-language" aria-label="Choose language"><option value="">Language</option><option value="en">English</option><option value="sw">Kiswahili</option><option value="fr">Français</option><option value="es">Español</option><option value="pt">Português</option><option value="ar">العربية</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="hi">हिन्दी</option><option value="zh-CN">中文</option></select><nav><a href="index.html">HOME</a><a href="categories.html">CATEGORIES</a><a href="fan-club.html">FAN CLUB</a><a href="latest-news.html">LATEST NEWS</a></nav></div>
 </header>
 <div class="breaking"><b>BREAKING NEWS</b> Football news, results, transfers and updates from Tanzania and around the world.</div>
 <main>
@@ -62,7 +62,7 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
 
 
 <section class="live-scores-section" id="live-scores">
- <div class="live-scores-heading"><h2>⚽ LIVE SCORES</h2><span id="gp-live-status">UPDATING…</span></div>
+ <div class="live-scores-heading"><h2><span class="gp-brand-mark">GP</span> LIVE SCORES</h2><span id="gp-live-status">UPDATING…</span></div>
  <div id="gp-live-list" class="gp-live-empty">Loading live matches…</div>
 </section>
 \n<section class="section" id="categories">
@@ -104,13 +104,13 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
     list.textContent="No live matches at the moment. Check again later.";
    }else{
     list.className="";
-    list.innerHTML=matches.map(match=>{
+    list.innerHTML=matches.slice(0,3).map(match=>{
      const home=match.teams?.home?.name||"Home team";
      const away=match.teams?.away?.name||"Away team";
      const league=match.league?.name||"Football";
      const hs=match.goals?.home??0, as=match.goals?.away??0;
      const minute=match.fixture?.status?.elapsed;
-     return '<div class="gp-live-match"><div class="gp-live-teams"><small>'+league+'</small>'+home+'<small>'+away+'</small></div><div class="gp-live-score">'+hs+' - '+as+'</div><div class="gp-live-minute">'+(minute!==null&&minute!==undefined?minute+"'":"LIVE")+'</div></div>';
+     return '<a class="gp-live-match" href="match.html?id='+encodeURIComponent(match.id||"")+'"><div class="gp-live-teams"><small>'+league+'</small>'+home+'<small>'+away+'</small></div><div class="gp-live-score">'+hs+' - '+as+'</div><div class="gp-live-minute">'+(minute!==null&&minute!==undefined?minute+"'":"LIVE")+'</div></div>';
     }).join("");
    }
    status.textContent="LIVE • AUTO-REFRESH 60s";
@@ -125,7 +125,16 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
  setInterval(refreshGpLiveScores,60000);
 })();
 </script>
-\n</main>
+\n
+<script>
+(function(){
+ const form=document.getElementById("gp-site-search"), input=document.getElementById("gp-search-input");
+ if(form&&input) form.addEventListener("submit",e=>{e.preventDefault();const q=input.value.trim();if(q)location.href="search.html?q="+encodeURIComponent(q);});
+ const lang=document.getElementById("gp-language");
+ if(lang) lang.addEventListener("change",()=>{if(lang.value){if(window.google&&google.translate){new google.translate.TranslateElement({pageLanguage:"en",includedLanguages:"en,sw,fr,es,pt,ar,de,it,hi,zh-CN"}, "google_translate_element");}const select=document.querySelector(".goog-te-combo");if(select){select.value=lang.value;select.dispatchEvent(new Event("change"));}else{window.__gpPendingLanguage=lang.value;const s=document.createElement("script");s.src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";document.head.appendChild(s);window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:"en",includedLanguages:"en,sw,fr,es,pt,ar,de,it,hi,zh-CN"}, "google_translate_element");setTimeout(()=>{const x=document.querySelector(".goog-te-combo");if(x){x.value=window.__gpPendingLanguage;x.dispatchEvent(new Event("change"));}},800);};}}});
+})();
+</script><div id="google_translate_element" style="display:none"></div>
+</main>
 <footer><div class="logo">GP <span>SPORTS</span> HD</div><p>BRINGING SMILES TO THE WORLD 🌍</p><div class="footlinks"><a href="categories/tanzania.html">Tanzania</a><a href="categories/competitions.html">Competitions</a><a href="categories/efootball.html">eFootball</a><a href="categories/fantasy.html">Fantasy</a></div><p style="font-size:11px;color:#9eacbd">© 2026 GP SPORTS HD. All rights reserved.</p></footer>
  <script>
 if ("serviceWorker" in navigator) {
