@@ -25,13 +25,15 @@ const server = http.createServer(async (req, res) => {
             return;
         }
         const apiPath = pathname.slice("/api/goal".length);
-        if (!/^\/(fixtures|news)\/[a-zA-Z0-9_-]+(\/(events|lineups|statistics|cards|substitutions|commentary|odds|live-odds|predictions))?$/.test(apiPath)) {
+        if (!( /^\/fixtures\/[a-zA-Z0-9_-]+(\/(events|lineups|statistics|cards|substitutions|commentary|odds|live-odds|predictions))?$/.test(apiPath) || /^\/news\/match\/[a-zA-Z0-9_-]+$/.test(apiPath) || apiPath === "/news" || apiPath === "/teams" || apiPath === "/leagues" )) {
             res.writeHead(400);
             res.end(JSON.stringify({ error: "Unsupported data request" }));
             return;
         }
         try {
-            const upstream = await fetch("https://api.goal-api.com/v1" + apiPath, {
+            const upstreamUrl = new URL("https://api.goal-api.com/v1" + apiPath);
+            upstreamUrl.search = new URL(req.url, `http://${req.headers.host}`).search;
+            const upstream = await fetch(upstreamUrl, {
                 headers: { Authorization: `Bearer ${API_KEY}`, Accept: "application/json" }
             });
             const body = await upstream.json();
