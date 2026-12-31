@@ -130,14 +130,16 @@ const server = http.createServer(async (req, res) => {
             };
             const matches = fixtures.map(match => {
                 const score = match.score || match.scores || match.goals || match.result || {};
-                const homeScore = scoreValue(match.homeScore, match.scoreHome, match.home_goals, score.home, score.homeScore, score.home_score, score.fulltime?.home, score.current?.home);
-                const awayScore = scoreValue(match.awayScore, match.scoreAway, match.away_goals, score.away, score.awayScore, score.away_score, score.fulltime?.away, score.current?.away);
+                const homeScore = scoreValue(match.homeScore, match.homeTeamScore, match.scoreHome, match.home_goals, score.home, score.homeScore, score.home_score, score.fulltime?.home, score.current?.home);
+                const awayScore = scoreValue(match.awayScore, match.awayTeamScore, match.scoreAway, match.away_goals, score.away, score.awayScore, score.away_score, score.fulltime?.away, score.current?.away);
+                const statusText = match.matchStatus || match.matchPeriod || match.status || "";
+                const elapsed = match.matchElapsed ?? match.minute ?? match.elapsed ?? null;
                 return {
                 id: match.id || match.apiId || match.fixtureId || "",
                 league: { name: match.league?.name || match.leagueName || "Football" },
                 teams: {
-                    home: { name: match.homeTeam?.name || "Home team", logo: match.homeTeam?.logo || match.homeTeam?.image || match.homeTeam?.crest || match.homeTeam?.logoUrl || match.homeTeam?.badge || "", id: match.homeTeam?.id || match.homeTeam?.apiId || "" },
-                    away: { name: match.awayTeam?.name || "Away team", logo: match.awayTeam?.logo || match.awayTeam?.image || match.awayTeam?.crest || match.awayTeam?.logoUrl || match.awayTeam?.badge || "", id: match.awayTeam?.id || match.awayTeam?.apiId || "" }
+                    home: { name: match.homeTeam?.name || match.homeTeamName || "Home team", logo: match.homeTeam?.logo || match.homeTeam?.image || match.homeTeam?.crest || match.homeTeam?.logoUrl || match.homeTeam?.badge || "", id: match.homeTeam?.id || match.homeTeam?.apiId || "" },
+                    away: { name: match.awayTeam?.name || match.awayTeamName || "Away team", logo: match.awayTeam?.logo || match.awayTeam?.image || match.awayTeam?.crest || match.awayTeam?.logoUrl || match.awayTeam?.badge || "", id: match.awayTeam?.id || match.awayTeam?.apiId || "" }
                 },
                 goals: {
                     home: homeScore,
@@ -145,8 +147,8 @@ const server = http.createServer(async (req, res) => {
                 },
                 fixture: {
                     status: {
-                        elapsed: match.matchElapsed ?? match.matchMinute ?? null,
-                        short: match.matchStatus || ""
+                        elapsed,
+                        short: statusText
                     }
                 }
             };
