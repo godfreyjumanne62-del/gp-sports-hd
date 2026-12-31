@@ -23,7 +23,7 @@ FEEDS = [
 
 def clean(value):
  value=re.sub(r"<[^>]+>"," ",value or "")
- return re.sub(r"\\s+"," ",unescape(value)).strip()
+ return re.sub(r"\s+"," ",unescape(value)).strip()
 
 def fetch_feed(category,query):
  url="https://news.google.com/rss/search?q="+quote(query)+"&hl=en-TZ&gl=TZ&ceid=TZ:en"
@@ -61,7 +61,7 @@ def main():
  balanced.sort(key=lambda x:x["published"],reverse=True)
  payload={"updatedAt":datetime.now(timezone.utc).isoformat(),"count":len(balanced),"articles":balanced}
  with open("news.json","w",encoding="utf-8") as file:
-  json.dump(payload,file,ensure_ascii=False,indent=2); file.write("\\n")
+  json.dump(payload,file,ensure_ascii=False,indent=2); file.write("\n")
  print(f"Saved {payload['count']} fresh headlines from the last 24 hours.")
 
 if __name__=="__main__": main()
