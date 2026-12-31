@@ -9,7 +9,8 @@ const inFlight = new Map();
 const CACHE_MAX_ENTRIES = 500;
 
 function cacheTtl(path) {
-    if (path === "/fixtures/live") return 20000;
+    if (path === "/fixtures/live") return 60000;
+    if (path.startsWith("/fixtures/date/")) return 300000;
     if (path === "/news" || path.startsWith("/news/match/")) return 300000;
     if (path === "/teams" || path === "/leagues") return 21600000;
     if (path === "/players/search" || path === "/players") return 600000;
