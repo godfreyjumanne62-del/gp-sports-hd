@@ -132,7 +132,7 @@ const server = http.createServer(async (req, res) => {
                 const score = match.score || match.scores || match.goals || match.result || {};
                 const homeScore = scoreValue(match.homeScore, match.scoreHome, match.home_goals, score.home, score.homeScore, score.home_score, score.fulltime?.home, score.current?.home);
                 const awayScore = scoreValue(match.awayScore, match.scoreAway, match.away_goals, score.away, score.awayScore, score.away_score, score.fulltime?.away, score.current?.away);
-                return ({
+                return {
                 id: match.id || match.apiId || match.fixtureId || "",
                 league: { name: match.league?.name || match.leagueName || "Football" },
                 teams: {
@@ -149,6 +149,7 @@ const server = http.createServer(async (req, res) => {
                         short: match.matchStatus || ""
                     }
                 }
+            };
             });
 
             res.writeHead(200);
