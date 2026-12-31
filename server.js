@@ -71,7 +71,7 @@ const server = http.createServer(async (req, res) => {
             return;
         }
         const apiPath = pathname.slice("/api/goal".length);
-        if (!( /^\/fixtures\/[a-zA-Z0-9_-]+(\/(events|lineups|statistics|cards|substitutions|commentary|odds|live-odds|predictions))?$/.test(apiPath) || /^\/news\/match\/[a-zA-Z0-9_-]+$/.test(apiPath) || apiPath === "/news" || apiPath === "/teams" || apiPath === "/leagues" || apiPath === "/players" || apiPath === "/players/search" || /^\/players\/[a-zA-Z0-9_-]+(\/statistics)?$/.test(apiPath) || /^\/teams\/[a-zA-Z0-9_-]+(\/(players|upcoming|fixtures|results|statistics))?$/.test(apiPath) || /^\/coaches\/team\/[a-zA-Z0-9_-]+$/.test(apiPath) )) {
+        if (!( /^\/fixtures\/[a-zA-Z0-9_-]+(\/(events|lineups|statistics|cards|substitutions|commentary|odds|live-odds|predictions))?$/.test(apiPath) || /^\/fixtures\/date\/\d{4}-\d{2}-\d{2}$/.test(apiPath) || /^\/news\/match\/[a-zA-Z0-9_-]+$/.test(apiPath) || apiPath === "/news" || apiPath === "/teams" || apiPath === "/leagues" || apiPath === "/players" || apiPath === "/players/search" || /^\/players\/[a-zA-Z0-9_-]+(\/statistics)?$/.test(apiPath) || /^\/teams\/[a-zA-Z0-9_-]+(\/(players|upcoming|fixtures|results|statistics))?$/.test(apiPath) || /^\/coaches\/team\/[a-zA-Z0-9_-]+$/.test(apiPath) )) {
             res.writeHead(400);
             res.end(JSON.stringify({ error: "Unsupported data request" }));
             return;
