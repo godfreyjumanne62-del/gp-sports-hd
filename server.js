@@ -118,8 +118,21 @@ const server = http.createServer(async (req, res) => {
                     ? [payload.data]
                     : [];
 
-            // Keep the response shape expected by the existing website script.
-            const matches = fixtures.map(match => ({
+            // Read score fields from the provider without inventing 0-0 when missing.
+            const scoreValue = (...values) => {
+                for (const value of values) {
+                    if (value !== undefined && value !== null && value !== "") {
+                        const n = Number(value);
+                        if (Number.isFinite(n)) return n;
+                    }
+                }
+                return null;
+            };
+            const matches = fixtures.map(match => {
+                const score = match.score || match.scores || match.goals || match.result || {};
+                const homeScore = scoreValue(match.homeScore, match.scoreHome, match.home_goals, score.home, score.homeScore, score.home_score, score.fulltime?.home, score.current?.home);
+                const awayScore = scoreValue(match.awayScore, match.scoreAway, match.away_goals, score.away, score.awayScore, score.away_score, score.fulltime?.away, score.current?.away);
+                return ({
                 id: match.id || match.apiId || match.fixtureId || "",
                 league: { name: match.league?.name || match.leagueName || "Football" },
                 teams: {
@@ -127,8 +140,8 @@ const server = http.createServer(async (req, res) => {
                     away: { name: match.awayTeam?.name || "Away team", logo: match.awayTeam?.logo || match.awayTeam?.image || match.awayTeam?.crest || match.awayTeam?.logoUrl || match.awayTeam?.badge || "", id: match.awayTeam?.id || match.awayTeam?.apiId || "" }
                 },
                 goals: {
-                    home: match.homeScore ?? 0,
-                    away: match.awayScore ?? 0
+                    home: homeScore,
+                    away: awayScore
                 },
                 fixture: {
                     status: {
@@ -136,7 +149,7 @@ const server = http.createServer(async (req, res) => {
                         short: match.matchStatus || ""
                     }
                 }
-            }));
+            });
 
             res.writeHead(200);
             res.end(JSON.stringify({ response: matches }));
