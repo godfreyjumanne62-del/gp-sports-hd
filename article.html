@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sw"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a2f"><title>Habari | GP SPORTS HD</title>
+<link rel="icon" type="image/svg+xml" href="/gp-sports-hd/icons/gp-classic.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#182536;font:16px/1.75 Arial,sans-serif}
+header{background:#071a2f;color:#fff;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:900;color:#fff;text-decoration:none}.logo span{color:#ff4555}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:bold}
+main{width:min(900px,92%);margin:28px auto 60px}.back{color:#e32636;text-decoration:none;font-weight:bold;font-size:13px}
+.kicker{color:#e32636;font-size:11px;font-weight:900;letter-spacing:1.5px;margin:20px 0 8px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.18;color:#071a2f;margin:8px 0 12px}
+.meta{color:#68788b;font-size:13px;margin-bottom:20px}
+.hero{width:100%;max-height:500px;object-fit:cover;border-radius:14px;background:#dce4ed;display:none}
+.article{background:#fff;padding:clamp(20px,4vw,42px);border-radius:14px;margin-top:22px;box-shadow:0 5px 24px #071a2f0d}
+.lead{font-size:19px;line-height:1.65;color:#34465a;font-weight:600}
+.body{font-size:17px;line-height:1.9;color:#26384b;white-space:pre-line}
+.source{display:inline-block;margin-top:20px;padding:12px 17px;background:#e32636;color:#fff;text-decoration:none;border-radius:7px;font-weight:900}
+.notice{background:#f4f7fa;border-left:4px solid #e32636;padding:14px;color:#536477;font-size:14px}
+footer{background:#071a2f;color:#cbd5e1;text-align:center;padding:25px}
+@media(max-width:600px){nav{gap:12px}.body{font-size:16px}}
+</style></head><body>
+<header><div><a class="logo" href="index.html">GP <span>SPORTS</span> HD</a><div style="font-size:10px;letter-spacing:2px;color:#d5deea">BRINGING SMILES TO THE WORLD</div></div><nav><a href="index.html">HOME</a><a href="categories.html">CATEGORIES</a><a href="latest-news.html">LATEST NEWS</a></nav></header>
+<main><a class="back" href="javascript:history.back()">← RUDI KWENYE HABARI</a><article class="article">
+<div class="kicker" id="category">GP SPORTS HD • HABARI</div><h1 id="title">Inapakia habari...</h1><div class="meta" id="meta"></div>
+<img class="hero" id="hero" alt="">
+<p class="lead" id="lead"></p><div class="body" id="body"></div>
+<p class="notice" id="notice" hidden></p><a class="source" id="source" target="_blank" rel="noopener noreferrer">SOMA CHANZO CHA HABARI ↗</a>
+</article></main><footer>© 2027 GP SPORTS HD • Bringing Smiles to the World</footer>
+<script>
+(async()=>{
+const params=new URLSearchParams(location.search),target=params.get("url");
+const title=document.getElementById("title"),lead=document.getElementById("lead"),body=document.getElementById("body"),hero=document.getElementById("hero"),source=document.getElementById("source"),notice=document.getElementById("notice");
+try{
+const r=await fetch("news.json?article="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("feed");
+const data=await r.json(),a=(data.articles||[]).find(x=>x.link===target);
+if(!a)throw Error("notfound");
+document.title=a.title+" | GP SPORTS HD";title.textContent=a.title;
+document.getElementById("category").textContent=(a.category||"FOOTBALL NEWS").toUpperCase()+" • GP SPORTS HD";
+document.getElementById("meta").textContent=(a.source||"Sports News")+" • "+(a.published?new Date(a.published).toLocaleString():"");
+lead.textContent=a.description||"Habari hii imekusanywa na GP SPORTS HD.";
+const paragraphs=String(a.fullText||"").split(/\n+/).map(x=>x.trim()).filter(Boolean);
+body.textContent=paragraphs.length?paragraphs.join("\n\n"):"";
+if(a.image){hero.src=a.image;hero.alt=a.title;hero.style.display="block";hero.onerror=()=>hero.style.display="none"}
+source.href=a.publisherUrl||a.link||"#";
+if(!a.fullText||a.fullText.trim().length<250){notice.hidden=false;notice.textContent="Chanzo kimetoa maelezo mafupi pekee kwenye taarifa tuliyopokea. Kwa taarifa kamili na maelezo zaidi, fungua chanzo rasmi kupitia kitufe hapa chini. GP SPORTS HD haitaongeza taarifa ambazo hazijathibitishwa."}
+}catch(e){title.textContent="Habari haipatikani kwa sasa";lead.textContent="Tafadhali rudi kwenye ukurasa wa habari na ujaribu tena.";body.textContent="";}
+})();
+</script></body></html>
