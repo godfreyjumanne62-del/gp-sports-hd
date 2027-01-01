@@ -1,16 +1,378 @@
 {
-  "updatedAt": "2027-01-01T17:56:52.286171+00:00",
-  "count": 64,
+  "updatedAt": "2027-01-01T23:09:24.378375+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title": "عرض نقاط الجولة الأخيرة - Fantasy Premier League",
+      "description": "عرض نقاط الجولة الأخيرة Fantasy Premier League",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc0VYTk5QX05wemRkZ0ZRaklNYy1sR1lhQXBqT3cwS0NrTGVxcjFCZ3ZsNmc4M0ZkTHpNWjFYZnpoTVA5eEU2MTJlLVVja1NQbzU3WFJTSEhwVDBqWUIzMk1XdXhXcFNlblRB?oc=5",
+      "source": "Fantasy Premier League",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T23:04:34+00:00",
+      "image": "",
+      "fullText": "عرض نقاط الجولة الأخيرة Fantasy Premier League",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Napoli's eight-season transfer net spend reaches €204m under De Laurentiis - 懂球帝",
+      "description": "Napoli's eight-season transfer net spend reaches €204m under De Laurentiis 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2RU1DaW43al9KUGVjRE5pcDFIWWI0OF83SVBNVlVTOWVrNmdnLV9yVXBHYl9YMG4zQ0JiODJ6LW1hS3JqODZkVlNsMmxDQnc?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T22:32:00+00:00",
+      "image": "",
+      "fullText": "Napoli's eight-season transfer net spend reaches €204m under De Laurentiis 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "CAF expresses its condolences following the passing of Mamelodi Sundowns player Arthur Sales - CAFOnline.com",
+      "description": "CAF expresses its condolences following the passing of Mamelodi Sundowns player Arthur Sales CAFOnline.com",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMW11dmVsTE1qemFTMGVXX1liWEE3Z3NXWTNneEF5bTN2eFRIVHZra1RLNjN4ZUdIa3dwRTFiQUdrOHN1eW9BY0lIS3RWWDlrVE1YNlo3MDdxc1pkcE5SVHdXYzJzZ3NsQndjVnhscENQSDBfekJzbEFCOGY0Q0RRczNZWUVZYTB1V2lySVIzRFQtMldnc2hfSnQ4WDFJWG5VOS1OZmREUFY2eDliT2lDYl8tZmRIXzlramgzcXZzN2ljMmRVZ1VZMDI3REd2LThE?oc=5",
+      "source": "CAFOnline.com",
+      "category": "Football Competitions",
+      "published": "2027-01-01T22:16:12+00:00",
+      "image": "",
+      "fullText": "CAF expresses its condolences following the passing of Mamelodi Sundowns player Arthur Sales CAFOnline.com",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "TMW: Dovbyk loan to Valencia imminent, Alexis Sánchez close to Universidad de Chile - 懂球帝",
+      "description": "TMW: Dovbyk loan to Valencia imminent, Alexis Sánchez close to Universidad de Chile 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tU0phdXlTbGxpVFBYYm9zZ1YzcmRMbWVtVDdiMFU4NnhIUzU1MmJNUF9xTzF1V3d0czFwM0RpdXhkTWVDVThxWjdOSFRUMk5uY0R5Q3Vncw?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T22:01:00+00:00",
+      "image": "",
+      "fullText": "TMW: Dovbyk loan to Valencia imminent, Alexis Sánchez close to Universidad de Chile 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Football Lineups - Sportsgambler",
+      "description": "Football Lineups Sportsgambler",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ2NvaFVWa0dCVE5ZZ0ZSUUI1aVhLMzZtZFJxMnFYaUxQTXhiUk1pamxWVTNpUFRYN01XV0JmQzAyVDBOdFFfXzBGOUFQRUN6MjlPSmJjc3VMWlk?oc=5",
+      "source": "Sportsgambler",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T21:48:47+00:00",
+      "image": "",
+      "fullText": "Football Lineups Sportsgambler",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles - NewsBreak: Local News & Alerts",
+      "description": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjRvdmRHdmRaeEtwYzRFTzc3MkV5QXg0bjJDbFZVVUg3MTdkZDZZSmlPSnNhODE2REN1ZFY4c3dLSUYxNnJKZHVDMWQ1amtJUmdEQzhjbzRHY2NfVFh6d1lLZ3NHbHhENF9kdDJmTkpWZmJCRk43eldzRDhZYmN4TmhvLUMwdlBJWElJN0Z3S012VVZ2SlVkVXpnbzduS28zSHpYdTJORGZNUnNQaUVNd0lBZlFUcWxqSGdXV1NIRUlIRl9Zb2R1T0NiYW9uNlU?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T21:42:17+00:00",
+      "image": "",
+      "fullText": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles NewsBreak: Local News & Alerts",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "UEFA Champions League Injuries & Suspensions - Sportsgambler",
+      "description": "UEFA Champions League Injuries & Suspensions Sportsgambler",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QVV9oWldpc3Z2REtLbzg0bVA4Tnl3RXFpaTVERy1HMDU4alplWFpjNFdxdzBsRmpWLUk3R1V2Szd3ZE9vMTZhcVc2bHNPQ3dmcG9vbF9RdGx3NGV0UGdpX2UxRzduQ0tfOW8zZzRzTl9kcnJPMjJKTWVB?oc=5",
+      "source": "Sportsgambler",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T21:32:59+00:00",
+      "image": "",
+      "fullText": "UEFA Champions League Injuries & Suspensions Sportsgambler",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Mamelodi Sundowns Confirm Death of Brazilian Forward Arthur Sales, 24 - The Voice of Africa",
+      "description": "Mamelodi Sundowns Confirm Death of Brazilian Forward Arthur Sales, 24 The Voice of Africa",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeURHWXVTNDU0dEVMREFZN3c2aTVyRERvOHprY3VQU3BYSV94M3hHZ000blNMZk9xajR6U2U2Z1VPZDFNcUpTWGZadUo4OVdTdjZJeHlkaVdhWUlCdEJIUUd4eXFxRmFnYVUzWm1pajNfeTNzelhUQjQ2bElZSEVKTjBVMlIwWll4MUE?oc=5",
+      "source": "The Voice of Africa",
+      "category": "Football Competitions",
+      "published": "2027-01-01T20:58:48+00:00",
+      "image": "",
+      "fullText": "Mamelodi Sundowns Confirm Death of Brazilian Forward Arthur Sales, 24 The Voice of Africa",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset? - The New York Times",
+      "description": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset? The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3RiT21FT1M1eE96ejdEOFVKZmN6OVY3SFpSeVd0MURzZUZ5ODEtcjRvUWxfZDNySExRczdSNHZiRUFmZG1RdkxqRTltQ1EtRldjRm9IZVB5U2E3TEp6THFBUkh5VmpZcEhqaExTOThIUWMxc2YxZlJfWWlmWlFVRkdjcHRmVlVsdEgxeXpnZ0pjZw?oc=5",
+      "source": "The New York Times",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T20:57:08+00:00",
+      "image": "",
+      "fullText": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset? The New York Times",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "FPL tips for 2026/27: The Ultimate Guide to Gameweek 19 - Fantasy Football Hub",
+      "description": "FPL tips for 2026/27: The Ultimate Guide to Gameweek 19 Fantasy Football Hub",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1ZGX3BZWHRibTV3R2J1RjNkWE9BQ2hnSFh5bFJKU0tYRGo3QzlBWGZkZ0JXc0ExN2JKWHM3NTc3MDZHM0IybXFzRnJZM3hWWkZKdmszbjVWcUdRRUhOYmk1QWdicm5tOUdEbDhVLXFCMVZBUl8xVmtXekdzZDFqa1lza3pFeFFaR0VpblBuSnBGX0lSX0xR?oc=5",
+      "source": "Fantasy Football Hub",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T20:48:43+00:00",
+      "image": "",
+      "fullText": "FPL tips for 2026/27: The Ultimate Guide to Gameweek 19 Fantasy Football Hub",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Iowa dragged Notre Dame into the Cotton Bowl fight it wanted, but Irish live up to hype - The New York Times",
+      "description": "Iowa dragged Notre Dame into the Cotton Bowl fight it wanted, but Irish live up to hype The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEhPRkdNOGdvYkVETHdIcjhoWHQ4ZjMtb0UwYXk0RUs0OVM1S201aGNiWnh4dmZuUWFxdW9YX0N1MGpvdzN2MTI1UHhOVHdIVHIyT25oTUg5dDZzQXJMMXVGUDJrd2MxbHdBWWdhWjRySUtBVlM5VTFkMWNVLWFid3VyTS1ZUm1CUGlRTk5SYkphSEdtWnl0aQ?oc=5",
+      "source": "The New York Times",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T20:29:00+00:00",
+      "image": "",
+      "fullText": "Iowa dragged Notre Dame into the Cotton Bowl fight it wanted, but Irish live up to hype The New York Times",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Watch Monza vs Milan live today: who is showing the match on TV and via live stream? - Goal.com",
+      "description": "Watch Monza vs Milan live today: who is showing the match on TV and via live stream? Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObWc1LVZzVnpNaDQtSzV6UUxEMUNEbkp1MzZrRFpTcHdLWDlnMjdtdDBQN01XX01uWXNTeFY4Sk9KT0xqeGZwQ1FnajdKNGNaZ0tUcEpjNWdVOHRhdU83YVN4ZjAzSU1pQlRndTFjdjBoaldPZF9lam8tWG1MZnhWekoyVFQ2b0s2QmFyMkdRczBRWDZUQ2w3bnRqRTE5YWlVWnlldzloWUp0aUpITHFQcUFoUTM0Z244R1Q0NlhWOW1WMlJfeWpQbmxsUlF4TGs?oc=5",
+      "source": "Goal.com",
+      "category": "Football Competitions",
+      "published": "2027-01-01T20:21:35+00:00",
+      "image": "",
+      "fullText": "Watch Monza vs Milan live today: who is showing the match on TV and via live stream? Goal.com",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "FPL Gameweek 19 tips: Best players, predicted line-ups, team news + more - Fantasy Football Scout",
+      "description": "FPL Gameweek 19 tips: Best players, predicted line-ups, team news + more Fantasy Football Scout",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnFPa1lPMDVwV1BzcmVZRE1fNU1DcXRMWnZjSmVxRjFGNnFSRVJIWTlmMElGSGhzV01vWExtQjJrUnlPSzFyUk1lS3I2WUU2azBsQjlSazhBZGNRUnFvOEM3a1hIc3I4R3lCaGZhaTJ3dGR4elNyMjdFREFwRHlEVVh0dzMzLTZ2TllKV2YwWi1ObjZ4ZTBqdWtOc3BEOUQxVXpZd3ZOTDhkdldvUVE?oc=5",
+      "source": "Fantasy Football Scout",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T20:20:14+00:00",
+      "image": "",
+      "fullText": "FPL Gameweek 19 tips: Best players, predicted line-ups, team news + more Fantasy Football Scout",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "CAF Champions League Standings 2026/27: #1 ES Tunis (9, +5) - 懂球帝",
+      "description": "CAF Champions League Standings 2026/27: #1 ES Tunis (9, +5) 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85TVFnanVNME9yVUVrT2VvbWhlX1kwM1JBZXp1bXpwSHdJVW01ZWdGS3RPbElnRE1lSVhoTjdnbTU4VEdZSkNQNjhFR1dfSE9WdkE?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T20:17:00+00:00",
+      "image": "",
+      "fullText": "CAF Champions League Standings 2026/27: #1 ES Tunis (9, +5) 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Stadions Arkadija: capacity, Rīgas FS home record and match stats - 懂球帝",
+      "description": "Stadions Arkadija: capacity, Rīgas FS home record and match stats 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9waFBWYV9UYnZPZ3JabE1kZUFzaFFhQVpsNGVrWmpFOG9uc1pscmRYYWFrV1hId2FXLVRxYWRVTjVWQ0NYYmliN2oyb3BOY1BYX3FjOVlZUWM?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T20:04:16+00:00",
+      "image": "",
+      "fullText": "Stadions Arkadija: capacity, Rīgas FS home record and match stats 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Barcelona spend €912.9m on transfers across eight seasons with €93.5m net deficit - 懂球帝",
+      "description": "Barcelona spend €912.9m on transfers across eight seasons with €93.5m net deficit 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSNEhkUERZZTdscERMX3JscmhTZHZCMUpwc1BtQ3YxaXFldjNReVAwUkpacGpoLU9nUXNIcUNYTzVleDE0Ry1OTEFkSXNRMTQ?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T20:02:00+00:00",
+      "image": "",
+      "fullText": "Barcelona spend €912.9m on transfers across eight seasons with €93.5m net deficit 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Week 17 Fantasy Football Start ‘Em Picks: Your Fantasy Football Super Bowl Guide - Seattle Seahawks",
+      "description": "Week 17 Fantasy Football Start ‘Em Picks: Your Fantasy Football Super Bowl Guide Seattle Seahawks",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlBzYVNlVU8tWGVRbU95TmxxbWlRYmw4LW5jVnpKVmlGLWFFUjRtUFV1aXVNRHV2ZTN0SklRSXdZU1NmLThfWjJmMm81MjNSTGJnLXBlZTU4clR1UE1ERUVQN2ZYOEstNEJxcEpjZHprS3pjWlBVbHJ4eGlqbzIxNHYzajlScFZYckpuY2w5VTRqM2R1alpGeDJSQ082ZXZIQlp4dkVtT3hid283?oc=5",
+      "source": "Seattle Seahawks",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T19:57:09+00:00",
+      "image": "",
+      "fullText": "Week 17 Fantasy Football Start ‘Em Picks: Your Fantasy Football Super Bowl Guide Seattle Seahawks",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Kaplakrikavöllur: capacity, FH home record and match stats - 懂球帝",
+      "description": "Kaplakrikavöllur: capacity, FH home record and match stats 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1b1NjM2x1TmYtdTh6Wk5aX3NzREZzN3c5Z0w3TGViSkdoMi1NM2J1dXZJZ1JDM1B1bnM4SWc4aWprSGFseXNscFVzbnU0RE9BSzNYdWpWQVo?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T19:51:50+00:00",
+      "image": "",
+      "fullText": "Kaplakrikavöllur: capacity, FH home record and match stats 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "AS FAR Part Ways With Coach Pedro Gonçalves Despite Impressive Start to Season - Africa Top Sports",
+      "description": "AS FAR Part Ways With Coach Pedro Gonçalves Despite Impressive Start to Season Africa Top Sports",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTI0bW4tcW9oUFFfRkNUdUdkNTktdXBfczNRNHA5S0xGWkl5cFlJM2l5TTJqdVdzQUJ1Y2w4OHJ1Q3RnZ3daVHVOUGlQcXpVQnJFVHVocjcwUmJERlR5RUh1cEo5b0tkamJDcmFiaVBDdExBYWxISDBQelVIY0NHMFFwV1oyWE9EVEx1NzhIdG5UQXktYXJhRE1ZdzA5TWk0bVZ1aU1OTjYxb3VHRWxV?oc=5",
+      "source": "Africa Top Sports",
+      "category": "Football Competitions",
+      "published": "2027-01-01T19:37:14+00:00",
+      "image": "",
+      "fullText": "AS FAR Part Ways With Coach Pedro Gonçalves Despite Impressive Start to Season Africa Top Sports",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Live football on TV today - Radio Times",
+      "description": "Live football on TV today Radio Times",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xQzJZclp2TTRIWXdOcWI4YkxpYW1XbXNTWnRfZ1EwWG1KV2VHb1ZMalhldnI0YmdtY2xtVGh0VzhtTEI4LTdkOV9mRlUyM2o0R1FXZG5mb1h5VkJhZkZoRnRLazZuTkF2NjZ3b1hGdlhoYTNrQ21QeENOMkN1Zw?oc=5",
+      "source": "Radio Times",
+      "category": "Football Competitions",
+      "published": "2027-01-01T19:32:10+00:00",
+      "image": "",
+      "fullText": "Live football on TV today Radio Times",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "FPL Injuries & Suspensions – Premier League Team News & Return Dates - 懂球帝",
+      "description": "FPL Injuries & Suspensions – Premier League Team News & Return Dates 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yQUtialdBdmx3R1FEVEduQTdSYUMxOGNwVjJzVlFlT0VaT2t2bUJ0c2ZEYXMtY1ZCTUZiaWF3bHRsZGJWSEN2V1RnTE5UX0tl?oc=5",
+      "source": "懂球帝",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T19:30:00+00:00",
+      "image": "",
+      "fullText": "FPL Injuries & Suspensions – Premier League Team News & Return Dates 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "UEFA Champions League 2026/27 36-Team Table, Cut-Off & Fixtures - 懂球帝",
+      "description": "UEFA Champions League 2026/27 36-Team Table, Cut-Off & Fixtures 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IV3N5OGVfeGNxMmE2YXRWXzBqZVhXcy1WZnJUdDBKTVBJYjBKMk1sOGhQYUdPQmU5VlZKbEViM1FobHMyeXR1TUxra3BaODVJM2paWnRR?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T19:29:19+00:00",
+      "image": "",
+      "fullText": "UEFA Champions League 2026/27 36-Team Table, Cut-Off & Fixtures 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "CAF Under Pressure To Reinstate CHAN - BSN Sports",
+      "description": "CAF Under Pressure To Reinstate CHAN BSN Sports",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43TEFGYkdMZFg5ZnpuMnljelE2YnNnZFJOTG1TN1YzUU11ay1qcWhDZHptU2dQV3B4OUNJT2U1QWxENDdaeFVFNkhKWGU4RUQ5UWcwRzR0QVE3Nms5QWhtVjh5bk5HWmxZa0ZOYVgzSUtxSDUy?oc=5",
+      "source": "BSN Sports",
+      "category": "Football Competitions",
+      "published": "2027-01-01T19:25:08+00:00",
+      "image": "",
+      "fullText": "CAF Under Pressure To Reinstate CHAN BSN Sports",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Fantasy football Week 17 PPR Cheat Sheet: The best way to set your lineups for your Championship game - CBS Sports",
+      "description": "Fantasy football Week 17 PPR Cheat Sheet: The best way to set your lineups for your Championship game CBS Sports",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMnFjYlRWbHZxYkFEek5USlRsN1RzaF9NcmxCbllWMERpVmhvWDdIbXZrWTBPLVBwU2k4aWs3em15bnk2MVVQNkdsN0NGS1N3bTBYUjAzVTVpNWR3Ql9CcWdvVEVjMXliaFFDWkp6cDJfY0wtaERnVGZ5MF9pdE42SG5LMGpZTFJGZzFqeEpYeUdrVi15VzJfaFZZeDZGYlB0NkIxdVdDcDU2UFJtOTM5cEsxV2ljX2JGWWVwMHB6VUF3NGRCU2ItdEtZdFlfWVp1R3VwVGxpTDZBeWdvdmN2eEh5dw?oc=5",
+      "source": "CBS Sports",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T19:22:00+00:00",
+      "image": "",
+      "fullText": "Fantasy football Week 17 PPR Cheat Sheet: The best way to set your lineups for your Championship game CBS Sports",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Jadwal Live: Today's Football Matches, Live Scores & Fixtures - jadwallive.com",
+      "description": "Jadwal Live: Today's Football Matches, Live Scores & Fixtures jadwallive.com",
+      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBoYnIwNk05Vm9MZVhOa1NRMEo1cnBiMUhnVkhfVHh6Zjk3QU9ma3cxLXQ3d293eFFyeU81ODFn?oc=5",
+      "source": "jadwallive.com",
+      "category": "Football Competitions",
+      "published": "2027-01-01T19:12:50+00:00",
+      "image": "",
+      "fullText": "Jadwal Live: Today's Football Matches, Live Scores & Fixtures jadwallive.com",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Man United face 7 top-nine foes in a row after 2-0 wins; Andrey Santos out for Brighton - 懂球帝",
+      "description": "Man United face 7 top-nine foes in a row after 2-0 wins; Andrey Santos out for Brighton 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jSVJESDJHUEMwejhoWndWZGh3NXBMN2d2XzBXb1ljWk1ONzNkZkI0YmVORDNnMHZIOTM0Sk14RXpKdmQwQ18xMTRscEd5d1U?oc=5",
+      "source": "懂球帝",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T19:03:00+00:00",
+      "image": "",
+      "fullText": "Man United face 7 top-nine foes in a row after 2-0 wins; Andrey Santos out for Brighton 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Report: Botafogo in advanced talks with Bahia over permanent sale of Artur - 懂球帝",
+      "description": "Report: Botafogo in advanced talks with Bahia over permanent sale of Artur 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wclFoUWNNVmdYS3hWNXNGTUZ6bFI3bGpRaG9DSi1EMmRuRDBKRGdKSVlFNVJieTd3ellxQVNJdHdpREJ5b1B4c0xBdnBOOWlGbmg3VlRNaw?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T18:56:00+00:00",
+      "image": "",
+      "fullText": "Report: Botafogo in advanced talks with Bahia over permanent sale of Artur 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Joel Pereira says 55% leaning towards Lech Poznań exit, 1% chance of retiring there - 懂球帝",
+      "description": "Joel Pereira says 55% leaning towards Lech Poznań exit, 1% chance of retiring there 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zRjVXSWFFVzRzWUpEdEZmVGNvakxhTHk1eUo4NUpSQ0xhbEVMQmVuQUcxTE9XVVlraEtUbC1LV1FMR0k0MWlWcEN1VU5qMjQ?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T18:47:00+00:00",
+      "image": "",
+      "fullText": "Joel Pereira says 55% leaning towards Lech Poznań exit, 1% chance of retiring there 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Fenerbahçe return to Champions League after 18 years but finish 2026 sixth in Süper Lig - 懂球帝",
+      "description": "Fenerbahçe return to Champions League after 18 years but finish 2026 sixth in Süper Lig 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzRlBXUG1yaDhzZzRMX0NmeVVUY2tXdF9hYjc5YVNBZWYxMk5hTUNNMmFTTjFQX2RRQ3psMEMyQUUxVFFhVEh4MktNdDlqWFU?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T18:33:00+00:00",
+      "image": "",
+      "fullText": "Fenerbahçe return to Champions League after 18 years but finish 2026 sixth in Süper Lig 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "AFCON 2028: Morocco in line to host again · SNA - Sport News Africa",
+      "description": "AFCON 2028: Morocco in line to host again · SNA Sport News Africa",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFRmaXRDZTFRRjY2S0U5ajZsZ0VhWV9DSE9VeTJseFVIZDVpVERWSGNONVVzdjJHRHkwVFBuZmJCaFM4aFlNMlBjWmJfNjZQVkc4bFNzc1RRUVlUOEJSMFZPMW5kY0JLS0RJNGxoRF90dmR1SmtLaU1YLTROcXRBY3JVdw?oc=5",
+      "source": "Sport News Africa",
+      "category": "Football Competitions",
+      "published": "2027-01-01T18:31:24+00:00",
+      "image": "",
+      "fullText": "AFCON 2028: Morocco in line to host again · SNA Sport News Africa",
+      "author": "",
+      "publisherUrl": ""
+    },
     {
       "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model - CBS Sports",
       "description": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model CBS Sports",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnpyN0d4RFJFSVlrcV8zNC1zNC1NZFUybi1MSFRqdWpYZzRnaEh6V2UtVjJKWEk2MjNKVTRmY201OHhFRTRDQU9vT09lZFg2Mm10WUlkdy1tZXRES2J0aHlmcGtKbkJxZXJCcVJ5ZFd0ZlMxWGxXYTRXa2wtZGFxTm1NU2Y5WlA4OW54blNqU2taaGtDVjZfQUdwbG1NcUMxam5yMHlOWWN4VFFTbFBmYldzMlo5Y2JTWHc4a2YxUVlEV2FjNTVCN2lPVmlGRlFFVG5FYXF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM0txRzZZQ0l1R2VLaXQyVWQwemlwWkJzU3hzczVWdWN4ZEhtSnBiUmtLbzBrYnVnUUJXbGhRRnNKdDNPVzkydVd3VXR0MmkydVoyb3h2NUo3c3hXM0ROdGViLWtSRjA1algxbmRCdmMydVBybGNoN0UwYkZsRW8teHViSkVVX0JvUjJrbzNscU9ZZlJ1V3M2Qm1XRTJRNjhzeGJmbUN3QnY1a0VYTE1HbHp0MkVOdEJCTHBrUWxZTlZocWxsaW5mOXNscExxOE80M2RodnZZbVBDR3M?oc=5",
       "source": "CBS Sports",
       "category": "Fantasy Football",
       "published": "2027-01-01T17:32:23+00:00",
       "image": "",
-      "fullText": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model CBS Sports"
+      "fullText": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model CBS Sports",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Foot Mercato: FIFA's new rules take effect in January, set to reshape the winter window - 懂球帝",
@@ -20,7 +382,9 @@
       "category": "Football Competitions",
       "published": "2027-01-01T17:28:00+00:00",
       "image": "",
-      "fullText": "Foot Mercato: FIFA's new rules take effect in January, set to reshape the winter window 懂球帝"
+      "fullText": "Foot Mercato: FIFA's new rules take effect in January, set to reshape the winter window 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Report: Milan journalist says Endrick is the last type of player Milan need - 懂球帝",
@@ -30,17 +394,45 @@
       "category": "Football Competitions",
       "published": "2027-01-01T17:21:00+00:00",
       "image": "",
-      "fullText": "Report: Milan journalist says Endrick is the last type of player Milan need 懂球帝"
+      "fullText": "Report: Milan journalist says Endrick is the last type of player Milan need 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
-      "title": "Al Hilal Riyadh: latest news, transfers and updates - VAVEL.com",
-      "description": "Al Hilal Riyadh: latest news, transfers and updates VAVEL.com",
+      "title": "Al Hilal Riyadh - VAVEL.com",
+      "description": "Al Hilal Riyadh VAVEL.com",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94NVlyNmJVdWJscWx4XzdSRWs4Smw2V0JuS290RTB2OHJmSWRIOTBKeUdsbWJ0UDE2QWI5bUVraE9mOVRSMHZyOEZtZGNyTGpNdjlGNF9qbm9WZw?oc=5",
       "source": "VAVEL.com",
       "category": "Fantasy Football",
       "published": "2027-01-01T17:16:27+00:00",
       "image": "",
-      "fullText": "Al Hilal Riyadh: latest news, transfers and updates VAVEL.com"
+      "fullText": "Al Hilal Riyadh VAVEL.com",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Simba unveil Chobwedo signing as Barker adds new competition to right wing. - Pan Africa Football",
+      "description": "Simba unveil Chobwedo signing as Barker adds new competition to right wing. Pan Africa Football",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjN3ExdmNEVTBPd0VOcFhXX2xQeVJXQXAwbTBtdkpFNmk4LXRBVk5lSmYyakhwS3VaV3owOVhsWVg1dzNUeGc1MHE5RzMyWTNrZnppanN5WTlvZmpJeFVBckQySzFDLW5Kb3BDdg?oc=5",
+      "source": "Pan Africa Football",
+      "category": "Football Competitions",
+      "published": "2027-01-01T17:16:07+00:00",
+      "image": "",
+      "fullText": "Simba unveil Chobwedo signing as Barker adds new competition to right wing. Pan Africa Football",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Lech Poznań 0-0 Cracovia: Lech fire 18 shots but Cracovia's 1 shot on target holds firm - 懂球帝",
+      "description": "Lech Poznań 0-0 Cracovia: Lech fire 18 shots but Cracovia's 1 shot on target holds firm 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pZ2drUGU0U2FLQTNCd3BoV0dDSWFpOVExVTB0MzJQTlNtNVpyVF9XZ0RmTTVCMUlhV2NGby1qNmJuVUlRQ2FpUFdGd1Rod3c?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T16:50:00+00:00",
+      "image": "",
+      "fullText": "Lech Poznań 0-0 Cracovia: Lech fire 18 shots but Cracovia's 1 shot on target holds firm 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Brooks wants to 'make an impact' in 2027 as Bournemouth host Aston Villa - 懂球帝",
@@ -50,17 +442,9 @@
       "category": "Football Competitions",
       "published": "2027-01-01T16:50:00+00:00",
       "image": "",
-      "fullText": "Brooks wants to 'make an impact' in 2027 as Bournemouth host Aston Villa 懂球帝"
-    },
-    {
-      "title": "Alysson can become first Villa player with three straight away doubles, matching Salah - 懂球帝",
-      "description": "Alysson can become first Villa player with three straight away doubles, matching Salah 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PaGVjblFIQzZyMmVRM0VFMUJDQU56aDMwRDlXODlOZ2pibzZrRFBxcUlzdFFvWDB3VE1ZX0Z1bVhvbFIzY05lcFVvbW1MQnc?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T16:50:00+00:00",
-      "image": "",
-      "fullText": "Alysson can become first Villa player with three straight away doubles, matching Salah 懂球帝"
+      "fullText": "Brooks wants to 'make an impact' in 2027 as Bournemouth host Aston Villa 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Pochettino Says Man Utd Still Need Signings After 2-0 Sunderland Win and First Back-to-Back Clean Sheets - 懂球帝",
@@ -70,7 +454,33 @@
       "category": "Football Competitions",
       "published": "2027-01-01T16:35:00+00:00",
       "image": "",
-      "fullText": "Pochettino Says Man Utd Still Need Signings After 2-0 Sunderland Win and First Back-to-Back Clean Sheets 懂球帝"
+      "fullText": "Pochettino Says Man Utd Still Need Signings After 2-0 Sunderland Win and First Back-to-Back Clean Sheets 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Al Nassr FC vs Al Hilal (0-1) Result, Stats, H2H & Next Match - 懂球帝",
+      "description": "Al Nassr FC vs Al Hilal (0-1) Result, Stats, H2H & Next Match 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oX2VEdHJSajFBN29qQjh4SG9nYy11U1ZGM2dTZk5MSzVyem1qODRVZmNhRlRFM2pOSWNSQm5GRTZPLUhiaFQ0ZnVQcEJnUjBzSUg1S3dhRTlfb3JYSWRVUTJUbWVyM3ppS3Q1a3liaUtuQ1k5dTVhbTY1aWF6dw?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T16:30:00+00:00",
+      "image": "",
+      "fullText": "Al Nassr FC vs Al Hilal (0-1) Result, Stats, H2H & Next Match 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "2026: Nigeria’s most unforgettable moments in sports - Sporting Tribune",
+      "description": "2026: Nigeria’s most unforgettable moments in sports Sporting Tribune",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEM4V055VzZjR2ZkNGZlZlhpTDRZM0xhNFA5cnk3ajhJdjNkWkhvV25hbmVaS1BkRHpMWGM5Ym9GT0RUYzVmTzJva0htQkhnSmpZMXpDSENQZGJZc0l6SWtscTRIVFg5RmxqY1ExQ0RsM1ZCSFNkTFFlc0o2aFFVdDY3QndzQQ?oc=5",
+      "source": "Sporting Tribune",
+      "category": "Football Competitions",
+      "published": "2027-01-01T16:25:04+00:00",
+      "image": "",
+      "fullText": "2026: Nigeria’s most unforgettable moments in sports Sporting Tribune",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "January transfer window opens as Arsenal chase forward and Man Utd back Pochettino - 懂球帝",
@@ -80,7 +490,9 @@
       "category": "Football Competitions",
       "published": "2027-01-01T16:20:00+00:00",
       "image": "",
-      "fullText": "January transfer window opens as Arsenal chase forward and Man Utd back Pochettino 懂球帝"
+      "fullText": "January transfer window opens as Arsenal chase forward and Man Utd back Pochettino 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Marmoush scores 7 FPL points for Spurs but cannot face parent club Man City - 懂球帝",
@@ -90,17 +502,21 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T16:20:00+00:00",
       "image": "",
-      "fullText": "Marmoush scores 7 FPL points for Spurs but cannot face parent club Man City 懂球帝"
+      "fullText": "Marmoush scores 7 FPL points for Spurs but cannot face parent club Man City 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
-      "title": "Rose Bowl plans unchanged despite Rose Parade’s first-ever weather delay - The Athletic - The New York Times",
-      "description": "Rose Bowl plans unchanged despite Rose Parade’s first-ever weather delay - The Athletic The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm5kWnh1LXpxYXRqa3pWSktHd05YMjZMV3hNeTdCVlgtVDA4V0dsMFlDTTd4QUJhdTlscEZaTEtTRktyaFdaNE5fYVlDU3hpM21JV3Vjd1ZnMDZva0FJOVh1RHY4TTRkVXlSVl9PX1laRnRwVWNDdTNETGxRQlFEWTMtdnN3NG5ZU2Y3RGxlSmE1YmM?oc=5",
+      "title": "Texas vs. Wake Forest expert predictions: Why two of our three experts are picking an upset - The New York Times",
+      "description": "Texas vs. Wake Forest expert predictions: Why two of our three experts are picking an upset The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb1djb0tKTnNXR2ZhU3BwYkl2Mnc1U29pb0pnVmFRRkxmeVBwcy1IYWMycHZySUJ3SkJwRGZTbHZ6RV92M3hfSlhsVVUwOUQ4U24yNnM1Q2pNbVNVNk1HekJ5eXhSWVJBU1dYX0tyb2N5RDY3dUVrQlllaTJWWUJDNzExdW1OSGs5WGsyalZfbGVrMnJGSUdNQw?oc=5",
       "source": "The New York Times",
       "category": "Fantasy Football",
-      "published": "2027-01-01T16:12:00+00:00",
+      "published": "2027-01-01T16:11:00+00:00",
       "image": "",
-      "fullText": "Rose Bowl plans unchanged despite Rose Parade’s first-ever weather delay - The Athletic The New York Times"
+      "fullText": "Texas vs. Wake Forest expert predictions: Why two of our three experts are picking an upset The New York Times",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Juventus end 2026 top of Europa League group with 16 points after sixth-place Serie A finish - 懂球帝",
@@ -110,17 +526,9 @@
       "category": "Football Competitions",
       "published": "2027-01-01T16:05:00+00:00",
       "image": "",
-      "fullText": "Juventus end 2026 top of Europa League group with 16 points after sixth-place Serie A finish 懂球帝"
-    },
-    {
-      "title": "Surprising? Macron overtakes Adidas to top European club league kit market - 懂球帝",
-      "description": "Surprising? Macron overtakes Adidas to top European club league kit market 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GRjFDbHprTjJaajJrNjdRUnNOZWdXTlZlSE9hQkZSQ3pQaUdhaHFHS19HVFlwZ2dNUS05LURkTWRLbk9YSTdibmtoaFdJX0JWZDZjZ0ZpMA?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T16:00:00+00:00",
-      "image": "",
-      "fullText": "Surprising? Macron overtakes Adidas to top European club league kit market 懂球帝"
+      "fullText": "Juventus end 2026 top of Europa League group with 16 points after sixth-place Serie A finish 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Football Injuries & Suspensions | Injury News - Sportsgambler",
@@ -130,7 +538,9 @@
       "category": "Football Competitions",
       "published": "2027-01-01T15:59:58+00:00",
       "image": "",
-      "fullText": "Football Injuries & Suspensions | Injury News Sportsgambler"
+      "fullText": "Football Injuries & Suspensions | Injury News Sportsgambler",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Alonso says Fofana apology was 'very important step' and rules out January exit - 懂球帝",
@@ -140,7 +550,21 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T15:52:00+00:00",
       "image": "",
-      "fullText": "Alonso says Fofana apology was 'very important step' and rules out January exit 懂球帝"
+      "fullText": "Alonso says Fofana apology was 'very important step' and rules out January exit 懂球帝",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Team comparison Como vs Stuttgart: which team is stronger? Trophies, squad value and form - 懂球帝",
+      "description": "Team comparison Como vs Stuttgart: which team is stronger? Trophies, squad value and form 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhOVlUcHZGZEpVMEl4OGtPRDZUQzRtTi04OTVNVU02WHlQeG1oSnAzOTRUU3JZMzVnR0x6OW5feGwwaDQ0NjU1T2V6dTYtSDhiUEx6a2ZWNE4yZFN4amQ5VHRKQ19zeEhN?oc=5",
+      "source": "懂球帝",
+      "category": "Football Competitions",
+      "published": "2027-01-01T15:50:06+00:00",
+      "image": "",
+      "fullText": "Team comparison Como vs Stuttgart: which team is stronger? Trophies, squad value and form 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Bold predictions for MLB in 2027: A shortened season (but not that short), an Aaron Judge surprise and more - NewsBreak: Local News & Alerts",
@@ -150,17 +574,9 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T15:39:25+00:00",
       "image": "",
-      "fullText": "Bold predictions for MLB in 2027: A shortened season (but not that short), an Aaron Judge surprise and more NewsBreak: Local News & Alerts"
-    },
-    {
-      "title": "TuttoJuve: Juventus willing to let Lloyd Kelly leave for under €40m - 懂球帝",
-      "description": "TuttoJuve: Juventus willing to let Lloyd Kelly leave for under €40m 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTRFBlY0JpREU2eEplQzh6ck5WNDdRTlQwVm40S2paTGhaN1doOEpyX01BaFJTdnBlUmhGUDlpaGZaeGtSWXhZcnRPd3Jvb0JKclBWVElwdw?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T15:19:00+00:00",
-      "image": "",
-      "fullText": "TuttoJuve: Juventus willing to let Lloyd Kelly leave for under €40m 懂球帝"
+      "fullText": "Bold predictions for MLB in 2027: A shortened season (but not that short), an Aaron Judge surprise and more NewsBreak: Local News & Alerts",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Xabi Alonso: Chelsea have banned players and staff from playing FPL - 懂球帝",
@@ -170,117 +586,9 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T15:08:00+00:00",
       "image": "",
-      "fullText": "Xabi Alonso: Chelsea have banned players and staff from playing FPL 懂球帝"
-    },
-    {
-      "title": "Laporta eyes Barcelona double in 2027: 'We are contenders to win every competition' - 懂球帝",
-      "description": "Laporta eyes Barcelona double in 2027: 'We are contenders to win every competition' 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QcEJXWFNaYTduZ2dzVW1zVy1ySkdXcC1mM1l6dk1DbFZ4VWNfZjdoZE5OTlFOQURpYWZGNnczeWE1NjVnUC1VbnQ4TG5paWc?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T15:05:00+00:00",
-      "image": "",
-      "fullText": "Laporta eyes Barcelona double in 2027: 'We are contenders to win every competition' 懂球帝"
-    },
-    {
-      "title": "Fantasy football Week 17 injury report: Lineup intel for the championships - The Athletic - The New York Times",
-      "description": "Fantasy football Week 17 injury report: Lineup intel for the championships - The Athletic The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHh1bW9EX0VhanJfU2hxZXY2c2J3LWNCMFMwbzJzcWhqT3JIVnFaejE0SnFIZ00teUR1UVlPLWlMSGtMbXJ1dzZxWnV1SWlEQ3I2dWFTd3g2UG1uR2Q0WVg1cTZ5TDRHcE1Gal9Yem5RNHc1a1JLOWJZY0txVHVuSFZhT182NWRXODlUU1VtYmt3N3J4cEI5QTlja0JYdzlRYWxsd2d6c0NURmdCdWJtQzlLaEVlTHhxaGc?oc=5",
-      "source": "The New York Times",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T14:54:00+00:00",
-      "image": "",
-      "fullText": "Fantasy football Week 17 injury report: Lineup intel for the championships - The Athletic The New York Times"
-    },
-    {
-      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles - NewsBreak: Local News & Alerts",
-      "description": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORlVVT2UyQ2IxZ1ZwUE54Smh1VGN0dkhqMEpad3c2Um5McjNrQUM3Mjc5SzZhd2tnMkkwMnhLMTN0dEU1M0dibWk2VXctUE9rejUtdjRJMjVaUkRkc1JyUXA4bWtDVjBLVmVKYTdaYWd3ekNyTkVwdFlHTTY0VkhQWVVLWVhISFd2eG9OSE9feC1ydkhUN2h1bGJydmpxaDFaUEY2MmpBYktOYXQ1RWNIcjdHLTZsSFg5cC1XOFhBOEJPdzZ2YnNTeEtZMXpkTXM?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T14:53:54+00:00",
-      "image": "",
-      "fullText": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles NewsBreak: Local News & Alerts"
-    },
-    {
-      "title": "OFFICIAL: Charlton Athletic sign ex-Brighton winger Solly March on free transfer - 懂球帝",
-      "description": "OFFICIAL: Charlton Athletic sign ex-Brighton winger Solly March on free transfer 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11aDFNRnZxSWU4ZGQwT1h1UkpzRmxzclFwbkh1b1JSODd4S2RkOENWTEkzLVRvOUIza3VpNkFzWUsyLXZSMjRjTHZTUmlDMGtJRXJOeVJtSQ?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:50:00+00:00",
-      "image": "",
-      "fullText": "OFFICIAL: Charlton Athletic sign ex-Brighton winger Solly March on free transfer 懂球帝"
-    },
-    {
-      "title": "Football Lineups - Sportsgambler",
-      "description": "Football Lineups Sportsgambler",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ2NvaFVWa0dCVE5ZZ0ZSUUI1aVhLMzZtZFJxMnFYaUxQTXhiUk1pamxWVTNpUFRYN01XV0JmQzAyVDBOdFFfXzBGOUFQRUN6MjlPSmJjc3VMWlk?oc=5",
-      "source": "Sportsgambler",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T14:46:14+00:00",
-      "image": "",
-      "fullText": "Football Lineups Sportsgambler"
-    },
-    {
-      "title": "Jelani Ndi close to Dynamo Dresden in January transfer window - Tu Futbolero",
-      "description": "Jelani Ndi close to Dynamo Dresden in January transfer window Tu Futbolero",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdEdzbmlDZTVEdGY1MFdISVpjQ3p3QnhvV1FMN2RQV1Q3TTAzWXpjcVMxNDZLVUJLMmVnRVFnTzhFMHZiTGRVdUJZUE1MbEZsanhidmRYU2tmV1VZcUFiMGY3VXZCR0tQTklVYzdqaU9HeVJJaHlQVXdZd0txNTF3YWd5NmxwczlEd1JjcHBQckJOX1dsci1SWkhXNWJOdw?oc=5",
-      "source": "Tu Futbolero",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:40:15+00:00",
-      "image": "",
-      "fullText": "Jelani Ndi close to Dynamo Dresden in January transfer window Tu Futbolero"
-    },
-    {
-      "title": "Manchester City pay €145m for Enzo Fernández in record 2026 transfer market - 懂球帝",
-      "description": "Manchester City pay €145m for Enzo Fernández in record 2026 transfer market 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuTVM2OWNXbDE0dnZOUk1oRjlKRnB1U0M5ZndwMy1MRVJhSVJNbGNFa3VEZlgzc1A1X29hSXN4cWc5bU9lS3JjUVlmT1NSSXM?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:35:00+00:00",
-      "image": "",
-      "fullText": "Manchester City pay €145m for Enzo Fernández in record 2026 transfer market 懂球帝"
-    },
-    {
-      "title": "Grêmio Esportivo Brasil target Série D promotion and cut debt from R$28.6m to R$4.7m in 2027 - 懂球帝",
-      "description": "Grêmio Esportivo Brasil target Série D promotion and cut debt from R$28.6m to R$4.7m in 2027 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kMHUzNG80QmlaYXlZTHBuMTVBcGZDM3hxdlRFY041UEJEaF90LTdwbUppX0pjdDI3ZGFERkZ2enRmdnc3VFVvSzJPb0FHZnM?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:35:00+00:00",
-      "image": "",
-      "fullText": "Grêmio Esportivo Brasil target Série D promotion and cut debt from R$28.6m to R$4.7m in 2027 懂球帝"
-    },
-    {
-      "title": "RB Leipzig will not sell Antonio Nusa in January, even for a billion kroner, says Fabrizio Romano - 懂球帝",
-      "description": "RB Leipzig will not sell Antonio Nusa in January, even for a billion kroner, says Fabrizio Romano 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2Y0hPMXhiYjUyUW02REphQXZQeEk4RlNRNkcyaXRBTmIxdm5ScmtRWS1YTXp2SUhUTll3SDdFdHZFN0ZpNHVjSEF6UHR4UFE?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:35:00+00:00",
-      "image": "",
-      "fullText": "RB Leipzig will not sell Antonio Nusa in January, even for a billion kroner, says Fabrizio Romano 懂球帝"
-    },
-    {
-      "title": "MC Alger 2025/26 results: every match and score - 懂球帝",
-      "description": "MC Alger 2025/26 results: every match and score 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0aGxEaEZFSGxPdy1IUHhzX0p5N3E2T1NKYkgxY0tIOUxNTkRKamtpU3FjamNfMW1ULUppUXRmZHlVUFlZYVBld3AtbmtiSFlCbnNfR0FVLXFxNk5W?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:29:39+00:00",
-      "image": "",
-      "fullText": "MC Alger 2025/26 results: every match and score 懂球帝"
-    },
-    {
-      "title": "Kenyan referee with PhD in Pure Mathematics to officiate Bayern Munich-Ajax clash - Asaase Radio",
-      "description": "Kenyan referee with PhD in Pure Mathematics to officiate Bayern Munich-Ajax clash Asaase Radio",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd252QW40RTFsc2tDUnM1YlBPR1lHcGhsbElLOFdCQzR1QUM3Q2V5cU43QWJ6VGhFTzlJNUd1bWtGWjJfNEpuZ296b2lTS1d3Xzc0R0FCeFFXbXo4NXl4OHRNRkNabC05d01hRUNRUTNJbkU5eTRJRHlZcUdfejl5TFA3clRsUXNmQTNWR0t0NHhLdGo3amctdWhBd3lOQmVaMVVVeWhfVnBzdw?oc=5",
-      "source": "Asaase Radio",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:27:53+00:00",
-      "image": "",
-      "fullText": "Kenyan referee with PhD in Pure Mathematics to officiate Bayern Munich-Ajax clash Asaase Radio"
+      "fullText": "Xabi Alonso: Chelsea have banned players and staff from playing FPL 懂球帝",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "FPL GW19: Teams With the Best Upcoming Fixtures - RotoWire",
@@ -290,37 +598,21 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T14:27:00+00:00",
       "image": "",
-      "fullText": "FPL GW19: Teams With the Best Upcoming Fixtures RotoWire"
+      "fullText": "FPL GW19: Teams With the Best Upcoming Fixtures RotoWire",
+      "author": "",
+      "publisherUrl": ""
     },
     {
-      "title": "FPL Gameweek 19 tips: Best players, predicted line-ups, team news + more - Fantasy Football Scout",
-      "description": "FPL Gameweek 19 tips: Best players, predicted line-ups, team news + more Fantasy Football Scout",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnFPa1lPMDVwV1BzcmVZRE1fNU1DcXRMWnZjSmVxRjFGNnFSRVJIWTlmMElGSGhzV01vWExtQjJrUnlPSzFyUk1lS3I2WUU2azBsQjlSazhBZGNRUnFvOEM3a1hIc3I4R3lCaGZhaTJ3dGR4elNyMjdFREFwRHlEVVh0dzMzLTZ2TllKV2YwWi1ObjZ4ZTBqdWtOc3BEOUQxVXpZd3ZOTDhkdldvUVE?oc=5",
-      "source": "Fantasy Football Scout",
+      "title": "NFL Week 17 chaos guide: Results that would make Week 18 must-see - The Athletic - The New York Times",
+      "description": "NFL Week 17 chaos guide: Results that would make Week 18 must-see - The Athletic The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMmJBRVYwOG90a1VWOFR4cDhjb0hORElSTFU2UkN3cEsxY3hYUVJMZlpheUlSMGhFQS1nU1JOalp1T1BoSFpHcFQ3UEFfZUE2c1ZWdk45WU9RbkI4bUhNejVQclpQNFhZR1czcE1wVjRxOWYteDA1dk9aMmFtQmF1OU51SWNxLWNpTXBsZkhUNUNoY01oOGFOU2duM2tSOWRiQUVQb2lnTVZkcHFzOVlvY0NYNTJOb29jQkJoZTJR?oc=5",
+      "source": "The New York Times",
       "category": "Fantasy Football",
-      "published": "2027-01-01T14:18:35+00:00",
+      "published": "2027-01-01T14:16:00+00:00",
       "image": "",
-      "fullText": "FPL Gameweek 19 tips: Best players, predicted line-ups, team news + more Fantasy Football Scout"
-    },
-    {
-      "title": "Watch Fiorentina vs Lazio live today: who is showing the match on TV and online? - Goal.com",
-      "description": "Watch Fiorentina vs Lazio live today: who is showing the match on TV and online? Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRW5iY01xWHJYdXpiS0tyM05BWU5aYjdYZDdremdFOF9nT0hvUElGcEtCUUJvMG43UC1HUVpUdE1jQVNtNTBhWFVSdDZVSkV2ZEItMnBXc3IzanIwX29kU1NfRldra2FnclZES2d5NFdGZFRqMVhFdTh2N1JyMkctRjhmLVRSOFI0VVAtYkV1TWJWcFpna29xdUF2MzNvblVhWVozQlFVUU0xNWswNEdaeHVsQi1FMmdLQWJQQm9XY2FDMlBTUG11NWh3?oc=5",
-      "source": "Goal.com",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:14:11+00:00",
-      "image": "",
-      "fullText": "Watch Fiorentina vs Lazio live today: who is showing the match on TV and online? Goal.com"
-    },
-    {
-      "title": "Fiorentina unbeaten in last five meetings against Lazio - 懂球帝",
-      "description": "Fiorentina unbeaten in last five meetings against Lazio 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vMGd0cFMxMElDY3pkSzh6MWRLSi1xWm1TanlYU1JfaDFnOHJ6OFpuNGFwUUM2eVl5T0xScTVmZWRaRm1FODJPRG5BSFZTS19OVXZ1dWttZw?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T14:10:00+00:00",
-      "image": "",
-      "fullText": "Fiorentina unbeaten in last five meetings against Lazio 懂球帝"
+      "fullText": "NFL Week 17 chaos guide: Results that would make Week 18 must-see - The Athletic The New York Times",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "eFootball World Classic All Stars Pack: Tier List and Who To Pick - Sportsdunia",
@@ -330,127 +622,9 @@
       "category": "eFootball",
       "published": "2027-01-01T13:53:20+00:00",
       "image": "",
-      "fullText": "eFootball World Classic All Stars Pack: Tier List and Who To Pick Sportsdunia"
-    },
-    {
-      "title": "Report: Journalist says Milan must win Serie A if they spend €100m - 懂球帝",
-      "description": "Report: Journalist says Milan must win Serie A if they spend €100m 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFLUlOYzNEUFBzMnNlX21vb3hfdWh6b1FNcFR6bGk4SmtpbzNzTlJTdExkLXB3dkxWcFpOTjViTDlPMXZLbGFhRl9BLV9TRFR5U2xma25BVQ?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T13:52:00+00:00",
-      "image": "",
-      "fullText": "Report: Journalist says Milan must win Serie A if they spend €100m 懂球帝"
-    },
-    {
-      "title": "Cherno More 2025/26 results: every match and score - 懂球帝",
-      "description": "Cherno More 2025/26 results: every match and score 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ac2lmb1FIcjdzc3NmR0Q0cnBzT0dxZzdGcS1CTERpSWJnd2N0Wmdlc1c3WlpObC1ub0l3WnZNcVNHSmhLQlpobTFWNkd5TjFJNHNQN3FBN1BMMWdO?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T13:50:58+00:00",
-      "image": "",
-      "fullText": "Cherno More 2025/26 results: every match and score 懂球帝"
-    },
-    {
-      "title": "De Boer: Gabriel Barbosa was definitely not my signing at Inter - 懂球帝",
-      "description": "De Boer: Gabriel Barbosa was definitely not my signing at Inter 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByNWdXRzNlamJNZDhtY0k1aUs2NllZRnpTSUYtZFNTZVJjbWRTX1NWTmhpdHpOWWdzblQtUDNCd05wZEFneWFnMF92NUdwNUpXRkhUcmc2Zw?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T13:45:00+00:00",
-      "image": "",
-      "fullText": "De Boer: Gabriel Barbosa was definitely not my signing at Inter 懂球帝"
-    },
-    {
-      "title": "Live football on TV today - Radio Times",
-      "description": "Live football on TV today Radio Times",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xQzJZclp2TTRIWXdOcWI4YkxpYW1XbXNTWnRfZ1EwWG1KV2VHb1ZMalhldnI0YmdtY2xtVGh0VzhtTEI4LTdkOV9mRlUyM2o0R1FXZG5mb1h5VkJhZkZoRnRLazZuTkF2NjZ3b1hGdlhoYTNrQ21QeENOMkN1Zw?oc=5",
-      "source": "Radio Times",
-      "category": "Football Competitions",
-      "published": "2027-01-01T13:29:24+00:00",
-      "image": "",
-      "fullText": "Live football on TV today Radio Times"
-    },
-    {
-      "title": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset? - The New York Times",
-      "description": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset? The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3RiT21FT1M1eE96ejdEOFVKZmN6OVY3SFpSeVd0MURzZUZ5ODEtcjRvUWxfZDNySExRczdSNHZiRUFmZG1RdkxqRTltQ1EtRldjRm9IZVB5U2E3TEp6THFBUkh5VmpZcEhqaExTOThIUWMxc2YxZlJfWWlmWlFVRkdjcHRmVlVsdEgxeXpnZ0pjZw?oc=5",
-      "source": "The New York Times",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T13:27:00+00:00",
-      "image": "",
-      "fullText": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset? The New York Times"
-    },
-    {
-      "title": "2027 sports calendar: AFCON, Women's World Cup and rugby headline a packed year - Sport News Africa",
-      "description": "2027 sports calendar: AFCON, Women's World Cup and rugby headline a packed year Sport News Africa",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckRaMkdBcEtNbGxaUlZUVTN1Q09xQXQtMEFzUXItcDZObW1hb3pPdzNlUEZRX2hBcTdWdi16eW9ySVN4SklHX0Q2M2VlZHV5Z0RsNUF3cFdOZ2M3LUVsNnZOZzdVdFN4c2RiUEl6aDU5UVo0ZUhvQ2xwcDA2ZF8wVDFlOE1hMXdZdVNXcEl6VG44V0VTMWRlTzh0MzNUTUxySzJOakdpTnBFUUNVczZOVFBKcw?oc=5",
-      "source": "Sport News Africa",
-      "category": "Football Competitions",
-      "published": "2027-01-01T13:25:19+00:00",
-      "image": "",
-      "fullText": "2027 sports calendar: AFCON, Women's World Cup and rugby headline a packed year Sport News Africa"
-    },
-    {
-      "title": "Bruno Fernandes tops 2026 assists in Europe's top five leagues with 19 - 懂球帝",
-      "description": "Bruno Fernandes tops 2026 assists in Europe's top five leagues with 19 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wMEpBWThfLWpJUUg2ZjNyYmptdFVKbUVMZU93NE1RbTlLLVl2MHJ6eDFNQU5hS2VEVHN0Q3hacWZkVThodUlpX25DUDhCVVk?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T13:20:00+00:00",
-      "image": "",
-      "fullText": "Bruno Fernandes tops 2026 assists in Europe's top five leagues with 19 懂球帝"
-    },
-    {
-      "title": "Gattuso tells Lazio chiefs his transfer plan: 'Everyone stays' ahead of Fiorentina clash - 懂球帝",
-      "description": "Gattuso tells Lazio chiefs his transfer plan: 'Everyone stays' ahead of Fiorentina clash 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10anZ1Y1FOb2Z6VzZpanhVZWN3X3BMVC16TUljeEhoQXRDR3BveDFpUV9pM3B5bkNHUmFpdEltZ0tiZUdDXzdpUS1fYmJIYm8?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T13:05:00+00:00",
-      "image": "",
-      "fullText": "Gattuso tells Lazio chiefs his transfer plan: 'Everyone stays' ahead of Fiorentina clash 懂球帝"
-    },
-    {
-      "title": "Wembanyama's 31 points lead streaking Spurs into Wizards clash after Anthony Davis trade - 懂球帝",
-      "description": "Wembanyama's 31 points lead streaking Spurs into Wizards clash after Anthony Davis trade 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrbmNTLTFhNmFRR0htYVg0dGR3Y3FwNEtvYUhwS3lfb0VKbWJvWEVFS0hMa2lvRkZZYWt0S2lBdGtyWk54TG1aTmROcUdCbTA?oc=5",
-      "source": "懂球帝",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T13:05:00+00:00",
-      "image": "",
-      "fullText": "Wembanyama's 31 points lead streaking Spurs into Wizards clash after Anthony Davis trade 懂球帝"
-    },
-    {
-      "title": "Woltemade says Kolo Muani bond is 'natural' as Juventus chase Europa League glory - 懂球帝",
-      "description": "Woltemade says Kolo Muani bond is 'natural' as Juventus chase Europa League glory 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tTlhkRFVqMDhnX3pSNjVFODJLTW5jc3Q1M0I2c3A4ZzRRM3lGLUwtVjJNM1I3bERiSFhmRGxsVlJCWGFCaUZnTlAtWW5JRWs?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T12:50:00+00:00",
-      "image": "",
-      "fullText": "Woltemade says Kolo Muani bond is 'natural' as Juventus chase Europa League glory 懂球帝"
-    },
-    {
-      "title": "Aston Villa led Liverpool 2-0 before Tyrone Mings' red card in a five-goal collapse - 懂球帝",
-      "description": "Aston Villa led Liverpool 2-0 before Tyrone Mings' red card in a five-goal collapse 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iWGd1OVRBWnh6QlFjQy04dVdnaW1kNHFZYkJ3cnVjZ29tWEZJYTJpdDdaYmhYZ2FlU2s0NGtBUUhiUGQ2aklJZnZJT09zTkk?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T12:49:00+00:00",
-      "image": "",
-      "fullText": "Aston Villa led Liverpool 2-0 before Tyrone Mings' red card in a five-goal collapse 懂球帝"
-    },
-    {
-      "title": "Feyenoord's Kraaijeveld: 'Two days mentally affected' after Viking FC errors - 懂球帝",
-      "description": "Feyenoord's Kraaijeveld: 'Two days mentally affected' after Viking FC errors 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aMFc5dFJ2WXBqbDR4Y19LbzZOUG1KT0JJWWdzRDNvanRqRHNBdjhJbzBxMDM4ajg2dkFnNGNJQ0NYSDJMQ0lyc01UVlNxQTA?oc=5",
-      "source": "懂球帝",
-      "category": "Football Competitions",
-      "published": "2027-01-01T12:34:00+00:00",
-      "image": "",
-      "fullText": "Feyenoord's Kraaijeveld: 'Two days mentally affected' after Viking FC errors 懂球帝"
+      "fullText": "eFootball World Classic All Stars Pack: Tier List and Who To Pick Sportsdunia",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Vikings-Jets predictions: Will Kevin O’Connell’s offense show any signs of life? - The Athletic - The New York Times",
@@ -460,7 +634,9 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T12:00:44+00:00",
       "image": "",
-      "fullText": "Vikings-Jets predictions: Will Kevin O’Connell’s offense show any signs of life? - The Athletic The New York Times"
+      "fullText": "Vikings-Jets predictions: Will Kevin O’Connell’s offense show any signs of life? - The Athletic The New York Times",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Nebraska 2027 predictions: Meeting Indiana in Arrowhead, another NCAA Tournament win and more - The Athletic - The New York Times",
@@ -470,7 +646,21 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T12:00:40+00:00",
       "image": "",
-      "fullText": "Nebraska 2027 predictions: Meeting Indiana in Arrowhead, another NCAA Tournament win and more - The Athletic The New York Times"
+      "fullText": "Nebraska 2027 predictions: Meeting Indiana in Arrowhead, another NCAA Tournament win and more - The Athletic The New York Times",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Patriots-Broncos showdown: Matchups that could decide it, plus our predictions - The Athletic - The New York Times",
+      "description": "Patriots-Broncos showdown: Matchups that could decide it, plus our predictions - The Athletic The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUx0eE1LSVRwZjdOTm9kWG0zb2dTc0dzZ3lQUlBvLTFKUzhMdlNxLXFNOWUzZ2stMDFMTDFzVHlJSjQ2bWs4dnVOVzJzVDJheDNiemFyWXp1RDZlRW45V3NJYWloSWhlbkl0QkdqSE16RGg1eXRJRUd4NkJjRkNBNHBXSEtxRkVyQkFTeHNKeThpU3VSNzhWbmk5R0tlRF9UQ0FEamcwUTl4MlktRlY2NA?oc=5",
+      "source": "The New York Times",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T12:00:25+00:00",
+      "image": "",
+      "fullText": "Patriots-Broncos showdown: Matchups that could decide it, plus our predictions - The Athletic The New York Times",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Your New Year’s watch guide awaits, plus 2027 predictions - The New York Times",
@@ -480,7 +670,21 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T11:56:53+00:00",
       "image": "",
-      "fullText": "Your New Year’s watch guide awaits, plus 2027 predictions The New York Times"
+      "fullText": "Your New Year’s watch guide awaits, plus 2027 predictions The New York Times",
+      "author": "",
+      "publisherUrl": ""
+    },
+    {
+      "title": "Arsenal vs Lille predictions and betting tips: Gunners to shut the door at the Emirates - Squawka",
+      "description": "Arsenal vs Lille predictions and betting tips: Gunners to shut the door at the Emirates Squawka",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbC1iUXhSZG9BUlNnNHVjZy1zaXVBNzhERkhVNS14eUd5SFlWSEpCNk10WkZIZ0ozS1R4bU1RRV9kZ0doQ21VdEdfb3dYTUhQRWVyUFFVQjNJNUF3MUpzYWQyXzV0YkhRVjR6eldmTWs2UUJZeThwM0VuR1lZMDUyaXhjTDNNSHBQbVFZ?oc=5",
+      "source": "Squawka",
+      "category": "Fantasy Football",
+      "published": "2027-01-01T11:54:01+00:00",
+      "image": "",
+      "fullText": "Arsenal vs Lille predictions and betting tips: Gunners to shut the door at the Emirates Squawka",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "NFL DFS, Jaguars-Commanders, Chiefs-Chargers: Daily Fantasy picks, lineups, advice for Week 17 Saturday - NewsBreak: Local News & Alerts",
@@ -490,7 +694,9 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T11:37:18+00:00",
       "image": "",
-      "fullText": "NFL DFS, Jaguars-Commanders, Chiefs-Chargers: Daily Fantasy picks, lineups, advice for Week 17 Saturday NewsBreak: Local News & Alerts"
+      "fullText": "NFL DFS, Jaguars-Commanders, Chiefs-Chargers: Daily Fantasy picks, lineups, advice for Week 17 Saturday NewsBreak: Local News & Alerts",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key - Liverpool FC",
@@ -500,7 +706,9 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T11:36:05+00:00",
       "image": "",
-      "fullText": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key Liverpool FC"
+      "fullText": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key Liverpool FC",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Ronaldo, Felix, Neves, Watkins: 5 Key Battles to decide monumental Capital Derby - spl.com.sa",
@@ -510,57 +718,21 @@
       "category": "Fantasy Football",
       "published": "2027-01-01T11:33:26+00:00",
       "image": "",
-      "fullText": "Ronaldo, Felix, Neves, Watkins: 5 Key Battles to decide monumental Capital Derby spl.com.sa"
+      "fullText": "Ronaldo, Felix, Neves, Watkins: 5 Key Battles to decide monumental Capital Derby spl.com.sa",
+      "author": "",
+      "publisherUrl": ""
     },
     {
-      "title": "Who should you pick from eFootball 2027 New Year’s Gift - Yahoo Tech",
-      "description": "Who should you pick from eFootball 2027 New Year’s Gift Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVZ1cnJWSF9VZGd2ZF82ZlktMC00SGhTVXlWb2ZCeVRkd0lhOTdLOVNvT21vb3dRc0szWlhJaHBCbW1PYTg4cFJ4cm0talg0OTY0X0xrVlZKejUwa0QtNENsejdTSWhUOE5Yc0g5ZmM5MTRWTzdqWW5kNUhDVUFfZFIwcGQ?oc=5",
-      "source": "Yahoo Tech",
-      "category": "eFootball",
-      "published": "2027-01-01T10:39:52+00:00",
-      "image": "",
-      "fullText": "Who should you pick from eFootball 2027 New Year’s Gift Yahoo Tech"
-    },
-    {
-      "title": "Highlights: Al Ittihad 2-2 Al Taawoun (Saudi Pro League) - Yahoo Sports",
-      "description": "Highlights: Al Ittihad 2-2 Al Taawoun (Saudi Pro League) Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTHYtaEQ4a2dPMGdhRmMzSGFkMl9pTUxKUF9tRTdMdUV1RjlQZmdXMHRNYnNwdm81MDZKSHhRVE13MmJUU3kxakcxYW95ZVFUT0J1ekY2N1hlLURtT2MyLW9XdGRicjhrbzJhSW83TTdLeThyM2lvelgzUXI5NU9panVwLWp1ZUE?oc=5",
-      "source": "Yahoo Sports",
+      "title": "Top FPL Gameweek 19 Captain Picks Based on Analysis & Metrics - ALLABOUTFPL",
+      "description": "Top FPL Gameweek 19 Captain Picks Based on Analysis & Metrics ALLABOUTFPL",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2lQek1kaG1iZWpURjZzZ205VnZJTm1XUF9ZZXJsNmFIT3d4MXd4X0hBUEoxR29neDduanRub3RmWDgwUEZ6UVZIWGl6TDRhSEZRWW1RVEl5Vm04bWJCcnhYWFlnZWwtYlg2UnJMek1QeURxR3dJNExhMWdlVlRTQ1BDbVBEbWNiM2l4MEMxR1BvRGp2TzRz?oc=5",
+      "source": "ALLABOUTFPL",
       "category": "Fantasy Football",
-      "published": "2027-01-01T10:19:00+00:00",
+      "published": "2027-01-01T11:12:12+00:00",
       "image": "",
-      "fullText": "Highlights: Al Ittihad 2-2 Al Taawoun (Saudi Pro League) Yahoo Sports"
-    },
-    {
-      "title": "Highlights: Al Kholood 1-3 Al Hazem (Saudi Pro League) - Yahoo Sports",
-      "description": "Highlights: Al Kholood 1-3 Al Hazem (Saudi Pro League) Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQalhiYmdhd3BPYUo0dkV1T05DZUlsVUd3TVhmd2RJMGhTTHh1NkxkcGg3OVhPMGJ0MkViTlBrM2l6OEM1cVJKUmZRM0hHeWJWU0RqWndiT1BJSUd6UU5XeXNTcXNGUEs5NTVHRU92NDIyRUpVYTU5RmRKNlh0YmFXNU85WC0zVlU?oc=5",
-      "source": "Yahoo Sports",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T10:16:00+00:00",
-      "image": "",
-      "fullText": "Highlights: Al Kholood 1-3 Al Hazem (Saudi Pro League) Yahoo Sports"
-    },
-    {
-      "title": "The best athlete tips, mental tricks and leadership lessons to take with you into 2027 - The New York Times",
-      "description": "The best athlete tips, mental tricks and leadership lessons to take with you into 2027 The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3J4V2dsaVF0aXh4dDFIbTdSemZlMFNlR0M4Y1VIR3lVR01oZmZIMk9teEpJbDItcG5nTkV3dkgtQmhJaWZORlZybURyTXY1X0NmVl9PNlNud1JzdDZaU2haVDNHeVdORENKd2tFXzhwM19EWThNeWJGZDZ6N2k4SGNvakw1Wl9zZWhXZHREQmhBN2FzOWVr?oc=5",
-      "source": "The New York Times",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T10:15:39+00:00",
-      "image": "",
-      "fullText": "The best athlete tips, mental tricks and leadership lessons to take with you into 2027 The New York Times"
-    },
-    {
-      "title": "FPL Gameweek 19 Scout Picks – Best Players, Formation & Tips - Yahoo Sports",
-      "description": "FPL Gameweek 19 Scout Picks – Best Players, Formation & Tips Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEFEVE5JbzkzU0NGVTNxbGNHZy1ZSWV4UTdZZ19TLUwtZFp2NWNLUjhVU294QW10Ni1WUGEyVDMzY1YwOWYtWk1NWVU4N1VRZDJfWU1lM0VQZmNPUF8wN0dPYXMxQWw0UG82a2gycXFYcnk5eUU4cVZTMDR4cDBoZnV1YXI1SllmLTlhVw?oc=5",
-      "source": "Yahoo Sports",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T10:07:47+00:00",
-      "image": "",
-      "fullText": "FPL Gameweek 19 Scout Picks – Best Players, Formation & Tips Yahoo Sports"
+      "fullText": "Top FPL Gameweek 19 Captain Picks Based on Analysis & Metrics ALLABOUTFPL",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "Simba unveil Chobwedo after TRA United exit - https://ippmedia.co.tz/",
@@ -570,47 +742,9 @@
       "category": "Tanzania Football",
       "published": "2027-01-01T10:07:42+00:00",
       "image": "",
-      "fullText": "Simba unveil Chobwedo after TRA United exit https://ippmedia.co.tz/"
-    },
-    {
-      "title": "FPL GW19 Tips: Captain Picks, Team News and Chip Strategy - Yahoo Sports",
-      "description": "FPL GW19 Tips: Captain Picks, Team News and Chip Strategy Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcjBBN3ZJZUI1bjZCWkp0alBhZTAtYjNYRzJZZ1Q0WjBqQVl4c082Mk8ybi1lNGtqemNxNG9rMHZ4VnFIMXRxSzV3Zi1TZlg4RjRBcG9wZTI4MUJhdFR5SXNSRW1pREU3eUVfTnY5WkJCdlctcG5oaXVqOVRRNWQxd2hQek1BRHQ1b0h0cQ?oc=5",
-      "source": "Yahoo Sports",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T09:33:49+00:00",
-      "image": "",
-      "fullText": "FPL GW19 Tips: Captain Picks, Team News and Chip Strategy Yahoo Sports"
-    },
-    {
-      "title": "FPL expert Holly Shand names Joao Pedro the priority striker buy for gameweek 19 - 懂球帝",
-      "description": "FPL expert Holly Shand names Joao Pedro the priority striker buy for gameweek 19 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DT3Vnb1N2RVFwcHlUNHpWZWpsMUdKcmFSY2RIdHoyaVM4TjVmRjVaS0tWc19oNEF6aWlkN0lzeEVISFRDOC1oUjNaQk5BWXM?oc=5",
-      "source": "懂球帝",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T09:19:00+00:00",
-      "image": "",
-      "fullText": "FPL expert Holly Shand names Joao Pedro the priority striker buy for gameweek 19 懂球帝"
-    },
-    {
-      "title": "Fantasy Premier League live Q&A: Gameweek 19 advice from Ben Dinnery - The Athletic - The New York Times",
-      "description": "Fantasy Premier League live Q&A: Gameweek 19 advice from Ben Dinnery - The Athletic The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGtOeDlzVTVGeDdlUmhKT0Z4T0ZUQ044ZGtWNnVDWU9HVHBqUEExX1BkQ3dHOE5DNEhHUGd0bkpvNmdoZmR4WHBDS19ZbHp2dXFpNlJiNEdUX3JBU2hGbVZoVjk0NVN4RGRGZTZ3TjJzNDZTTGlNUEE5elVZV2g0UFdBRl92LTFEUmZEaGJ5bTdTbUxET2t3?oc=5",
-      "source": "The New York Times",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T09:00:01+00:00",
-      "image": "",
-      "fullText": "Fantasy Premier League live Q&A: Gameweek 19 advice from Ben Dinnery - The Athletic The New York Times"
-    },
-    {
-      "title": "Fantasy Premier League: Which striker is the biggest priority? Gameweek 19 dilemmas - BBC",
-      "description": "Fantasy Premier League: Which striker is the biggest priority? Gameweek 19 dilemmas BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyV0NTV2htTHR5Nkt3MXpkRmtBbEphWmx5VG9pdWk5RUVmUTdiLXhPc3pvNkdkZkw3dWN3N0MyemtULUoxVm5xRmpzU3BMUXBMTVZZSkVDMmZjem03ZGlOakRxM2M5eXI4?oc=5",
-      "source": "BBC",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T08:50:27+00:00",
-      "image": "",
-      "fullText": "Fantasy Premier League: Which striker is the biggest priority? Gameweek 19 dilemmas BBC"
+      "fullText": "Simba unveil Chobwedo after TRA United exit https://ippmedia.co.tz/",
+      "author": "",
+      "publisherUrl": ""
     },
     {
       "title": "NMB sponsors Mapinduzi Cup again as eight teams chase glory - The Citizen",
@@ -620,27 +754,9 @@
       "category": "Tanzania Football",
       "published": "2027-01-01T07:55:06+00:00",
       "image": "",
-      "fullText": "NMB sponsors Mapinduzi Cup again as eight teams chase glory The Citizen"
-    },
-    {
-      "title": "The Athletic’s 2027 predictions: Transfers, tips, top fours and… what of the Manchester clubs? - The New York Times",
-      "description": "The Athletic’s 2027 predictions: Transfers, tips, top fours and… what of the Manchester clubs? The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVdiYlptbXNzMVN1NGdCaGNwVk53VzZYME1PNkNsTGgtcFFlRTJDd1o3bklzUl9McHdzOTJJWVBSY0FOc1BIemFqLUdobGVrZUNSWUtJLTRXalhSZG5LLU1ZYjRWSEU5cW0ydEdkajV2LXdUTU0tSTNvdGFYSmJ2YzRYVFE?oc=5",
-      "source": "The New York Times",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T05:15:29+00:00",
-      "image": "",
-      "fullText": "The Athletic’s 2027 predictions: Transfers, tips, top fours and… what of the Manchester clubs? The New York Times"
-    },
-    {
-      "title": "Premier League predictions: Spurs vs Man City, Chelsea vs Newcastle and the rest of GW19 - The New York Times",
-      "description": "Premier League predictions: Spurs vs Man City, Chelsea vs Newcastle and the rest of GW19 The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZmRUamc4MURnTWgwbGV3RlU0VTk2b2ZsZEVicTBPUHI4d0lFUUtYVzFHUlBHNmE2UzY3aXRDZXRsaE5oZjVvS3o0WmFKel9QNkpJNmxfMGdnbXE4QlZCelVQd2NveG5paFRXM2JGTGNnYnVKaVJQb0tWRzliVS13RGdqX3QzZ3lIQmYwWg?oc=5",
-      "source": "The New York Times",
-      "category": "Fantasy Football",
-      "published": "2027-01-01T05:05:00+00:00",
-      "image": "",
-      "fullText": "Premier League predictions: Spurs vs Man City, Chelsea vs Newcastle and the rest of GW19 The New York Times"
+      "fullText": "NMB sponsors Mapinduzi Cup again as eight teams chase glory The Citizen",
+      "author": "",
+      "publisherUrl": ""
     }
   ]
 }
