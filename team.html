@@ -1,64 +1,25 @@
 <!doctype html>
-<html lang="sw"><head>
-<link rel="icon" type="image/svg+xml" href="/gp-sports-hd/icons/gp-classic.svg">
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Team Profile | GP SPORTS HD</title>
+<html lang="sw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/gp-sports-hd/icons/gp-classic.svg"><title>Team Centre | GP SPORTS HD</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#101923;color:#f5f7fa;font:16px/1.6 Arial,sans-serif}header{background:#172535;padding:18px 5%;font-weight:900}header a{color:white;text-decoration:none}header b{color:#ff4555}main{max-width:1100px;margin:26px auto;padding:0 18px}.panel{background:#1b2937;border:1px solid #304253;border-radius:16px;padding:20px;margin:15px 0}.hero{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.hero img{width:100px;height:100px;object-fit:contain}.muted{color:#b8c5d1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.item,.stat{background:#223446;border-radius:10px;padding:13px;color:white}.item{display:flex;align-items:center;gap:10px;text-decoration:none}.item img{width:40px;height:40px;object-fit:contain;border-radius:50%}.stat strong{display:block;font-size:14px;color:#ff9aa2}.stat span{display:block;font-size:17px}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs a{background:#34485a;color:white;text-decoration:none;padding:8px 12px;border-radius:8px}.notice{border-left:4px solid #ff4555;padding:10px 14px;background:#202f3e;border-radius:8px}.error{color:#ff9aa2}a{color:#ff8b95}button{background:#ff4555;color:#fff;border:0;padding:10px 14px;border-radius:8px;cursor:pointer}
-</style></head><body>
-<header><a href="index.html">GP <b>SPORTS</b> HD</a> · TEAM & NATIONAL PROFILE</header>
-<main><a href="javascript:history.back()">← Rudi nyuma</a>
-<section class="panel hero" id="profile"><div>Inatafuta taarifa za timu...</div></section>
-<div class="tabs"><a href="#about">Historia</a><a href="#coach">Kocha</a><a href="#players">Wachezaji</a><a href="#facts">Taarifa nyingine</a></div>
-<section class="panel" id="about"><h2>Historia ya timu</h2><p id="history" class="muted">Inatafuta historia...</p></section>
-<section class="panel" id="coach"><h2>Kocha / makocha</h2><div id="coaches" class="grid">Inatafuta taarifa...</div></section>
-<section class="panel" id="players"><h2>Wachezaji waliowahi kuhusishwa na timu</h2><p class="muted">Orodha hii hutegemea taarifa za umma za Wikidata; si lazima iwe kikosi cha sasa au orodha kamili ya legends.</p><div id="squad" class="grid">Inatafuta wachezaji...</div></section>
-<section class="panel" id="facts"><h2>Taarifa nyingine za timu</h2><div id="stats" class="grid"></div></section>
-<p class="notice muted">Taarifa zinakusanywa kutoka Wikidata na Wikipedia (vyanzo vya umma). GP SPORTS HD haitabuni majina, mataji au takwimu ambazo hazijathibitishwa. Kwa sasa data hii haitegemei GOAL API.</p>
-</main>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#172536;font:15px/1.5 Arial}header{background:#071a2f;color:#fff;padding:16px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}header a{color:#fff;text-decoration:none;font-weight:900}header b{color:#ff4555}nav{display:flex;gap:15px;font-size:12px}main{max-width:1160px;margin:24px auto;padding:0 15px}.hero,.panel{background:#fff;border:1px solid #e0e6ed;border-radius:13px;margin-bottom:16px}.hero{padding:24px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}.crest{width:112px;height:112px;object-fit:contain}.hero h1{margin:0;color:#071a2f;font-size:clamp(25px,4vw,38px)}.muted{color:#697789}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chip{background:#eef2f6;border-radius:30px;padding:5px 10px;font-size:12px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 16px}.stat{background:#fff;border:1px solid #e0e6ed;border-radius:10px;padding:13px}.stat b{display:block;color:#df3546;font-size:12px}.stat strong{font-size:19px;color:#071a2f}.panel{padding:18px}.panel h2{margin:0 0 14px;color:#071a2f;font-size:20px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 15px}.tabs a{background:#071a2f;color:white;padding:8px 12px;border-radius:7px;text-decoration:none;font-size:12px;font-weight:bold}.rows{display:grid;gap:8px}.fixture{display:grid;grid-template-columns:1fr auto 1fr auto;gap:10px;align-items:center;padding:11px;border:1px solid #edf0f3;border-radius:9px;color:#172536;text-decoration:none}.fixture:hover{background:#f7f9fb}.club{display:flex;align-items:center;gap:8px;min-width:0;font-weight:bold}.club:last-of-type{justify-content:flex-end}.club img{width:28px;height:28px;object-fit:contain}.club span{overflow:hidden;text-overflow:ellipsis}.score{font-weight:900;white-space:nowrap}.date{font-size:11px;color:#718092;white-space:nowrap}.playergrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px}.player{padding:10px;background:#f4f6f8;border-radius:8px}.player small{display:block;color:#748194}.notice{padding:12px;background:#eef4fa;border-left:4px solid #2872ad;border-radius:7px;color:#566779;font-size:12px}.error{color:#b42332}.loading{padding:18px;color:#718092}.powered{text-align:center;padding:18px;color:#718092;font-size:12px}.powered a{color:#e33d4e;font-weight:bold}@media(max-width:580px){.fixture{grid-template-columns:1fr auto 1fr}.date{grid-column:1/-1;text-align:center}.club{font-size:12px}.club img{width:23px;height:23px}.hero{padding:17px}.crest{width:78px;height:78px}}
+</style></head><body><header><a href="index.html">GP <b>SPORTS</b> HD</a><nav><a href="index.html">HOME</a><a href="live-scores.html">LIVE SCORES</a><a href="league.html">NBC PREMIER LEAGUE</a></nav></header>
+<main><a href="javascript:history.back()" class="muted">← Rudi nyuma</a><section class="hero" id="hero"><div class="loading">Inapakia taarifa za timu...</div></section><div class="stats" id="stats"></div><div class="tabs"><a href="#fixtures">RATIBA & MATOKEO</a><a href="#squad">KIKOSI</a><a href="#about">KUHUSU TIMU</a></div><section class="panel" id="fixtures"><h2>Mechi zijazo na matokeo ya nyuma</h2><div class="rows" id="matches"><div class="loading">Inatafuta mechi...</div></div></section><section class="panel" id="squad"><h2>Kikosi cha timu</h2><div class="playergrid" id="players"><div class="loading">Inatafuta wachezaji...</div></div></section><section class="panel" id="about"><h2>Kuhusu timu</h2><div id="facts" class="muted">Inatafuta taarifa...</div></section><p class="notice">Taarifa za mechi na kikosi hutegemea data inayopatikana kutoka SportScore. Sehemu ambazo chanzo hakijatoa taarifa zitaonyeshwa wazi; GP SPORTS HD haitabuni takwimu.</p></main><footer class="powered">Match data by <a href="https://sportscore.com/" target="_blank" rel="nofollow noopener">Powered by SportScore</a></footer>
 <script>
-const params=new URLSearchParams(location.search),raw=(params.get("search")||params.get("name")||"").trim(),teamId=params.get("id"),$=id=>document.getElementById(id);
-const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const cacheKey="gp-team-profile-v2:"+((teamId||raw).toLowerCase());
-function showFact(label,value){if(!value)return;const d=document.createElement("div");d.className="stat";const b=document.createElement("strong"),s=document.createElement("span");b.textContent=label;s.textContent=value;d.append(b,s);$("stats").append(d)}
-async function json(url){const r=await fetch(url,{headers:{"Accept":"application/json"}});if(!r.ok)throw Error("HTTP "+r.status);return r.json()}
-async function findEntity(){
- if(teamId&&/^Q[0-9]+$/.test(teamId))return teamId;
- if(!raw)throw Error("Jina la timu halipo kwenye anuani.");
- const r=await json("https://www.wikidata.org/w/api.php?action=wbsearchentities&search="+encodeURIComponent(raw)+"&language=en&uselang=en&type=item&format=json&origin=*");
- const hits=r.search||[];if(!hits.length)throw Error("Timu haijapatikana kwenye hifadhidata ya umma.");
- const q=raw.toLowerCase().replace(/[^a-z0-9]/g,"");
- const exact=hits.find(x=>String(x.label||"").toLowerCase().replace(/[^a-z0-9]/g,"")===q);
- return (exact||hits[0]).id;
-}
-async function load(){
- try{
-  let data=null;try{const saved=JSON.parse(localStorage.getItem(cacheKey)||"null");if(saved&&Date.now()-saved.time<7*86400000)data=saved.data}catch(e){}
-  if(!data){
-   const qid=await findEntity();
-   const sparql='SELECT ?itemLabel ?inception ?countryLabel ?venueLabel ?leagueLabel ?coachLabel ?website ?image WHERE { BIND(wd:'+qid+' AS ?item) OPTIONAL {?item wdt:P571 ?inception} OPTIONAL {?item wdt:P17 ?country} OPTIONAL {?item wdt:P115 ?venue} OPTIONAL {?item wdt:P118 ?league} OPTIONAL {?item wdt:P286 ?coach} OPTIONAL {?item wdt:P856 ?website} OPTIONAL {?item wdt:P154 ?image} SERVICE wikibase:label { bd:serviceParam wikibase:language "en,sw". } } LIMIT 1';
-   const result=await json("https://query.wikidata.org/sparql?query="+encodeURIComponent(sparql)+"&format=json");
-   const row=result.results.bindings[0];if(!row)throw Error("Hakuna taarifa za kutosha kwa timu hii.");
-   data={qid,name:row.itemLabel?.value||raw,country:row.countryLabel?.value,started:row.inception?.value,venue:row.venueLabel?.value,league:row.leagueLabel?.value,coach:row.coachLabel?.value,website:row.website?.value,image:row.image?.value};
-   localStorage.setItem(cacheKey,JSON.stringify({time:Date.now(),data}));
-  }
-  const name=data.name||raw;document.title=name+" | GP SPORTS HD";
-  const img=data.image||"https://ui-avatars.com/api/?background=29445b&color=ffffff&bold=true&name="+encodeURIComponent(name);
-  $("profile").innerHTML='<img src="'+esc(img)+'" alt=""><div><h1>'+esc(name)+'</h1><p class="muted">'+esc(data.country||"Nchi haijatajwa")+'</p><p class="muted">Chanzo: Wikidata</p></div>';
-  if(data.started)$("history").textContent=name+" ilianzishwa "+new Date(data.started).getUTCFullYear()+". Taarifa za historia pana na mafanikio yake zitaongezwa pale zinapopatikana kutoka chanzo kinachoweza kuthibitishwa.";
-  else $("history").textContent="Mwaka wa kuanzishwa haujapatikana kwenye chanzo hiki.";
-  if(data.coach)$("coaches").innerHTML='<div class="item">'+esc(data.coach)+'</div>';else $("coaches").textContent="Taarifa ya kocha haijapatikana kwa sasa.";
-  showFact("Nchi",data.country);showFact("Uwanja wa nyumbani",data.venue);showFact("Ligi / mashindano",data.league);showFact("Mwaka wa kuanzishwa",data.started?new Date(data.started).getUTCFullYear():"");if(data.website){const a=document.createElement("a");a.href=data.website;a.target="_blank";a.rel="noopener";a.textContent="Tovuti rasmi ya timu";a.className="item";$("stats").append(a)}
-  if(data.qid){
-   try{
-    const playersQ='SELECT ?player ?playerLabel WHERE {?player wdt:P54 wd:'+data.qid+'. SERVICE wikibase:label {bd:serviceParam wikibase:language "en".}} ORDER BY ?playerLabel LIMIT 18';
-    const pr=await json("https://query.wikidata.org/sparql?query="+encodeURIComponent(playersQ)+"&format=json");
-    const rows=pr.results.bindings||[];$("squad").innerHTML="";
-    rows.forEach(x=>{const a=document.createElement("a");a.className="item";a.href="https://www.wikidata.org/wiki/"+x.player.value.split("/").pop();a.target="_blank";a.rel="noopener";a.textContent=x.playerLabel.value;$("squad").append(a)});
-    if(!rows.length)$("squad").textContent="Hakuna majina ya wachezaji yaliyothibitishwa kwenye hifadhidata hii.";
-   }catch(e){$("squad").textContent="Taarifa za wachezaji hazikupatikana kwa sasa."}
-  }
- }catch(e){$("profile").innerHTML='<div><h2 class="error">Taarifa hazijapatikana</h2><p>'+esc(e.message)+'</p><p class="muted">Jaribu jina kamili la timu. Hakuna GOAL API iliyotumika.</p></div>';$("history").textContent="Historia haipatikani."; $("coaches").textContent="Haipatikani.";$("squad").textContent="Haipatikani."}
-}
+const $=id=>document.getElementById(id),p=new URLSearchParams(location.search),query=(p.get("search")||p.get("name")||"").trim(),givenSlug=p.get("slug")||"",givenId=p.get("id")||"";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function get(url){const r=await fetch(url,{headers:{"Accept":"application/json"}});if(!r.ok)throw Error("HTTP "+r.status);return r.json()}
+function payload(j){return j?.data??j?.response??j?.result??j}
+function arr(j){const x=payload(j);if(Array.isArray(x))return x;for(const k of ["matches","fixtures","players","squad","results","teams","items"])if(Array.isArray(x?.[k]))return x[k];return []}
+function img(x){return x?.logo||x?.image||x?.crest||x?.photo||x?.avatar||""}
+function teamName(x){return x?.name||x?.team?.name||x?.teamName||x?.fullName||"Timu"}
+function fixtureDate(m){const v=m.date||m.kickoff||m.time||m.startTime||m.kickoffUtc;return v?new Date(v).toLocaleString("sw-TZ",{dateStyle:"medium",timeStyle:"short"}):"Tarehe haijatajwa"}
+function matchRow(m,team){const home=m.homeTeam||m.home||m.teams?.home||{},away=m.awayTeam||m.away||m.teams?.away||{};const hn=teamName(home),an=teamName(away),hsc=m.homeScore??m.homeTeamScore??m.score?.home??m.goals?.home,asc=m.awayScore??m.awayTeamScore??m.score?.away??m.goals?.away;const score=hsc!=null&&asc!=null?hsc+" – "+asc:"vs";const id=m.id||m.matchId||m.fixtureId||"";return '<a class="fixture" href="match.html?id='+encodeURIComponent(id)+'"><span class="club">'+(img(home)?'<img src="'+esc(img(home))+'">':'')+'<span>'+esc(hn)+'</span></span><b class="score">'+esc(score)+'</b><span class="club">'+(img(away)?'<img src="'+esc(img(away))+'">':'')+'<span>'+esc(an)+'</span></span><small class="date">'+esc(fixtureDate(m))+'</small></a>'}
+async function resolveTeam(){if(givenSlug)return givenSlug;const term=query||givenId;if(!term)throw Error("Jina la timu halipo.");const j=await get("https://sportscore.com/api/v1/search/?sport=football&q="+encodeURIComponent(term));const rows=arr(j);const hit=rows.find(x=>String(teamName(x)).toLowerCase()===term.toLowerCase())||rows.find(x=>/team/.test(String(x.type||x.entityType||"").toLowerCase()))||rows[0];if(!hit)throw Error("Timu haijapatikana kwenye SportScore.");return hit.slug||hit.shortName||hit.id||hit.team?.slug}
+async function load(){try{const slug=await resolveTeam();if(!slug)throw Error("Slug ya timu haijapatikana.");const j=await get("https://sportscore.com/api/v1/team/?sport=football&slug="+encodeURIComponent(slug)+"&limit=30");const d=payload(j),team=d.team||d.club||d.entity||d;const name=teamName(team)||query;document.title=name+" | GP SPORTS HD";const logo=img(team);$("hero").innerHTML=(logo?'<img class="crest" src="'+esc(logo)+'" alt="'+esc(name)+'">':'<div class="crest"></div>')+'<div><h1>'+esc(name)+'</h1><p class="muted">'+esc(team.country||team.countryName||"Taarifa za timu")+'</p><div class="chips"><span class="chip">TEAM CENTRE</span><span class="chip">SportScore</span></div></div>';
+const facts=[["Nchi",team.country||team.countryName],["Uwanja",team.stadium||team.venue||team.ground],["Kocha",team.coach?.name||team.coach],["Ilianzishwa",team.founded||team.inception],["Mashindano",team.competition?.name||team.league?.name]];const nums=[["Mechi",team.played??team.stats?.played],["Ushindi",team.wins??team.stats?.wins],["Sare",team.draws??team.stats?.draws],["Kufungwa",team.losses??team.stats?.losses],["Magoli",team.goalsFor??team.stats?.goalsFor],["Clean sheets",team.cleanSheets??team.stats?.cleanSheets]];$("stats").innerHTML=nums.filter(x=>x[1]!=null).map(x=>'<div class="stat"><b>'+esc(x[0])+'</b><strong>'+esc(x[1])+'</strong></div>').join("")||'<div class="stat"><b>Takwimu</b><strong>Hazijatolewa</strong></div>';
+const games=arr(j);$("matches").innerHTML=games.length?games.map(m=>matchRow(m,team)).join(""):'<div class="loading">Hakuna ratiba au matokeo yaliyotolewa na chanzo kwa sasa.</div>';
+const squad=team.squad||team.players||d.squad||d.players||[];$("players").innerHTML=Array.isArray(squad)&&squad.length?squad.map(x=>'<div class="player"><b>'+esc(x.name||x.fullName||x.player?.name||"Mchezaji")+'</b><small>'+esc(x.position||x.role||x.nationality||"")+'</small></div>').join(""):'<div class="loading">Orodha ya kikosi haipatikani kwa sasa kwenye chanzo.</div>';
+$("facts").innerHTML=facts.filter(x=>x[1]).map(x=>'<p><b>'+esc(x[0])+':</b> '+esc(typeof x[1]==="object"?x[1].name||"":x[1])+'</p>').join("")||"Maelezo ya ziada hayajatolewa kwa sasa.";
+}catch(e){$("hero").innerHTML='<div><h1 class="error">Taarifa za timu hazijapatikana</h1><p>'+esc(e.message)+'</p><p class="muted">Jaribu tena au tafuta timu kwa jina lake kamili.</p></div>';$("matches").textContent="Haipatikani.";$("players").textContent="Haipatikani.";$("facts").textContent="Haipatikani."}}
 load();
 </script></body></html>
