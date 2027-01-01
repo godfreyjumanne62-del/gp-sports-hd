@@ -5,7 +5,8 @@ const API_KEY = process.env.GOAL_API_KEY;
 
 // Small in-memory cache to reduce repeated upstream GOAL API requests.
 const responseCache = new Map();
-const inFlight = new Map();\nlet sportScoreCache = null;
+const inFlight = new Map();
+let sportScoreCache = null;
 const CACHE_MAX_ENTRIES = 500;
 
 function cacheTtl(path) {
