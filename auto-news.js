@@ -19,7 +19,7 @@ function showSlide(index){
  slideIndex=(index+slides.length)%slides.length;
  const a=slides[slideIndex];
  heroTitle.textContent=a.title;heroText.textContent=a.description||"Habari mpya kutoka "+(a.source||"chanzo cha habari")+".";
- heroMeta.textContent=(a.category||"SPORTS NEWS").toUpperCase()+" • "+(a.source||"GP SPORTS HD");
+ heroMeta.textContent="TOP STORIES • "+(a.category||"SPORTS NEWS").toUpperCase()+" • "+(a.source||"GP SPORTS HD");
  if(a.image){heroImg.src=a.image;hero.classList.add("has-image")}else{heroImg.removeAttribute("src");hero.classList.remove("has-image")}
  hero.querySelector(".gp-news-hero-detail")?.remove();heroBtn.textContent="SOMA HABARI";heroBtn.onclick=()=>{location.href=articlePage(a)};
 }
@@ -27,8 +27,8 @@ async function loadNews(){
  try{
  const response=await fetch(feed+"?v="+Date.now(),{cache:"no-store"});if(!response.ok)throw Error("Feed unavailable");
  const data=await response.json(),now=Date.now(),cutoff=now-86400000;
- const articles=(data.articles||[]).filter(a=>{const t=Date.parse(a.published||"");const cat=String(a.category||"").toLowerCase();return(category==="all"||(accepted[category]||[]).includes(cat))&&a.title&&Number.isFinite(t)&&t>=cutoff&&t<=now+300000}).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)).slice(0,24);
- slides=articles.slice(0,8);slideIndex=0;showSlide(0);
+ const articles=(data.articles||[]).filter(a=>{const t=Date.parse(a.published||"");const cat=String(a.category||"").toLowerCase();return(category==="all"||(accepted[category]||[]).includes(cat))&&a.title&&Number.isFinite(t)&&t>=cutoff&&t<=now+300000}).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)).slice(0,40);
+ slides=articles.slice(0,10);slideIndex=0;showSlide(0);
  if(slideTimer)clearInterval(slideTimer);if(slides.length>1)slideTimer=setInterval(()=>showSlide(slideIndex+1),8000);
  grid.replaceChildren();
  if(!articles.length){const p=document.createElement("p");p.textContent="Hakuna habari mpya zilizothibitishwa ndani ya saa 24 zilizopita kwenye category hii. Habari za zamani hazitaonyeshwa.";grid.appendChild(p)}
@@ -42,7 +42,7 @@ async function loadNews(){
  const btn=document.createElement("button");btn.className="gp-auto-read";btn.type="button";btn.textContent="SOMA HABARI";btn.addEventListener("click",()=>{location.href=articlePage(a)});
  body.append(meta,h,desc,btn);card.appendChild(body);grid.appendChild(card);
  }
- updated.textContent="Mara ya mwisho kuangaliwa: "+(data.updatedAt?new Date(data.updatedAt).toLocaleString():"haijulikani")+" • Habari huangaliwa kila dakika 30; ukurasa hukagua tena kila dakika 5.";
+ updated.textContent="Mara ya mwisho kuangaliwa: "+(data.updatedAt?new Date(data.updatedAt).toLocaleString():"haijulikani")+" • Habari mpya 40 zinaweza kuonekana hapa; ukurasa hukagua tena kila dakika 5.";
  }catch(err){grid.textContent="Imeshindikana kupakia habari kwa sasa. Tafadhali jaribu tena baadaye.";console.error(err)}
 }
 loadNews();setInterval(loadNews,5*60*1000);
