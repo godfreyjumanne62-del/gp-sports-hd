@@ -23,7 +23,30 @@ FEEDS = [
 
 def clean(value):
  value=re.sub(r"<[^>]+>"," ",value or "")
- return re.sub(r"\s+"," ",unescape(value)).strip()
+ return re.sub(r"\\s+"," ",unescape(value)).strip()
+
+def image_from_markup(markup):
+ if not markup: return ""
+ patterns=[
+  r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)',
+  r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)',
+  r'<img[^>]+src=["\']([^"\']+)'
+ ]
+ for pattern in patterns:
+  match=re.search(pattern,markup,re.I)
+  if match and match.group(1).startswith("https://"): return unescape(match.group(1))
+ return ""
+
+def fetch_article_image(link):
+ try:
+  req=Request(link,headers={"User-Agent":"Mozilla/5.0 (compatible; GP-Sports-HD-NewsBot/1.0)","Accept":"text/html"})
+  with urlopen(req,timeout=8) as response:
+   if "text/html" not in response.headers.get("Content-Type",""): return ""
+   html=response.read(500000).decode("utf-8","ignore")
+  return image_from_markup(html)
+ except Exception as exc:
+  print(f"Image lookup skipped: {exc}")
+  return ""
 
 def fetch_feed(category,query):
  url="https://news.google.com/rss/search?q="+quote(query)+"&hl=en-TZ&gl=TZ&ceid=TZ:en"
@@ -32,18 +55,20 @@ def fetch_feed(category,query):
  items=[]; cutoff=datetime.now(timezone.utc)-timedelta(hours=24)
  for node in root.findall(".//item")[:15]:
   title=clean(node.findtext("title")); link=(node.findtext("link") or "").strip()
-  description=clean(node.findtext("description"))[:1200]; pub=node.findtext("pubDate")
+  raw_description=node.findtext("description") or ""
+  description=clean(raw_description)[:1200]; pub=node.findtext("pubDate")
   source_node=node.find("source"); source=clean(source_node.text if source_node is not None else "Google News")
   try: published=parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else None
   except Exception: published=None
   if not title or not link or not published or published<cutoff or published>datetime.now(timezone.utc)+timedelta(minutes=5): continue
-  image_url=""
+  image_url=image_from_markup(raw_description)
   for element in node.iter():
-   if element.tag.endswith(("}thumbnail","}content","}enclosure")):
+   tag=element.tag.lower()
+   if tag.endswith(("thumbnail","content","enclosure")):
     candidate=element.attrib.get("url",""); media_type=element.attrib.get("type","")
     if candidate.startswith("https://") and (not media_type or media_type.startswith("image/")):
      image_url=candidate; break
-  items.append({"title":title,"description":description,"link":link,"source":source or "Google News","category":category,"published":published.isoformat(),"image":image_url})
+  items.append({"title":title,"description":description,"link":link,"source":source or "Google News","category":category,"published":published.isoformat(),"image":image_url,"fullText":description})
  return items
 
 def main():
@@ -55,13 +80,19 @@ def main():
   except Exception as exc: print(f"Feed warning [{category}]: {exc}")
   time.sleep(0.35)
  found.sort(key=lambda x:x["published"],reverse=True)
+ image_lookups=0
+ for item in found:
+  if item["image"] or image_lookups>=18: continue
+  image_lookups+=1
+  item["image"]=fetch_article_image(item["link"])
+  time.sleep(0.15)
  balanced=[]
  for category in ("Tanzania Football","eFootball","Football Competitions","Fantasy Football"):
   balanced.extend([x for x in found if x["category"]==category][:15])
  balanced.sort(key=lambda x:x["published"],reverse=True)
  payload={"updatedAt":datetime.now(timezone.utc).isoformat(),"count":len(balanced),"articles":balanced}
  with open("news.json","w",encoding="utf-8") as file:
-  json.dump(payload,file,ensure_ascii=False,indent=2); file.write("\n")
- print(f"Saved {payload['count']} fresh headlines from the last 24 hours.")
+  json.dump(payload,file,ensure_ascii=False,indent=2); file.write("\\n")
+ print(f"Saved {payload['count']} fresh headlines from the last 24 hours; checked {image_lookups} publisher images.")
 
 if __name__=="__main__": main()
