@@ -5,6 +5,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from html import unescape
+from html.parser import HTMLParser
+from urllib.parse import quote, urlparse
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
@@ -61,6 +63,97 @@ def fetch_article_image(link):
   print(f"Image lookup skipped: {exc}")
   return ""
 
+
+class ArticleTreeParser(HTMLParser):
+ def __init__(self):
+  super().__init__(convert_charrefs=True)
+  self.root={"tag":"root","attrs":{},"children":[]}
+  self.stack=[self.root]
+ def handle_starttag(self,tag,attrs):
+  node={"tag":tag.lower(),"attrs":dict(attrs),"children":[]}
+  self.stack[-1]["children"].append(node)
+  if tag.lower() not in {"area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"}:
+   self.stack.append(node)
+ def handle_startendtag(self,tag,attrs):
+  self.stack[-1]["children"].append({"tag":tag.lower(),"attrs":dict(attrs),"children":[]})
+ def handle_endtag(self,tag):
+  for i in range(len(self.stack)-1,0,-1):
+   if self.stack[i]["tag"]==tag.lower():
+    del self.stack[i:]
+    break
+ def handle_data(self,data):
+  if data.strip(): self.stack[-1]["children"].append(data.strip())
+
+def tree_text(node):
+ parts=[]
+ for child in node.get("children",[]):
+  if isinstance(child,str):
+   parts.append(child)
+  elif child["tag"] not in {"script","style","noscript","svg","nav","footer","header","aside","form"}:
+   value=tree_text(child)
+   if value:
+    parts.append(value)
+    if child["tag"] in {"p","div","h1","h2","h3","h4","li","br","blockquote","section"}: parts.append("\n")
+ return re.sub(r"[ \t]+\n","\n",re.sub(r"\n[ \t]+","\n"," ".join(parts))).strip()
+
+def extract_article_body(markup):
+ parser=ArticleTreeParser()
+ try: parser.feed(markup)
+ except Exception: return ""
+ candidates=[]
+ def walk(node):
+  if not isinstance(node,str):
+   attrs=node.get("attrs",{})
+   marker=" ".join([str(attrs.get("class","")),str(attrs.get("id",""))]).lower()
+   text=tree_text(node)
+   if len(text)>250:
+    score=0
+    if re.search(r"article[-_ ]?(body|content|detail)|post[-_ ]?content|entry[-_ ]?content|story[-_ ]?content|news[-_ ]?content",marker): score+=100
+    if node["tag"]=="article": score+=80
+    if node["tag"]=="main": score+=20
+    if re.search(r"related|popular|sidebar|comment|advert|footer|header",marker): score-=100
+    candidates.append((score,min(len(text),12000),text))
+   for child in node.get("children",[]): walk(child)
+ walk(parser.root)
+ if not candidates: return ""
+ candidates.sort(reverse=True)
+ result=candidates[0][2]
+ # Remove common navigation and publisher boilerplate lines.
+ lines=[re.sub(r"\s+"," ",x).strip() for x in result.splitlines()]
+ lines=[x for x in lines if len(x)>35 and not re.search(r"^(read more|related stories|share this|advertisement)$",x,re.I)]
+ return "\n\n".join(lines)[:18000]
+
+def meta_value(markup, keys):
+ for key in keys:
+  patterns=[
+   r'<meta[^>]+(?:property|name)=["\']'+re.escape(key)+r'["\'][^>]+content=["\']([^"\']+)',
+   r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']'+re.escape(key)+r'["\']'
+  ]
+  for pattern in patterns:
+   match=re.search(pattern,markup,re.I)
+   if match: return unescape(match.group(1)).strip()
+ return ""
+
+def fetch_ipp_details(link):
+ try:
+  req=Request(link,headers={"User-Agent":"Mozilla/5.0 (compatible; GP-Sports-HD-NewsBot/1.0)","Accept":"text/html"})
+  with urlopen(req,timeout=15) as response:
+   final_url=response.geturl()
+   if "ippmedia.co.tz" not in urlparse(final_url).netloc.lower(): return {}
+   if "text/html" not in response.headers.get("Content-Type",""): return {}
+   markup=response.read(1500000).decode("utf-8","ignore")
+  canonical=meta_value(markup,["og:url"]) or final_url
+  return {
+   "publisherUrl":canonical,
+   "image":meta_value(markup,["og:image","twitter:image"]) or image_from_markup(markup),
+   "fullText":extract_article_body(markup),
+   "author":meta_value(markup,["author","article:author","parsely-author"]),
+   "title":meta_value(markup,["og:title"])
+  }
+ except Exception as exc:
+  print(f"IPP Media article lookup skipped: {exc}")
+  return {}
+
 def fetch_feed(category,query):
  url="https://news.google.com/rss/search?q="+quote(query)+"&hl=en-TZ&gl=TZ&ceid=TZ:en"
  req=Request(url,headers={"User-Agent":"GP-Sports-HD-NewsBot/1.0"})
@@ -81,7 +174,7 @@ def fetch_feed(category,query):
     candidate=element.attrib.get("url",""); media_type=element.attrib.get("type","")
     if candidate.startswith("https://") and (not media_type or media_type.startswith("image/")):
      image_url=candidate; break
-  items.append({"title":title,"description":description,"link":link,"source":source or "Google News","category":category,"published":published.isoformat(),"image":image_url,"fullText":description})
+  items.append({"title":title,"description":description,"link":link,"source":source or "Google News","category":category,"published":published.isoformat(),"image":image_url,"fullText":description,"author":"","publisherUrl":""})
  return items
 
 def main():
@@ -95,10 +188,19 @@ def main():
  found.sort(key=lambda x:x["published"],reverse=True)
  image_lookups=0
  for item in found:
-  if item["image"] or image_lookups>=36: continue
-  image_lookups+=1
-  item["image"]=fetch_article_image(item["link"])
-  time.sleep(0.15)
+  is_ipp="ipp" in item.get("source","").lower() or "ippmedia.co.tz" in item.get("link","").lower()
+  if is_ipp:
+   details=fetch_ipp_details(item["link"])
+   if details:
+    for key in ("publisherUrl","image","fullText","author"):
+     if details.get(key): item[key]=details[key]
+    if details.get("title"): item["title"]=clean(details["title"])
+   if not item.get("image") and image_lookups<36:
+    image_lookups+=1; item["image"]=fetch_article_image(item["link"])
+   time.sleep(0.2)
+  elif not item.get("image") and image_lookups<36:
+   image_lookups+=1; item["image"]=fetch_article_image(item["link"])
+   time.sleep(0.15)
  balanced=[]
  for category in ("Tanzania Football","eFootball","Football Competitions","Fantasy Football"):
   balanced.extend([x for x in found if x["category"]==category][:30])
