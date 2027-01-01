@@ -23,7 +23,7 @@ footer{background:#071a2f;color:#cbd5e1;text-align:center;padding:25px}
 </style></head><body>
 <header><div><a class="logo" href="index.html">GP <span>SPORTS</span> HD</a><div style="font-size:10px;letter-spacing:2px;color:#d5deea">BRINGING SMILES TO THE WORLD</div></div><nav><a href="index.html">HOME</a><a href="categories.html">CATEGORIES</a><a href="latest-news.html">LATEST NEWS</a></nav></header>
 <main><a class="back" href="javascript:history.back()">← RUDI KWENYE HABARI</a><article class="article">
-<div class="kicker" id="category">GP SPORTS HD • HABARI</div><h1 id="title">Inapakia habari...</h1><div class="meta" id="meta"></div>
+<div class="kicker" id="category">GP SPORTS HD • HABARI</div><h1 id="title">Inapakia habari...</h1><div class="meta" id="meta"></div><div class="meta" id="author" hidden></div>
 <img class="hero" id="hero" alt="">
 <p class="lead" id="lead"></p><div class="body" id="body"></div>
 <p class="notice" id="notice" hidden></p><a class="source" id="source" target="_blank" rel="noopener noreferrer">SOMA CHANZO CHA HABARI ↗</a>
@@ -39,12 +39,14 @@ if(!a)throw Error("notfound");
 document.title=a.title+" | GP SPORTS HD";title.textContent=a.title;
 document.getElementById("category").textContent=(a.category||"FOOTBALL NEWS").toUpperCase()+" • GP SPORTS HD";
 document.getElementById("meta").textContent=(a.source||"Sports News")+" • "+(a.published?new Date(a.published).toLocaleString():"");
+const author=document.getElementById("author");if(a.author){author.hidden=false;author.textContent="Mwandishi: "+a.author;}
 lead.textContent=a.description||"Habari hii imekusanywa na GP SPORTS HD.";
 const paragraphs=String(a.fullText||"").split(/\n+/).map(x=>x.trim()).filter(Boolean);
 body.textContent=paragraphs.length?paragraphs.join("\n\n"):"";
 if(a.image){hero.src=a.image;hero.alt=a.title;hero.style.display="block";hero.onerror=()=>hero.style.display="none"}
 source.href=a.publisherUrl||a.link||"#";
-if(!a.fullText||a.fullText.trim().length<250){notice.hidden=false;notice.textContent="Chanzo kimetoa maelezo mafupi pekee kwenye taarifa tuliyopokea. Kwa taarifa kamili na maelezo zaidi, fungua chanzo rasmi kupitia kitufe hapa chini. GP SPORTS HD haitaongeza taarifa ambazo hazijathibitishwa."}
+source.textContent=a.publisherUrl?"CHANZO RASMI: "+(a.source||"IPP MEDIA")+" ↗":"SOMA CHANZO CHA HABARI ↗";
+if(!a.fullText||a.fullText.trim().length<250){notice.hidden=false;notice.textContent="Makala kamili haikupatikana kutoka chanzo kwa sasa. Fungua chanzo rasmi kupitia kitufe hapa chini; GP SPORTS HD haitaongeza taarifa ambazo hazijathibitishwa."}
 }catch(e){title.textContent="Habari haipatikani kwa sasa";lead.textContent="Tafadhali rudi kwenye ukurasa wa habari na ujaribu tena.";body.textContent="";}
 })();
 </script></body></html>
