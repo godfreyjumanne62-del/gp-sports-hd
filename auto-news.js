@@ -13,7 +13,7 @@ const css='.gp-auto-news{margin:26px 0}.gp-news-hero{position:relative;min-heigh
 const style=document.createElement("style");style.textContent=css;document.head.appendChild(style);
 const grid=section.querySelector(".gp-auto-grid"),updated=section.querySelector(".gp-auto-updated"),hero=section.querySelector(".gp-news-hero"),heroImg=section.querySelector(".gp-news-hero-img"),heroTitle=section.querySelector(".gp-news-hero h2"),heroText=section.querySelector(".gp-news-hero p"),heroMeta=section.querySelector(".gp-news-hero-meta"),heroBtn=section.querySelector(".gp-news-hero-btn");
 let slides=[],slideIndex=0,slideTimer=null;
-const feed=location.pathname.includes("/categories/")?"../news.json":"news.json";
+const inCategory=location.pathname.includes("/categories/");const feed=inCategory?"../news.json":"news.json";const articlePage=(a)=> (inCategory?"../article.html":"article.html")+"?url="+encodeURIComponent(a.link||"");
 function showSlide(index){
  if(!slides.length)return;
  slideIndex=(index+slides.length)%slides.length;
@@ -21,8 +21,7 @@ function showSlide(index){
  heroTitle.textContent=a.title;heroText.textContent=a.description||"Habari mpya kutoka "+(a.source||"chanzo cha habari")+".";
  heroMeta.textContent=(a.category||"SPORTS NEWS").toUpperCase()+" • "+(a.source||"GP SPORTS HD");
  if(a.image){heroImg.src=a.image;hero.classList.add("has-image")}else{heroImg.removeAttribute("src");hero.classList.remove("has-image")}
- hero.querySelector(".gp-news-hero-detail")?.remove();heroBtn.textContent="SOMA HUMU";
- heroBtn.onclick=()=>{const detail=document.createElement("p");detail.className="gp-news-hero-detail";detail.textContent=a.fullText||a.description||"Chanzo hakijatoa maelezo zaidi kwa sasa.";detail.style.cssText="background:#071a2fbb;padding:12px;border-radius:8px;color:white";hero.querySelector(".gp-news-hero-copy").appendChild(detail);heroBtn.textContent="FUNGA HABARI";heroBtn.onclick=()=>{detail.remove();heroBtn.textContent="SOMA HUMU";showSlide(slideIndex)}};
+ hero.querySelector(".gp-news-hero-detail")?.remove();heroBtn.textContent="SOMA HABARI";heroBtn.onclick=()=>{location.href=articlePage(a)};
 }
 async function loadNews(){
  try{
@@ -40,9 +39,8 @@ async function loadNews(){
  const meta=document.createElement("div");meta.className="gp-auto-meta";meta.textContent=(a.category||"Sports News")+" • "+(a.source||"News source")+" • "+new Date(a.published).toLocaleString();
  const h=document.createElement("h3");h.textContent=a.title;
  const desc=document.createElement("p");desc.textContent=a.description||"Taarifa fupi ya habari hii.";
- const full=document.createElement("div");full.className="gp-auto-full";full.textContent=a.fullText||a.description||"Chanzo hakijatoa maelezo zaidi yanayoweza kuonyeshwa hapa kwa sasa.";
- const btn=document.createElement("button");btn.className="gp-auto-read";btn.type="button";btn.textContent="SOMA HUMU";btn.addEventListener("click",()=>{const open=full.classList.toggle("open");btn.textContent=open?"FUNGA HABARI":"SOMA HUMU"});
- body.append(meta,h,desc,btn,full);card.appendChild(body);grid.appendChild(card);
+ const btn=document.createElement("button");btn.className="gp-auto-read";btn.type="button";btn.textContent="SOMA HABARI";btn.addEventListener("click",()=>{location.href=articlePage(a)});
+ body.append(meta,h,desc,btn);card.appendChild(body);grid.appendChild(card);
  }
  updated.textContent="Mara ya mwisho kuangaliwa: "+(data.updatedAt?new Date(data.updatedAt).toLocaleString():"haijulikani")+" • Habari huangaliwa kila dakika 30; ukurasa hukagua tena kila dakika 5.";
  }catch(err){grid.textContent="Imeshindikana kupakia habari kwa sasa. Tafadhali jaribu tena baadaye.";console.error(err)}
