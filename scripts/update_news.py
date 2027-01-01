@@ -56,7 +56,7 @@ def fetch_feed(category,query):
  req=Request(url,headers={"User-Agent":"GP-Sports-HD-NewsBot/1.0"})
  with urlopen(req,timeout=25) as response: root=ET.fromstring(response.read())
  items=[]; cutoff=datetime.now(timezone.utc)-timedelta(hours=24)
- for node in root.findall(".//item")[:15]:
+ for node in root.findall(".//item")[:30]:
   title=clean(node.findtext("title")); link=(node.findtext("link") or "").strip()
   raw_description=node.findtext("description") or ""
   description=clean(raw_description)[:1200]; pub=node.findtext("pubDate")
@@ -85,17 +85,17 @@ def main():
  found.sort(key=lambda x:x["published"],reverse=True)
  image_lookups=0
  for item in found:
-  if item["image"] or image_lookups>=18: continue
+  if item["image"] or image_lookups>=36: continue
   image_lookups+=1
   item["image"]=fetch_article_image(item["link"])
   time.sleep(0.15)
  balanced=[]
  for category in ("Tanzania Football","eFootball","Football Competitions","Fantasy Football"):
-  balanced.extend([x for x in found if x["category"]==category][:15])
+  balanced.extend([x for x in found if x["category"]==category][:30])
  balanced.sort(key=lambda x:x["published"],reverse=True)
  payload={"updatedAt":datetime.now(timezone.utc).isoformat(),"count":len(balanced),"articles":balanced}
  with open("news.json","w",encoding="utf-8") as file:
   json.dump(payload,file,ensure_ascii=False,indent=2); file.write("\n")
- print(f"Saved {payload['count']} fresh headlines from the last 24 hours; checked {image_lookups} publisher images.")
+ print(f"Saved {payload['count']} fresh headlines from the last 24 hours; checked {image_lookups} publisher images; up to 30 stories per category.")
 
 if __name__=="__main__": main()
