@@ -5,7 +5,7 @@ const API_KEY = process.env.GOAL_API_KEY;
 
 // Small in-memory cache to reduce repeated upstream GOAL API requests.
 const responseCache = new Map();
-const inFlight = new Map();
+const inFlight = new Map();\nlet sportScoreCache = null;
 const CACHE_MAX_ENTRIES = 500;
 
 function cacheTtl(path) {
@@ -86,6 +86,58 @@ const server = http.createServer(async (req, res) => {
         } catch (error) {
             res.writeHead(502);
             res.end(JSON.stringify({ error: "GOAL API request failed", details: error.message }));
+        }
+        return;
+    }
+
+    if (pathname === "/api/sportscore/matches") {
+        try {
+            const now = Date.now();
+            if (sportScoreCache && sportScoreCache.expiresAt > now) {
+                res.writeHead(200);
+                res.end(JSON.stringify(sportScoreCache.body));
+                return;
+            }
+            const upstream = await fetch("https://sportscore.com/api/widget/matches/?sport=football&limit=50", {
+                headers: { Accept: "application/json" }
+            });
+            const payload = await upstream.json();
+            if (!upstream.ok) {
+                res.writeHead(upstream.status);
+                res.end(JSON.stringify({ error: "SportScore request failed" }));
+                return;
+            }
+            const sourceMatches = Array.isArray(payload.matches) ? payload.matches : [];
+            const cleanName = value => typeof value === "string" && value.trim().length > 1 && value.trim().length <= 45 && !/[.!?]{2,}/.test(value) && !/^(construction begins|breaking news|read more|click here)/i.test(value.trim());
+            const matches = sourceMatches.filter(m => cleanName(m.home) && cleanName(m.away)).map(m => {
+                const statusRaw = String(m.status || m.status_text || "").toLowerCase();
+                let status = "NOT_STARTED";
+                if (/live|in.?play|\d+\s*['′]/i.test(statusRaw) || m.live_minute != null) status = "LIVE";
+                else if (/half.?time|\bht\b/.test(statusRaw)) status = "HALF_TIME";
+                else if (/finished|full.?time|\bft\b|ended/.test(statusRaw)) status = "FINISHED";
+                const numberOrNull = value => value === null || value === undefined || value === "" || !Number.isFinite(Number(value)) ? null : Number(value);
+                return {
+                    id: m.id || m.url || (String(m.home) + "-" + String(m.away)),
+                    homeTeam: { name: m.home, logo: m.home_logo || "", id: m.home_slug || "" },
+                    awayTeam: { name: m.away, logo: m.away_logo || "", id: m.away_slug || "" },
+                    homeTeamScore: numberOrNull(m.home_score),
+                    awayTeamScore: numberOrNull(m.away_score),
+                    matchPeriod: status,
+                    matchStatus: status,
+                    matchElapsed: numberOrNull(m.live_minute),
+                    matchMinute: numberOrNull(m.live_minute),
+                    kickoffUtc: m.time || null,
+                    league: { name: m.competition || "Football", logo: m.competition_logo || "" },
+                    source: "SportScore"
+                };
+            });
+            const body = { response: matches, source: "SportScore", updated: payload.updated || new Date().toISOString() };
+            sportScoreCache = { body, expiresAt: now + 60000 };
+            res.writeHead(200);
+            res.end(JSON.stringify(body));
+        } catch (error) {
+            res.writeHead(502);
+            res.end(JSON.stringify({ error: "SportScore request failed", details: error.message }));
         }
         return;
     }
