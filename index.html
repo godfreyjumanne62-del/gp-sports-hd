@@ -80,7 +80,7 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
 <div class="home-football-layout"><div class="home-football-main"><section class="live-scores-section" id="live-scores">
  <a class="live-scores-heading" href="live-scores.html" aria-label="Open Scores and Fixtures"><h2><span class="gp-brand-mark">GP</span> LIVE SCORES</h2><span id="gp-live-status">UPDATING…　 VIEW ALL SCORES →</span></a>
  <div id="gp-live-list" class="gp-live-empty">Loading live matches…</div>
-</section></div><aside class="gp-standings-panel" aria-label="Premier League standings"><div class="gp-standings-heading"><h2>Premier League Table</h2><span>LIVE STANDINGS</span></div><iframe class="gp-standings-frame" src="https://sportscore.com/embed/standings/football/english-premier-league/" width="100%" height="560" style="border:0" loading="lazy" title="Premier League table"></iframe><p class="gp-standings-credit">Data powered by <a href="https://sportscore.com/" target="_blank" rel="nofollow noopener">SportScore</a></p></aside></div>
+</section></div><aside class="gp-standings-panel" aria-label="Fan profile and Premier League standings"><section id="gp-sidebar-fan" style="display:none;background:#172535;color:#fff;border:1px solid #304253;border-radius:12px;padding:14px;margin-bottom:16px"><a href="fan-dashboard.html" style="display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none"><img id="gp-sidebar-avatar" src="" alt="Fan Club avatar" style="width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid #ff4555;background:#29445b"><span style="min-width:0"><strong id="gp-sidebar-name" style="display:block;overflow-wrap:anywhere">Fan Club Member</strong><small style="color:#b8c5d1">FAN CLUB MEMBER · OPEN DASHBOARD →</small></span></a></section><div class="gp-standings-heading"><h2>Premier League Table</h2><span>LIVE STANDINGS</span></div><iframe class="gp-standings-frame" src="https://sportscore.com/embed/standings/football/english-premier-league/" width="100%" height="560" style="border:0" loading="lazy" title="Premier League table"></iframe><p class="gp-standings-credit">Data powered by <a href="https://sportscore.com/" target="_blank" rel="nofollow noopener">SportScore</a></p></aside></div>
 <section class="section" id="categories">
  <div class="section-title"><div class="kicker">EXPLORE GP SPORTS HD</div><h2>Our Four Main Categories</h2><p>Choose a category to explore its news, reports, guides and updates.</p></div>
  <div class="category-grid">
@@ -298,4 +298,24 @@ if ("serviceWorker" in navigator) {
  new MutationObserver(scan).observe(list,{childList:true,subtree:true});scan();
 })();
 </script>
-<script>(function(){try{if(localStorage.getItem('gp-theme')==='dark'){const s=document.createElement('style');s.id='gp-global-dark-theme';s.textContent='body{background:#101923!important;color:#edf2f7!important}header,footer{background:#07111d!important;color:#fff!important}.panel,.story,.category-card,.live-scores-section,.gp-standings-panel,#fan-club,.gp-match-search,.following-section,.fixture,.card,.section-card{background:#1b2938!important;color:#edf2f7!important;border-color:#34475a!important}h1,h2,h3,h4,p,small,label,.gp-live-teams,.gp-live-score{color:inherit}a{color:inherit}input,select,textarea{background:#223244!important;color:#fff!important;border-color:#506276!important}';document.head.appendChild(s)}}catch(e){}})();</script></body></html>
+<script>(function(){try{if(localStorage.getItem('gp-theme')==='dark'){const s=document.createElement('style');s.id='gp-global-dark-theme';s.textContent='body{background:#101923!important;color:#edf2f7!important}header,footer{background:#07111d!important;color:#fff!important}.panel,.story,.category-card,.live-scores-section,.gp-standings-panel,#fan-club,.gp-match-search,.following-section,.fixture,.card,.section-card{background:#1b2938!important;color:#edf2f7!important;border-color:#34475a!important}h1,h2,h3,h4,p,small,label,.gp-live-teams,.gp-live-score{color:inherit}a{color:inherit}input,select,textarea{background:#223244!important;color:#fff!important;border-color:#506276!important}';document.head.appendChild(s)}}catch(e){}})();<script>
+(function(){
+ const box=document.getElementById("gp-sidebar-fan");if(!box)return;
+ const cfg={apiKey:"AIzaSyAc53inL8WFHHg71QFBxfjAv8Nxx6Ax8X0",authDomain:"gp-sports-hd.firebaseapp.com",projectId:"gp-sports-hd",storageBucket:"gp-sports-hd.firebasestorage.app",messagingSenderId:"598136865652",appId:"1:598136865652:web:86c577f2767ba106af2221"};
+ function start(){
+  if(!window.firebase||!firebase.auth)return;
+  if(!firebase.apps.length)firebase.initializeApp(cfg);
+  firebase.auth().onAuthStateChanged(user=>{
+   if(!user){box.style.display="none";return;}
+   const name=user.displayName||((user.email||"Fan Club Member").split("@")[0]);
+   const avatar=user.photoURL||"https://ui-avatars.com/api/?name="+encodeURIComponent(name)+"&background=29445b&color=ffffff&bold=true";
+   document.getElementById("gp-sidebar-name").textContent=name;
+   const img=document.getElementById("gp-sidebar-avatar");
+   img.src=avatar;
+   img.onerror=()=>{img.onerror=null;img.src="https://ui-avatars.com/api/?name="+encodeURIComponent(name)+"&background=29445b&color=ffffff&bold=true";};
+   box.style.display="block";
+  });
+ }
+ if(window.firebase)start();else document.addEventListener("DOMContentLoaded",start);
+})();
+</script></script></body></html>
