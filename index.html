@@ -54,9 +54,9 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
 @media(max-width:540px){.gp-live-match{gap:8px;grid-template-columns:1fr auto}.gp-live-minute{grid-column:1/-1}}
 .live-scores-heading{color:inherit;text-decoration:none;cursor:pointer;border-radius:7px}.live-scores-heading:hover h2{color:#e32636}.live-scores-heading span:last-child{transition:color .2s}.live-scores-heading:hover span:last-child{color:#e32636}
 /* HOMEPAGE FOOTMOB-STYLE SCORES + TABLE LAYOUT */
-.home-football-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,.85fr);gap:18px;align-items:start;margin:22px 0 28px}.home-football-main{min-width:0}.home-football-main .live-scores-section{margin:0}.gp-standings-panel{background:#fff;border:1px solid #dce3ec;border-radius:12px;padding:16px;box-shadow:0 5px 18px #102d4d0d;min-width:0}.gp-standings-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:2px solid #e32636;padding-bottom:10px;margin-bottom:12px}.gp-standings-heading h2{font-size:19px;color:#071a2f;margin:0}.gp-standings-heading span{font-size:10px;font-weight:900;color:#16834a}.gp-standings-frame{display:block;width:100%;height:560px;border:0;border-radius:8px;background:#f2f5f9}.gp-standings-credit{font-size:11px;color:#657386;margin:10px 0 0}.gp-standings-credit a{color:#e32636;font-weight:900;text-decoration:underline}
-@media(max-width:850px){.home-football-layout{grid-template-columns:minmax(0,1fr) minmax(260px,.85fr);gap:12px}.gp-standings-panel{padding:12px}.gp-standings-frame{height:560px}}
-@media(max-width:650px){.home-football-layout{grid-template-columns:1fr}.gp-standings-frame{height:560px}}
+.home-football-layout{display:grid;grid-template-columns:minmax(190px,.62fr) minmax(0,1.55fr) minmax(270px,.85fr);gap:18px;align-items:start;margin:22px 0 28px}.gp-home-fan-sidebar{background:#fff;border:1px solid #dce3ec;border-radius:12px;padding:16px;box-shadow:0 5px 18px #102d4d0d;position:sticky;top:14px}.gp-home-fan-head{font-size:17px;color:#071a2f;margin:0 0 12px;border-bottom:2px solid #e32636;padding-bottom:9px}.gp-home-fan-profile{display:flex;align-items:center;gap:10px;color:#182536}.gp-home-fan-profile img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #16834a;background:#e9eef3}.gp-home-fan-name{font-weight:900;overflow-wrap:anywhere}.gp-home-fan-note{font-size:12px;color:#657386}.gp-home-fan-actions{display:grid;gap:8px;margin-top:14px}.gp-home-fan-actions a{display:block;text-align:center;padding:10px;border-radius:7px;background:#071a2f;color:#fff;font-size:12px;font-weight:900}.gp-home-fan-actions a.signup{background:#16834a}.gp-home-fan-actions a.dashboard{background:#e32636}.gp-home-fan-actions a.logout{background:#657386}.gp-home-auth{display:flex;gap:8px;align-items:center}.gp-home-auth a{display:inline-block;padding:8px 12px;border-radius:6px;background:#16834a;color:#fff;font-size:11px;font-weight:900}.gp-home-auth a.signup{background:#e32636}.gp-home-auth a.profile{background:#16834a}.home-football-main{min-width:0}.home-football-main .live-scores-section{margin:0}.gp-standings-panel{background:#fff;border:1px solid #dce3ec;border-radius:12px;padding:16px;box-shadow:0 5px 18px #102d4d0d;min-width:0}.gp-standings-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:2px solid #e32636;padding-bottom:10px;margin-bottom:12px}.gp-standings-heading h2{font-size:19px;color:#071a2f;margin:0}.gp-standings-heading span{font-size:10px;font-weight:900;color:#16834a}.gp-standings-frame{display:block;width:100%;height:560px;border:0;border-radius:8px;background:#f2f5f9}.gp-standings-credit{font-size:11px;color:#657386;margin:10px 0 0}.gp-standings-credit a{color:#e32636;font-weight:900;text-decoration:underline}
+@media(max-width:1000px){.home-football-layout{grid-template-columns:190px minmax(0,1fr)}.gp-standings-panel{grid-column:1/-1}.gp-standings-frame{height:460px}}
+@media(max-width:650px){.home-football-layout{grid-template-columns:1fr}.gp-home-fan-sidebar{position:static}.gp-standings-panel{grid-column:auto}.gp-standings-frame{height:560px}}
 </style><meta name="application-name" content="GP SPORTS HD">
 <meta property="og:site_name" content="GP SPORTS HD">
 <meta property="og:title" content="GP SPORTS HD - Football News & Live Scores">
@@ -70,17 +70,17 @@ main{width:min(1180px,92%);margin:auto}.hero{margin:25px 0;background:linear-gra
 <body>
 <header id="home">
  <div><a class="logo" href="index.html">GP <span>SPORTS</span> HD</a><div class="tagline">BRINGING SMILES TO THE WORLD</div></div>
- <div class="header-tools"><form class="site-search" id="gp-site-search"><input id="gp-search-input" type="search" placeholder="Search teams, leagues, news..." aria-label="Search"><button class="btn" type="submit">SEARCH</button></form><div class="language-picker"><input id="gp-language-search" list="gp-language-list" placeholder="Search language..." aria-label="Search language"><datalist id="gp-language-list"><option value="Arabic"><option value="Chinese (Simplified)"><option value="Chinese (Traditional)"><option value="Dutch"><option value="English"><option value="French"><option value="German"><option value="Hindi"><option value="Indonesian"><option value="Italian"><option value="Japanese"><option value="Korean"><option value="Portuguese"><option value="Russian"><option value="Spanish"><option value="Swahili"><option value="Turkish"><option value="Urdu"><option value="Vietnamese"><option value="Yoruba"></datalist><button id="gp-language-apply" type="button">GO</button></div><div id="google_translate_element" style="display:none"></div><nav><a href="index.html">HOME</a><a href="categories.html">CATEGORIES</a><a href="fan-club.html">FAN CLUB</a><a href="latest-news.html">LATEST NEWS</a><a href="settings.html">SETTINGS ⚙</a></nav></div>
+ <div class="header-tools"><form class="site-search" id="gp-site-search"><input id="gp-search-input" type="search" placeholder="Search teams, leagues, news..." aria-label="Search"><button class="btn" type="submit">SEARCH</button></form><div class="language-picker"><input id="gp-language-search" list="gp-language-list" placeholder="Search language..." aria-label="Search language"><datalist id="gp-language-list"><option value="Arabic"><option value="Chinese (Simplified)"><option value="Chinese (Traditional)"><option value="Dutch"><option value="English"><option value="French"><option value="German"><option value="Hindi"><option value="Indonesian"><option value="Italian"><option value="Japanese"><option value="Korean"><option value="Portuguese"><option value="Russian"><option value="Spanish"><option value="Swahili"><option value="Turkish"><option value="Urdu"><option value="Vietnamese"><option value="Yoruba"></datalist><button id="gp-language-apply" type="button">GO</button></div><div id="google_translate_element" style="display:none"></div><nav><a href="index.html">HOME</a><a href="categories.html">CATEGORIES</a><a href="fan-club.html">FAN CLUB</a><a href="latest-news.html">LATEST NEWS</a><a href="settings.html">SETTINGS ⚙</a></nav><div class="gp-home-auth" id="gp-home-auth"><a href="fan-club.html">SIGN IN</a><a class="signup" href="fan-club.html#signup">SIGN UP</a></div></div>
 </header>
 <div class="breaking"><b>BREAKING NEWS</b> Football news, results, transfers and updates from Tanzania and around the world.</div>
 <main>
 <section class="hero"><div><div class="eyebrow">SPORTS • ENTERTAINMENT • MEDIA</div><h1>BRINGING YOU<br>CLOSER TO THE GAME</h1><p>Your home for football news, major competitions, eFootball updates and fantasy football coverage.</p><a class="btn" href="#categories">EXPLORE CATEGORIES →</a></div></section>
 
 
-<div class="home-football-layout"><div class="home-football-main"><section class="live-scores-section" id="live-scores">
+<div class="home-football-layout"><aside class="gp-home-fan-sidebar" aria-label="Fan Club profile"><h2 class="gp-home-fan-head">FAN CLUB</h2><div class="gp-home-fan-profile"><img id="gp-sidebar-avatar" src="https://ui-avatars.com/api/?name=Fan+Club&background=29445b&color=ffffff&bold=true" alt="Fan Club avatar"><div><div class="gp-home-fan-name" id="gp-sidebar-name">Welcome, Fan!</div><div class="gp-home-fan-note" id="gp-sidebar-note">Join the GP SPORTS HD community.</div></div></div><div class="gp-home-fan-actions" id="gp-sidebar-actions"><a href="fan-club.html">SIGN IN</a><a class="signup" href="fan-club.html#signup">CREATE FAN CLUB ACCOUNT</a></div></aside><div class="home-football-main"><section class="live-scores-section" id="live-scores">
  <a class="live-scores-heading" href="live-scores.html" aria-label="Open Scores and Fixtures"><h2><span class="gp-brand-mark">GP</span> LIVE SCORES</h2><span id="gp-live-status">UPDATING…　 VIEW ALL SCORES →</span></a>
  <div id="gp-live-list" class="gp-live-empty">Loading live matches…</div>
-</section></div><aside class="gp-standings-panel" aria-label="Fan profile and Premier League standings"><section id="gp-sidebar-fan" style="display:none;background:#172535;color:#fff;border:1px solid #304253;border-radius:12px;padding:14px;margin-bottom:16px"><a href="fan-dashboard.html" style="display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none"><img id="gp-sidebar-avatar" src="" alt="Fan Club avatar" style="width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid #ff4555;background:#29445b"><span style="min-width:0"><strong id="gp-sidebar-name" style="display:block;overflow-wrap:anywhere">Fan Club Member</strong><small style="color:#b8c5d1">FAN CLUB MEMBER · OPEN DASHBOARD →</small></span></a></section><div class="gp-standings-heading"><h2>Premier League Table</h2><span>LIVE STANDINGS</span></div><iframe class="gp-standings-frame" src="https://sportscore.com/embed/standings/football/english-premier-league/" width="100%" height="560" style="border:0" loading="lazy" title="Premier League table"></iframe><p class="gp-standings-credit">Data powered by <a href="https://sportscore.com/" target="_blank" rel="nofollow noopener">SportScore</a></p></aside></div>
+</section></div><aside class="gp-standings-panel" aria-label="Fan profile and Premier League standings"><div class="gp-standings-heading"><h2>Premier League Table</h2><span>LIVE STANDINGS</span></div><iframe class="gp-standings-frame" src="https://sportscore.com/embed/standings/football/english-premier-league/" width="100%" height="560" style="border:0" loading="lazy" title="Premier League table"></iframe><p class="gp-standings-credit">Data powered by <a href="https://sportscore.com/" target="_blank" rel="nofollow noopener">SportScore</a></p></aside></div>
 <section class="section" id="categories">
  <div class="section-title"><div class="kicker">EXPLORE GP SPORTS HD</div><h2>Our Four Main Categories</h2><p>Choose a category to explore its news, reports, guides and updates.</p></div>
  <div class="category-grid">
@@ -298,24 +298,33 @@ if ("serviceWorker" in navigator) {
  new MutationObserver(scan).observe(list,{childList:true,subtree:true});scan();
 })();
 </script>
-<script>(function(){try{if(localStorage.getItem('gp-theme')==='dark'){const s=document.createElement('style');s.id='gp-global-dark-theme';s.textContent='body{background:#101923!important;color:#edf2f7!important}header,footer{background:#07111d!important;color:#fff!important}.panel,.story,.category-card,.live-scores-section,.gp-standings-panel,#fan-club,.gp-match-search,.following-section,.fixture,.card,.section-card{background:#1b2938!important;color:#edf2f7!important;border-color:#34475a!important}h1,h2,h3,h4,p,small,label,.gp-live-teams,.gp-live-score{color:inherit}a{color:inherit}input,select,textarea{background:#223244!important;color:#fff!important;border-color:#506276!important}';document.head.appendChild(s)}}catch(e){}})();<script>
+<script>(function(){try{if(localStorage.getItem('gp-theme')==='dark'){const st=document.createElement('style');st.id='gp-global-dark-theme';st.textContent='body{background:#101923!important;color:#edf2f7!important}header,footer{background:#07111d!important;color:#fff!important}.panel,.story,.category-card,.live-scores-section,.gp-standings-panel,.gp-home-fan-sidebar,#fan-club{background:#1b2938!important;color:#edf2f7!important;border-color:#34475a!important}h1,h2,h3,h4,p,small,label,.gp-live-teams,.gp-live-score{color:inherit}a{color:inherit}input,select,textarea{background:#223244!important;color:#fff!important;border-color:#506276!important}';document.head.appendChild(st)}}catch(e){}})();</script>
+<script>
 (function(){
- const box=document.getElementById("gp-sidebar-fan");if(!box)return;
  const cfg={apiKey:"AIzaSyAc53inL8WFHHg71QFBxfjAv8Nxx6Ax8X0",authDomain:"gp-sports-hd.firebaseapp.com",projectId:"gp-sports-hd",storageBucket:"gp-sports-hd.firebasestorage.app",messagingSenderId:"598136865652",appId:"1:598136865652:web:86c577f2767ba106af2221"};
- function start(){
-  if(!window.firebase||!firebase.auth)return;
-  if(!firebase.apps.length)firebase.initializeApp(cfg);
-  firebase.auth().onAuthStateChanged(user=>{
-   if(!user){box.style.display="none";return;}
-   const name=user.displayName||((user.email||"Fan Club Member").split("@")[0]);
-   const avatar=user.photoURL||"https://ui-avatars.com/api/?name="+encodeURIComponent(name)+"&background=29445b&color=ffffff&bold=true";
-   document.getElementById("gp-sidebar-name").textContent=name;
-   const img=document.getElementById("gp-sidebar-avatar");
-   img.src=avatar;
-   img.onerror=()=>{img.onerror=null;img.src="https://ui-avatars.com/api/?name="+encodeURIComponent(name)+"&background=29445b&color=ffffff&bold=true";};
-   box.style.display="block";
-  });
- }
- if(window.firebase)start();else document.addEventListener("DOMContentLoaded",start);
+ const nameEl=document.getElementById("gp-sidebar-name"),noteEl=document.getElementById("gp-sidebar-note"),avatar=document.getElementById("gp-sidebar-avatar"),actions=document.getElementById("gp-sidebar-actions"),topAuth=document.getElementById("gp-home-auth");
+ if(!nameEl||!window.firebase)return;
+ if(!firebase.apps.length)firebase.initializeApp(cfg);
+ const auth=firebase.auth(),db=firebase.firestore();
+ auth.onAuthStateChanged(async user=>{
+  if(!user){
+   nameEl.textContent="Welcome, Fan!";
+   noteEl.textContent="Join the GP SPORTS HD community.";
+   avatar.src="https://ui-avatars.com/api/?name=Fan+Club&background=29445b&color=ffffff&bold=true";
+   actions.innerHTML='<a href="fan-club.html">SIGN IN</a><a class="signup" href="fan-club.html#signup">CREATE FAN CLUB ACCOUNT</a>';
+   topAuth.innerHTML='<a href="fan-club.html">SIGN IN</a><a class="signup" href="fan-club.html#signup">SIGN UP</a>';
+   return;
+  }
+  let profile={};
+  try{const snap=await db.collection("users").doc(user.uid).get();if(snap.exists)profile=snap.data()||{};}catch(e){console.warn("Fan Club profile:",e);}
+  const name=profile.displayName||user.displayName||(user.email||"Fan Club Member").split("@")[0];
+  nameEl.textContent=name;
+  noteEl.textContent="FAN CLUB MEMBER · YOUR PROFILE";
+  const photo=profile.photoURL||profile.avatar||user.photoURL||"https://ui-avatars.com/api/?name="+encodeURIComponent(name)+"&background=29445b&color=ffffff&bold=true";
+  avatar.src=photo;avatar.onerror=()=>{avatar.onerror=null;avatar.src="https://ui-avatars.com/api/?name="+encodeURIComponent(name)+"&background=29445b&color=ffffff&bold=true";};
+  actions.innerHTML='<a class="dashboard" href="fan-dashboard.html">OPEN MY FAN DASHBOARD</a><a class="logout" href="#" id="gp-home-logout">SIGN OUT</a>';
+  topAuth.innerHTML='<a class="profile" href="fan-dashboard.html">MY FAN CLUB</a>';
+  document.getElementById("gp-home-logout").addEventListener("click",async e=>{e.preventDefault();try{await auth.signOut();}catch(err){console.error(err);}});
+ });
 })();
-</script></script></body></html>
+</script></body></html>
